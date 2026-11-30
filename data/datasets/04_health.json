@@ -17,7 +17,7 @@
       "health_expenditure_gdp": 3.34,
       "dpt3_immunization_pct": 81.8,
       "undernourishment_pct": 18.5,
-      "suicide_rate": 10.4,
+      "suicide_rate": 15.3,
       "sanitation_access_pct": 62.79
     },
     "CHN": {
@@ -31,7 +31,7 @@
       "health_expenditure_gdp": 5.94,
       "dpt3_immunization_pct": 99,
       "undernourishment_pct": 11,
-      "suicide_rate": 10.9,
+      "suicide_rate": 8,
       "sanitation_access_pct": 68.87
     },
     "USA": {
@@ -45,7 +45,7 @@
       "health_expenditure_gdp": 16.69,
       "dpt3_immunization_pct": 97,
       "undernourishment_pct": 3.8,
-      "suicide_rate": 11.3,
+      "suicide_rate": 13.3,
       "sanitation_access_pct": 97.01
     },
     "IDN": {
@@ -59,7 +59,7 @@
       "health_expenditure_gdp": 2.7,
       "dpt3_immunization_pct": 84.9,
       "undernourishment_pct": 14.9,
-      "suicide_rate": 10.6,
+      "suicide_rate": 2.2,
       "sanitation_access_pct": 71.1
     },
     "PAK": {
@@ -73,7 +73,7 @@
       "health_expenditure_gdp": 2.52,
       "dpt3_immunization_pct": 75.8,
       "undernourishment_pct": 23.9,
-      "suicide_rate": 10.1,
+      "suicide_rate": 9.1,
       "sanitation_access_pct": 50.5
     },
     "NGA": {
@@ -87,7 +87,7 @@
       "health_expenditure_gdp": 3.86,
       "dpt3_immunization_pct": 77.1,
       "undernourishment_pct": 23.5,
-      "suicide_rate": 10.1,
+      "suicide_rate": 6.5,
       "sanitation_access_pct": 32.21
     },
     "BRA": {
@@ -101,7 +101,7 @@
       "health_expenditure_gdp": 9.73,
       "dpt3_immunization_pct": 85.9,
       "undernourishment_pct": 12.5,
-      "suicide_rate": 10.8,
+      "suicide_rate": 8.8,
       "sanitation_access_pct": 54.96
     },
     "BGD": {
@@ -115,7 +115,7 @@
       "health_expenditure_gdp": 2.17,
       "dpt3_immunization_pct": 82,
       "undernourishment_pct": 17.2,
-      "suicide_rate": 10.5,
+      "suicide_rate": 4.5,
       "sanitation_access_pct": 37.32
     },
     "RUS": {
@@ -129,7 +129,7 @@
       "health_expenditure_gdp": 7.04,
       "dpt3_immunization_pct": 89.1,
       "undernourishment_pct": 9.3,
-      "suicide_rate": 16,
+      "suicide_rate": 19.8,
       "sanitation_access_pct": 58.19
     },
     "ETH": {
@@ -143,7 +143,7 @@
       "health_expenditure_gdp": 2.8,
       "dpt3_immunization_pct": 74.1,
       "undernourishment_pct": 26.4,
-      "suicide_rate": 10,
+      "suicide_rate": 14.4,
       "sanitation_access_pct": 8.05
     },
     "MEX": {
@@ -157,7 +157,7 @@
       "health_expenditure_gdp": 5.5,
       "dpt3_immunization_pct": 87.4,
       "undernourishment_pct": 11.4,
-      "suicide_rate": 10.8,
+      "suicide_rate": 8.7,
       "sanitation_access_pct": 62.75
     },
     "JPN": {
@@ -171,7 +171,7 @@
       "health_expenditure_gdp": 10.74,
       "dpt3_immunization_pct": 98,
       "undernourishment_pct": 4.2,
-      "suicide_rate": 11.3,
+      "suicide_rate": 14.4,
       "sanitation_access_pct": 99.19
     },
     "PHL": {
@@ -185,7 +185,7 @@
       "health_expenditure_gdp": 5.1,
       "dpt3_immunization_pct": 83.2,
       "undernourishment_pct": 15.1,
-      "suicide_rate": 10.6,
+      "suicide_rate": 3.1,
       "sanitation_access_pct": 62.17
     },
     "EGY": {
@@ -199,7 +199,7 @@
       "health_expenditure_gdp": 4.88,
       "dpt3_immunization_pct": 84.5,
       "undernourishment_pct": 14.1,
-      "suicide_rate": 10.7,
+      "suicide_rate": 0.8,
       "sanitation_access_pct": 57.34
     },
     "COD": {
@@ -213,7 +213,7 @@
       "health_expenditure_gdp": 3.68,
       "dpt3_immunization_pct": 83.8,
       "undernourishment_pct": 15.6,
-      "suicide_rate": 10.6,
+      "suicide_rate": 18,
       "sanitation_access_pct": 13.08
     },
     "VNM": {
@@ -227,7 +227,7 @@
       "health_expenditure_gdp": 4.56,
       "dpt3_immunization_pct": 84.4,
       "undernourishment_pct": 14.2,
-      "suicide_rate": 10.7,
+      "suicide_rate": 10,
       "sanitation_access_pct": 45.37
     },
     "IRN": {
@@ -241,7 +241,7 @@
       "health_expenditure_gdp": 6.03,
       "dpt3_immunization_pct": 87.6,
       "undernourishment_pct": 10.5,
-      "suicide_rate": 10.9,
+      "suicide_rate": 6,
       "sanitation_access_pct": 79.8
     },
     "TUR": {
@@ -255,7 +255,7 @@
       "health_expenditure_gdp": 4.28,
       "dpt3_immunization_pct": 91.1,
       "undernourishment_pct": 7.5,
-      "suicide_rate": 11.1,
+      "suicide_rate": 3.7,
       "sanitation_access_pct": 78.86
     },
     "DEU": {
@@ -269,7 +269,7 @@
       "health_expenditure_gdp": 11.74,
       "dpt3_immunization_pct": 98,
       "undernourishment_pct": 2.6,
-      "suicide_rate": 16.4,
+      "suicide_rate": 10,
       "sanitation_access_pct": 96.77
     },
     "THA": {
@@ -283,7 +283,7 @@
       "health_expenditure_gdp": 4.54,
       "dpt3_immunization_pct": 87.8,
       "undernourishment_pct": 10.2,
-      "suicide_rate": 10.9,
+      "suicide_rate": 9.6,
       "sanitation_access_pct": 26.72
     },
     "GBR": {
@@ -297,7 +297,7 @@
       "health_expenditure_gdp": 10.99,
       "dpt3_immunization_pct": 97,
       "undernourishment_pct": 3.1,
-      "suicide_rate": 16.3,
+      "suicide_rate": 9.6,
       "sanitation_access_pct": 97.84
     },
     "TZA": {
@@ -311,7 +311,7 @@
       "health_expenditure_gdp": 3.05,
       "dpt3_immunization_pct": 77.2,
       "undernourishment_pct": 24,
-      "suicide_rate": 10.1,
+      "suicide_rate": 14.9,
       "sanitation_access_pct": 28.46
     },
     "FRA": {
@@ -325,7 +325,7 @@
       "health_expenditure_gdp": 11.52,
       "dpt3_immunization_pct": 98,
       "undernourishment_pct": 4.7,
-      "suicide_rate": 16.2,
+      "suicide_rate": 13.9,
       "sanitation_access_pct": 89.99
     },
     "ZAF": {
@@ -339,7 +339,7 @@
       "health_expenditure_gdp": 8.91,
       "dpt3_immunization_pct": 84,
       "undernourishment_pct": 14.7,
-      "suicide_rate": 10.7,
+      "suicide_rate": 16.2,
       "sanitation_access_pct": 73.78
     },
     "ITA": {
@@ -353,7 +353,7 @@
       "health_expenditure_gdp": 8.41,
       "dpt3_immunization_pct": 97,
       "undernourishment_pct": 4.9,
-      "suicide_rate": 16.2,
+      "suicide_rate": 5.7,
       "sanitation_access_pct": 78.21
     },
     "KEN": {
@@ -367,7 +367,7 @@
       "health_expenditure_gdp": 4.35,
       "dpt3_immunization_pct": 79,
       "undernourishment_pct": 21.3,
-      "suicide_rate": 10.3,
+      "suicide_rate": 19.1,
       "sanitation_access_pct": 35.83
     },
     "MMR": {
@@ -381,7 +381,7 @@
       "health_expenditure_gdp": 4.46,
       "dpt3_immunization_pct": 77.4,
       "undernourishment_pct": 21.9,
-      "suicide_rate": 10.2,
+      "suicide_rate": 4.1,
       "sanitation_access_pct": 60.53
     },
     "COL": {
@@ -395,7 +395,7 @@
       "health_expenditure_gdp": 8.16,
       "dpt3_immunization_pct": 86.4,
       "undernourishment_pct": 12.6,
-      "suicide_rate": 10.8,
+      "suicide_rate": 6.8,
       "sanitation_access_pct": 18.69
     },
     "KOR": {
@@ -409,7 +409,7 @@
       "health_expenditure_gdp": 8.57,
       "dpt3_immunization_pct": 98,
       "undernourishment_pct": 3.7,
-      "suicide_rate": 11.3,
+      "suicide_rate": 23.4,
       "sanitation_access_pct": 99.33
     },
     "UGA": {
@@ -423,7 +423,7 @@
       "health_expenditure_gdp": 4.24,
       "dpt3_immunization_pct": 75.2,
       "undernourishment_pct": 25.2,
-      "suicide_rate": 10,
+      "suicide_rate": 17.2,
       "sanitation_access_pct": 20.36
     },
     "SDN": {
@@ -437,7 +437,7 @@
       "health_expenditure_gdp": 2.85,
       "dpt3_immunization_pct": 74.6,
       "undernourishment_pct": 25.9,
-      "suicide_rate": 10,
+      "suicide_rate": 3.7,
       "sanitation_access_pct": 46.6
     },
     "ESP": {
@@ -451,7 +451,7 @@
       "health_expenditure_gdp": 9.22,
       "dpt3_immunization_pct": 98,
       "undernourishment_pct": 4.6,
-      "suicide_rate": 16.2,
+      "suicide_rate": 7.1,
       "sanitation_access_pct": 88.28
     },
     "ARG": {
@@ -465,7 +465,7 @@
       "health_expenditure_gdp": 10.27,
       "dpt3_immunization_pct": 90.4,
       "undernourishment_pct": 7.9,
-      "suicide_rate": 11,
+      "suicide_rate": 11.2,
       "sanitation_access_pct": 48.54
     },
     "DZA": {
@@ -479,7 +479,7 @@
       "health_expenditure_gdp": 4.35,
       "dpt3_immunization_pct": 86.7,
       "undernourishment_pct": 12.8,
-      "suicide_rate": 10.8,
+      "suicide_rate": 3.2,
       "sanitation_access_pct": 62.49
     },
     "IRQ": {
@@ -493,7 +493,7 @@
       "health_expenditure_gdp": 5.53,
       "dpt3_immunization_pct": 82.1,
       "undernourishment_pct": 16.4,
-      "suicide_rate": 10.6,
+      "suicide_rate": 5.1,
       "sanitation_access_pct": 50.9
     },
     "AFG": {
@@ -507,7 +507,7 @@
       "health_expenditure_gdp": 14.99,
       "dpt3_immunization_pct": 74.9,
       "undernourishment_pct": 26.1,
-      "suicide_rate": 10,
+      "suicide_rate": 5,
       "sanitation_access_pct": 24.78
     },
     "POL": {
@@ -521,7 +521,7 @@
       "health_expenditure_gdp": 7.14,
       "dpt3_immunization_pct": 98,
       "undernourishment_pct": 6.2,
-      "suicide_rate": 16.1,
+      "suicide_rate": 13.4,
       "sanitation_access_pct": 97.83
     },
     "CAN": {
@@ -535,7 +535,7 @@
       "health_expenditure_gdp": 11.19,
       "dpt3_immunization_pct": 97,
       "undernourishment_pct": 3.4,
-      "suicide_rate": 16.3,
+      "suicide_rate": 8.4,
       "sanitation_access_pct": 81.3
     },
     "MAR": {
@@ -549,7 +549,7 @@
       "health_expenditure_gdp": 6.06,
       "dpt3_immunization_pct": 99,
       "undernourishment_pct": 15.7,
-      "suicide_rate": 10.6,
+      "suicide_rate": 3.4,
       "sanitation_access_pct": 8.42
     },
     "SAU": {
@@ -563,7 +563,7 @@
       "health_expenditure_gdp": 5.69,
       "dpt3_immunization_pct": 91,
       "undernourishment_pct": 6.5,
-      "suicide_rate": 11.1,
+      "suicide_rate": 2.2,
       "sanitation_access_pct": 83.89
     },
     "UKR": {
@@ -577,7 +577,7 @@
       "health_expenditure_gdp": 8.2,
       "dpt3_immunization_pct": 85.3,
       "undernourishment_pct": 13.8,
-      "suicide_rate": 15.7,
+      "suicide_rate": 18.9,
       "sanitation_access_pct": 92.39
     },
     "AGO": {
@@ -591,7 +591,7 @@
       "health_expenditure_gdp": 2.55,
       "dpt3_immunization_pct": 79.1,
       "undernourishment_pct": 21.8,
-      "suicide_rate": 10.2,
+      "suicide_rate": 17.6,
       "sanitation_access_pct": 56.3
     },
     "UZB": {
@@ -605,7 +605,7 @@
       "health_expenditure_gdp": 6.74,
       "dpt3_immunization_pct": 99,
       "undernourishment_pct": 15.1,
-      "suicide_rate": 15.6,
+      "suicide_rate": 7.8,
       "sanitation_access_pct": 74.6
     },
     "YEM": {
@@ -619,7 +619,7 @@
       "health_expenditure_gdp": 9.7,
       "dpt3_immunization_pct": 73.4,
       "undernourishment_pct": 28.5,
-      "suicide_rate": 9.9,
+      "suicide_rate": 5.5,
       "sanitation_access_pct": 43.12
     },
     "PER": {
@@ -633,7 +633,7 @@
       "health_expenditure_gdp": 5.64,
       "dpt3_immunization_pct": 86.5,
       "undernourishment_pct": 13,
-      "suicide_rate": 10.8,
+      "suicide_rate": 2.9,
       "sanitation_access_pct": 56.49
     },
     "MYS": {
@@ -647,7 +647,7 @@
       "health_expenditure_gdp": 3.96,
       "dpt3_immunization_pct": 88,
       "undernourishment_pct": 10,
-      "suicide_rate": 10.9,
+      "suicide_rate": 5,
       "sanitation_access_pct": 85.79
     },
     "GHA": {
@@ -661,7 +661,7 @@
       "health_expenditure_gdp": 2.95,
       "dpt3_immunization_pct": 78,
       "undernourishment_pct": 21.2,
-      "suicide_rate": 10.3,
+      "suicide_rate": 17.2,
       "sanitation_access_pct": 18.76
     },
     "MOZ": {
@@ -675,7 +675,7 @@
       "health_expenditure_gdp": 8.5,
       "dpt3_immunization_pct": 72.2,
       "undernourishment_pct": 29.3,
-      "suicide_rate": 9.8,
+      "suicide_rate": 16.7,
       "sanitation_access_pct": 33.94
     },
     "NPL": {
@@ -689,7 +689,7 @@
       "health_expenditure_gdp": 6.16,
       "dpt3_immunization_pct": 78.3,
       "undernourishment_pct": 22.2,
-      "suicide_rate": 10.2,
+      "suicide_rate": 18,
       "sanitation_access_pct": 53.41
     },
     "MDG": {
@@ -703,7 +703,7 @@
       "health_expenditure_gdp": 3.43,
       "dpt3_immunization_pct": 74.8,
       "undernourishment_pct": 25,
-      "suicide_rate": 10.1,
+      "suicide_rate": 17,
       "sanitation_access_pct": 12.8
     },
     "CIV": {
@@ -717,7 +717,7 @@
       "health_expenditure_gdp": 3.43,
       "dpt3_immunization_pct": 83.8,
       "undernourishment_pct": 15.6,
-      "suicide_rate": 10.6,
+      "suicide_rate": 16.5,
       "sanitation_access_pct": 27.1
     },
     "VEN": {
@@ -731,7 +731,7 @@
       "health_expenditure_gdp": 3.78,
       "dpt3_immunization_pct": 86,
       "undernourishment_pct": 12.4,
-      "suicide_rate": 10.8,
+      "suicide_rate": 8,
       "sanitation_access_pct": 26.02
     },
     "CMR": {
@@ -745,7 +745,7 @@
       "health_expenditure_gdp": 4.55,
       "dpt3_immunization_pct": 77.5,
       "undernourishment_pct": 23.1,
-      "suicide_rate": 10.2,
+      "suicide_rate": 17.5,
       "sanitation_access_pct": 53.1
     },
     "NER": {
@@ -759,7 +759,7 @@
       "health_expenditure_gdp": 4.05,
       "dpt3_immunization_pct": 69.8,
       "undernourishment_pct": 31.5,
-      "suicide_rate": 9.7,
+      "suicide_rate": 12.6,
       "sanitation_access_pct": 9.15
     },
     "AUS": {
@@ -773,7 +773,7 @@
       "health_expenditure_gdp": 10.4,
       "dpt3_immunization_pct": 98,
       "undernourishment_pct": 2.8,
-      "suicide_rate": 11.3,
+      "suicide_rate": 12.6,
       "sanitation_access_pct": 95.77
     },
     "PRK": {
@@ -787,7 +787,7 @@
       "health_expenditure_gdp": 6.86,
       "dpt3_immunization_pct": 83.3,
       "undernourishment_pct": 15.6,
-      "suicide_rate": 15.6,
+      "suicide_rate": 10.6,
       "sanitation_access_pct": 68.8
     },
     "TWN": {
@@ -800,7 +800,6 @@
       "health_expenditure_gdp": 6.86,
       "dpt3_immunization_pct": 83.3,
       "undernourishment_pct": 15.6,
-      "suicide_rate": 10.6,
       "sanitation_access_pct": 68.8
     },
     "MLI": {
@@ -814,7 +813,7 @@
       "health_expenditure_gdp": 3.81,
       "dpt3_immunization_pct": 71.8,
       "undernourishment_pct": 29.8,
-      "suicide_rate": 9.8,
+      "suicide_rate": 10.5,
       "sanitation_access_pct": 20.01
     },
     "LKA": {
@@ -828,7 +827,7 @@
       "health_expenditure_gdp": 3.68,
       "dpt3_immunization_pct": 85.9,
       "undernourishment_pct": 12,
-      "suicide_rate": 10.8,
+      "suicide_rate": 14,
       "sanitation_access_pct": 76.2
     },
     "SYR": {
@@ -842,7 +841,7 @@
       "health_expenditure_gdp": 2.71,
       "dpt3_immunization_pct": 76.6,
       "undernourishment_pct": 24.1,
-      "suicide_rate": 10.1,
+      "suicide_rate": 1.4,
       "sanitation_access_pct": 50.8
     },
     "KAZ": {
@@ -856,7 +855,7 @@
       "health_expenditure_gdp": 3.77,
       "dpt3_immunization_pct": 88.2,
       "undernourishment_pct": 10.4,
-      "suicide_rate": 15.9,
+      "suicide_rate": 18.2,
       "sanitation_access_pct": 80.4
     },
     "CHL": {
@@ -870,7 +869,7 @@
       "health_expenditure_gdp": 10.17,
       "dpt3_immunization_pct": 91.3,
       "undernourishment_pct": 7.3,
-      "suicide_rate": 11.1,
+      "suicide_rate": 9.1,
       "sanitation_access_pct": 95.13
     },
     "ZMB": {
@@ -884,7 +883,7 @@
       "health_expenditure_gdp": 5.98,
       "dpt3_immunization_pct": 78.4,
       "undernourishment_pct": 21.4,
-      "suicide_rate": 10.3,
+      "suicide_rate": 20.7,
       "sanitation_access_pct": 56.3
     },
     "ROU": {
@@ -898,7 +897,7 @@
       "health_expenditure_gdp": 5.71,
       "dpt3_immunization_pct": 88.7,
       "undernourishment_pct": 9.8,
-      "suicide_rate": 15.9,
+      "suicide_rate": 8.2,
       "sanitation_access_pct": 89.8
     },
     "TCD": {
@@ -912,7 +911,7 @@
       "health_expenditure_gdp": 5,
       "dpt3_immunization_pct": 70.8,
       "undernourishment_pct": 31.5,
-      "suicide_rate": 9.7,
+      "suicide_rate": 18.4,
       "sanitation_access_pct": 11.09
     },
     "SOM": {
@@ -926,7 +925,7 @@
       "health_expenditure_gdp": 3.74,
       "dpt3_immunization_pct": 70.2,
       "undernourishment_pct": 32.2,
-      "suicide_rate": 9.6,
+      "suicide_rate": 27.8,
       "sanitation_access_pct": 16.38
     },
     "SEN": {
@@ -940,7 +939,7 @@
       "health_expenditure_gdp": 4.32,
       "dpt3_immunization_pct": 75.2,
       "undernourishment_pct": 25.7,
-      "suicide_rate": 10,
+      "suicide_rate": 15.8,
       "sanitation_access_pct": 30.08
     },
     "NLD": {
@@ -954,7 +953,7 @@
       "health_expenditure_gdp": 9.83,
       "dpt3_immunization_pct": 98,
       "undernourishment_pct": 2.8,
-      "suicide_rate": 16.3,
+      "suicide_rate": 9.6,
       "sanitation_access_pct": 97.5
     },
     "GTM": {
@@ -968,7 +967,7 @@
       "health_expenditure_gdp": 6.8,
       "dpt3_immunization_pct": 80.6,
       "undernourishment_pct": 18.2,
-      "suicide_rate": 10.4,
+      "suicide_rate": 5.5,
       "sanitation_access_pct": 62.8
     },
     "ECU": {
@@ -982,7 +981,7 @@
       "health_expenditure_gdp": 7.56,
       "dpt3_immunization_pct": 85.6,
       "undernourishment_pct": 12.9,
-      "suicide_rate": 10.8,
+      "suicide_rate": 5.5,
       "sanitation_access_pct": 49.29
     },
     "ZWE": {
@@ -996,7 +995,7 @@
       "health_expenditure_gdp": 2.93,
       "dpt3_immunization_pct": 76.5,
       "undernourishment_pct": 24.2,
-      "suicide_rate": 10.1,
+      "suicide_rate": 15.1,
       "sanitation_access_pct": 23.56
     },
     "GIN": {
@@ -1010,7 +1009,7 @@
       "health_expenditure_gdp": 3.69,
       "dpt3_immunization_pct": 73.2,
       "undernourishment_pct": 28.1,
-      "suicide_rate": 9.9,
+      "suicide_rate": 13.1,
       "sanitation_access_pct": 42.2
     },
     "RWA": {
@@ -1024,7 +1023,7 @@
       "health_expenditure_gdp": 5.13,
       "dpt3_immunization_pct": 76.1,
       "undernourishment_pct": 24.8,
-      "suicide_rate": 10.1,
+      "suicide_rate": 14.5,
       "sanitation_access_pct": 49.5
     },
     "BEN": {
@@ -1038,7 +1037,7 @@
       "health_expenditure_gdp": 3.34,
       "dpt3_immunization_pct": 75.2,
       "undernourishment_pct": 25.2,
-      "suicide_rate": 10,
+      "suicide_rate": 16.2,
       "sanitation_access_pct": 16.36
     },
     "BDI": {
@@ -1052,7 +1051,7 @@
       "health_expenditure_gdp": 9.09,
       "dpt3_immunization_pct": 71.8,
       "undernourishment_pct": 30.3,
-      "suicide_rate": 9.8,
+      "suicide_rate": 17.6,
       "sanitation_access_pct": 37.9
     },
     "BOL": {
@@ -1066,7 +1065,7 @@
       "health_expenditure_gdp": 6.92,
       "dpt3_immunization_pct": 83,
       "undernourishment_pct": 16,
-      "suicide_rate": 10.6,
+      "suicide_rate": 5.8,
       "sanitation_access_pct": 68
     },
     "TUN": {
@@ -1080,7 +1079,7 @@
       "health_expenditure_gdp": 7.99,
       "dpt3_immunization_pct": 85.8,
       "undernourishment_pct": 13.8,
-      "suicide_rate": 10.7,
+      "suicide_rate": 2.9,
       "sanitation_access_pct": 79.79
     },
     "HTI": {
@@ -1094,7 +1093,7 @@
       "health_expenditure_gdp": 3.19,
       "dpt3_immunization_pct": 74.4,
       "undernourishment_pct": 26.1,
-      "suicide_rate": 10,
+      "suicide_rate": 5,
       "sanitation_access_pct": 46.2
     },
     "BEL": {
@@ -1108,7 +1107,7 @@
       "health_expenditure_gdp": 10.8,
       "dpt3_immunization_pct": 98,
       "undernourishment_pct": 3,
-      "suicide_rate": 16.3,
+      "suicide_rate": 15.1,
       "sanitation_access_pct": 94.9
     },
     "JOR": {
@@ -1122,7 +1121,7 @@
       "health_expenditure_gdp": 7.66,
       "dpt3_immunization_pct": 85.8,
       "undernourishment_pct": 13.8,
-      "suicide_rate": 10.7,
+      "suicide_rate": 1.1,
       "sanitation_access_pct": 80.08
     },
     "DOM": {
@@ -1136,7 +1135,7 @@
       "health_expenditure_gdp": 4.6,
       "dpt3_immunization_pct": 84.4,
       "undernourishment_pct": 13.7,
-      "suicide_rate": 10.7,
+      "suicide_rate": 9.3,
       "sanitation_access_pct": 42.97
     },
     "CUB": {
@@ -1150,7 +1149,7 @@
       "health_expenditure_gdp": 9.38,
       "dpt3_immunization_pct": 99,
       "undernourishment_pct": 11.6,
-      "suicide_rate": 10.8,
+      "suicide_rate": 14.6,
       "sanitation_access_pct": 45.88
     },
     "SSD": {
@@ -1164,7 +1163,7 @@
       "health_expenditure_gdp": 11.61,
       "dpt3_immunization_pct": 69.8,
       "undernourishment_pct": 32.2,
-      "suicide_rate": 9.6,
+      "suicide_rate": 16.2,
       "sanitation_access_pct": 33.5
     },
     "SWE": {
@@ -1178,7 +1177,7 @@
       "health_expenditure_gdp": 11.15,
       "dpt3_immunization_pct": 98,
       "undernourishment_pct": 2.5,
-      "suicide_rate": 16.4,
+      "suicide_rate": 12.7,
       "sanitation_access_pct": 95.35
     },
     "HND": {
@@ -1192,7 +1191,7 @@
       "health_expenditure_gdp": 7.71,
       "dpt3_immunization_pct": 80.1,
       "undernourishment_pct": 19.9,
-      "suicide_rate": 10.4,
+      "suicide_rate": 5.8,
       "sanitation_access_pct": 59.9
     },
     "CZE": {
@@ -1206,7 +1205,7 @@
       "health_expenditure_gdp": 8.43,
       "dpt3_immunization_pct": 98,
       "undernourishment_pct": 5.5,
-      "suicide_rate": 16.2,
+      "suicide_rate": 12.2,
       "sanitation_access_pct": 91.38
     },
     "AZE": {
@@ -1220,7 +1219,7 @@
       "health_expenditure_gdp": 4.27,
       "dpt3_immunization_pct": 85.3,
       "undernourishment_pct": 12.6,
-      "suicide_rate": 15.8,
+      "suicide_rate": 3,
       "sanitation_access_pct": 68
     },
     "GRC": {
@@ -1234,7 +1233,7 @@
       "health_expenditure_gdp": 8.39,
       "dpt3_immunization_pct": 97,
       "undernourishment_pct": 5.6,
-      "suicide_rate": 11.2,
+      "suicide_rate": 3.9,
       "sanitation_access_pct": 92.89
     },
     "PNG": {
@@ -1248,7 +1247,7 @@
       "health_expenditure_gdp": 2.87,
       "dpt3_immunization_pct": 76.4,
       "undernourishment_pct": 23.7,
-      "suicide_rate": 10.1,
+      "suicide_rate": 2.9,
       "sanitation_access_pct": 16.66
     },
     "PRT": {
@@ -1262,7 +1261,7 @@
       "health_expenditure_gdp": 10.03,
       "dpt3_immunization_pct": 98,
       "undernourishment_pct": 8,
-      "suicide_rate": 11,
+      "suicide_rate": 8.6,
       "sanitation_access_pct": 93.92
     },
     "HUN": {
@@ -1276,7 +1275,7 @@
       "health_expenditure_gdp": 6.37,
       "dpt3_immunization_pct": 99,
       "undernourishment_pct": 8.4,
-      "suicide_rate": 16,
+      "suicide_rate": 15.6,
       "sanitation_access_pct": 91.71
     },
     "TJK": {
@@ -1290,7 +1289,7 @@
       "health_expenditure_gdp": 7.44,
       "dpt3_immunization_pct": 81.1,
       "undernourishment_pct": 18.2,
-      "suicide_rate": 10.4,
+      "suicide_rate": 5.4,
       "sanitation_access_pct": 63.2
     },
     "ARE": {
@@ -1304,7 +1303,7 @@
       "health_expenditure_gdp": 4.97,
       "dpt3_immunization_pct": 99,
       "undernourishment_pct": 3.3,
-      "suicide_rate": 11.3,
+      "suicide_rate": 2.8,
       "sanitation_access_pct": 98.45
     },
     "BLR": {
@@ -1318,7 +1317,7 @@
       "health_expenditure_gdp": 7.08,
       "dpt3_immunization_pct": 87.6,
       "undernourishment_pct": 10,
-      "suicide_rate": 15.9,
+      "suicide_rate": 18.7,
       "sanitation_access_pct": 74.44
     },
     "ISR": {
@@ -1332,7 +1331,7 @@
       "health_expenditure_gdp": 7.1,
       "dpt3_immunization_pct": 98,
       "undernourishment_pct": 4.4,
-      "suicide_rate": 11.2,
+      "suicide_rate": 6.9,
       "sanitation_access_pct": 97.17
     },
     "TGO": {
@@ -1346,7 +1345,7 @@
       "health_expenditure_gdp": 6.11,
       "dpt3_immunization_pct": 75.1,
       "undernourishment_pct": 25.8,
-      "suicide_rate": 10,
+      "suicide_rate": 15,
       "sanitation_access_pct": 13.02
     },
     "AUT": {
@@ -1360,7 +1359,7 @@
       "health_expenditure_gdp": 11.15,
       "dpt3_immunization_pct": 97,
       "undernourishment_pct": 3.8,
-      "suicide_rate": 16.3,
+      "suicide_rate": 12.7,
       "sanitation_access_pct": 98.5
     },
     "CHE": {
@@ -1374,7 +1373,7 @@
       "health_expenditure_gdp": 11.69,
       "dpt3_immunization_pct": 98,
       "undernourishment_pct": 2.5,
-      "suicide_rate": 16.4,
+      "suicide_rate": 11.6,
       "sanitation_access_pct": 99.69
     },
     "SLE": {
@@ -1388,7 +1387,7 @@
       "health_expenditure_gdp": 4.72,
       "dpt3_immunization_pct": 70.4,
       "undernourishment_pct": 30.2,
-      "suicide_rate": 9.8,
+      "suicide_rate": 14.9,
       "sanitation_access_pct": 16.85
     },
     "LAO": {
@@ -1402,7 +1401,7 @@
       "health_expenditure_gdp": 1.33,
       "dpt3_immunization_pct": 78.4,
       "undernourishment_pct": 20.7,
-      "suicide_rate": 10.3,
+      "suicide_rate": 4.4,
       "sanitation_access_pct": 71.38
     },
     "HKG": {
@@ -1415,7 +1414,6 @@
       "health_expenditure_gdp": 9.37,
       "dpt3_immunization_pct": 95.1,
       "undernourishment_pct": 2.5,
-      "suicide_rate": 11.4,
       "sanitation_access_pct": 94.83
     },
     "SRB": {
@@ -1429,7 +1427,7 @@
       "health_expenditure_gdp": 8.03,
       "dpt3_immunization_pct": 88.1,
       "undernourishment_pct": 11.1,
-      "suicide_rate": 15.9,
+      "suicide_rate": 10.1,
       "sanitation_access_pct": 24.07
     },
     "NIC": {
@@ -1443,7 +1441,7 @@
       "health_expenditure_gdp": 8.3,
       "dpt3_immunization_pct": 82,
       "undernourishment_pct": 17.8,
-      "suicide_rate": 10.5,
+      "suicide_rate": 7.1,
       "sanitation_access_pct": 64.5
     },
     "LBY": {
@@ -1457,7 +1455,7 @@
       "health_expenditure_gdp": 7.81,
       "dpt3_immunization_pct": 84.6,
       "undernourishment_pct": 15.3,
-      "suicide_rate": 10.6,
+      "suicide_rate": 4.4,
       "sanitation_access_pct": 21.75
     },
     "PRY": {
@@ -1485,7 +1483,7 @@
       "health_expenditure_gdp": 4.5,
       "dpt3_immunization_pct": 81.6,
       "undernourishment_pct": 17.1,
-      "suicide_rate": 15.5,
+      "suicide_rate": 8.5,
       "sanitation_access_pct": 93.03
     },
     "BGR": {
@@ -1499,7 +1497,7 @@
       "health_expenditure_gdp": 7.92,
       "dpt3_immunization_pct": 89.3,
       "undernourishment_pct": 9.7,
-      "suicide_rate": 15.9,
+      "suicide_rate": 7.6,
       "sanitation_access_pct": 75.72
     },
     "TKM": {
@@ -1513,7 +1511,7 @@
       "health_expenditure_gdp": 5.5,
       "dpt3_immunization_pct": 99,
       "undernourishment_pct": 15.3,
-      "suicide_rate": 10.6,
+      "suicide_rate": 11.1,
       "sanitation_access_pct": 69.1
     },
     "SLV": {
@@ -1527,7 +1525,7 @@
       "health_expenditure_gdp": 9.29,
       "dpt3_immunization_pct": 82.2,
       "undernourishment_pct": 17,
-      "suicide_rate": 10.5,
+      "suicide_rate": 9.6,
       "sanitation_access_pct": 35.97
     },
     "COG": {
@@ -1541,7 +1539,7 @@
       "health_expenditure_gdp": 3.3,
       "dpt3_immunization_pct": 79.2,
       "undernourishment_pct": 20.5,
-      "suicide_rate": 10.3,
+      "suicide_rate": 17.3,
       "sanitation_access_pct": 58.3
     },
     "SGP": {
@@ -1555,7 +1553,7 @@
       "health_expenditure_gdp": 4.49,
       "dpt3_immunization_pct": 98,
       "undernourishment_pct": 2.7,
-      "suicide_rate": 11.3,
+      "suicide_rate": 7.3,
       "sanitation_access_pct": 100
     },
     "DNK": {
@@ -1569,7 +1567,7 @@
       "health_expenditure_gdp": 9.56,
       "dpt3_immunization_pct": 98,
       "undernourishment_pct": 2.5,
-      "suicide_rate": 16.4,
+      "suicide_rate": 8.6,
       "sanitation_access_pct": 98.9
     },
     "SVK": {
@@ -1583,7 +1581,7 @@
       "health_expenditure_gdp": 7.35,
       "dpt3_immunization_pct": 98,
       "undernourishment_pct": 7.5,
-      "suicide_rate": 16.1,
+      "suicide_rate": 8.4,
       "sanitation_access_pct": 83.43
     },
     "CAF": {
@@ -1597,7 +1595,7 @@
       "health_expenditure_gdp": 10.66,
       "dpt3_immunization_pct": 69.1,
       "undernourishment_pct": 32.9,
-      "suicide_rate": 9.6,
+      "suicide_rate": 24,
       "sanitation_access_pct": 13.53
     },
     "FIN": {
@@ -1611,7 +1609,7 @@
       "health_expenditure_gdp": 10.47,
       "dpt3_immunization_pct": 98,
       "undernourishment_pct": 3,
-      "suicide_rate": 16.3,
+      "suicide_rate": 13.1,
       "sanitation_access_pct": 90.12
     },
     "NOR": {
@@ -1625,7 +1623,7 @@
       "health_expenditure_gdp": 9.43,
       "dpt3_immunization_pct": 97,
       "undernourishment_pct": 2.5,
-      "suicide_rate": 16.4,
+      "suicide_rate": 11.6,
       "sanitation_access_pct": 77.93
     },
     "LBR": {
@@ -1639,7 +1637,7 @@
       "health_expenditure_gdp": 13.01,
       "dpt3_immunization_pct": 71.1,
       "undernourishment_pct": 29.4,
-      "suicide_rate": 9.8,
+      "suicide_rate": 12.9,
       "sanitation_access_pct": 38.7
     },
     "PSE": {
@@ -1653,7 +1651,7 @@
       "health_expenditure_gdp": 10.73,
       "dpt3_immunization_pct": 82.2,
       "undernourishment_pct": 16.3,
-      "suicide_rate": 10.6,
+      "suicide_rate": 1.5,
       "sanitation_access_pct": 73.51
     },
     "NZL": {
@@ -1667,7 +1665,7 @@
       "health_expenditure_gdp": 10.13,
       "dpt3_immunization_pct": 98,
       "undernourishment_pct": 3.2,
-      "suicide_rate": 11.3,
+      "suicide_rate": 13,
       "sanitation_access_pct": 88.8
     },
     "CRI": {
@@ -1681,7 +1679,7 @@
       "health_expenditure_gdp": 6.87,
       "dpt3_immunization_pct": 87.9,
       "undernourishment_pct": 10.7,
-      "suicide_rate": 10.9,
+      "suicide_rate": 6.9,
       "sanitation_access_pct": 26.29
     },
     "IRL": {
@@ -1695,7 +1693,7 @@
       "health_expenditure_gdp": 6.58,
       "dpt3_immunization_pct": 97,
       "undernourishment_pct": 2.6,
-      "suicide_rate": 16.4,
+      "suicide_rate": 7.2,
       "sanitation_access_pct": 81.26
     },
     "MRT": {
@@ -1709,7 +1707,7 @@
       "health_expenditure_gdp": 4.34,
       "dpt3_immunization_pct": 76.4,
       "undernourishment_pct": 25,
-      "suicide_rate": 10.1,
+      "suicide_rate": 9.6,
       "sanitation_access_pct": 49.4
     },
     "OMN": {
@@ -1723,7 +1721,7 @@
       "health_expenditure_gdp": 3.49,
       "dpt3_immunization_pct": 99,
       "undernourishment_pct": 9.3,
-      "suicide_rate": 11,
+      "suicide_rate": 1.1,
       "sanitation_access_pct": 82.8
     },
     "PAN": {
@@ -1737,7 +1735,7 @@
       "health_expenditure_gdp": 8.33,
       "dpt3_immunization_pct": 88.2,
       "undernourishment_pct": 11,
-      "suicide_rate": 10.9,
+      "suicide_rate": 4.6,
       "sanitation_access_pct": 79.6
     },
     "KWT": {
@@ -1751,7 +1749,7 @@
       "health_expenditure_gdp": 4.96,
       "dpt3_immunization_pct": 88.3,
       "undernourishment_pct": 10.2,
-      "suicide_rate": 10.9,
+      "suicide_rate": 2.8,
       "sanitation_access_pct": 100
     },
     "HRV": {
@@ -1765,7 +1763,7 @@
       "health_expenditure_gdp": 7.15,
       "dpt3_immunization_pct": 88.6,
       "undernourishment_pct": 8.8,
-      "suicide_rate": 16,
+      "suicide_rate": 11.9,
       "sanitation_access_pct": 74.73
     },
     "GEO": {
@@ -1779,7 +1777,7 @@
       "health_expenditure_gdp": 6.86,
       "dpt3_immunization_pct": 87.8,
       "undernourishment_pct": 11.4,
-      "suicide_rate": 15.8,
+      "suicide_rate": 5.6,
       "sanitation_access_pct": 62.97
     },
     "ERI": {
@@ -1793,7 +1791,7 @@
       "health_expenditure_gdp": 3.68,
       "dpt3_immunization_pct": 71.4,
       "undernourishment_pct": 29.1,
-      "suicide_rate": 9.8,
+      "suicide_rate": 25.8,
       "sanitation_access_pct": 39.3
     },
     "URY": {
@@ -1807,7 +1805,7 @@
       "health_expenditure_gdp": 9.02,
       "dpt3_immunization_pct": 87.4,
       "undernourishment_pct": 10.2,
-      "suicide_rate": 10.9,
+      "suicide_rate": 22.2,
       "sanitation_access_pct": 80
     },
     "MNG": {
@@ -1821,7 +1819,7 @@
       "health_expenditure_gdp": 6.07,
       "dpt3_immunization_pct": 85.6,
       "undernourishment_pct": 13.5,
-      "suicide_rate": 15.7,
+      "suicide_rate": 16,
       "sanitation_access_pct": 69.95
     },
     "BIH": {
@@ -1835,7 +1833,7 @@
       "health_expenditure_gdp": 8.92,
       "dpt3_immunization_pct": 87.3,
       "undernourishment_pct": 12.1,
-      "suicide_rate": 15.8,
+      "suicide_rate": 10.2,
       "sanitation_access_pct": 56.63
     },
     "QAT": {
@@ -1849,7 +1847,7 @@
       "health_expenditure_gdp": 2.52,
       "dpt3_immunization_pct": 99,
       "undernourishment_pct": 7.5,
-      "suicide_rate": 11.1,
+      "suicide_rate": 3,
       "sanitation_access_pct": 99.94
     },
     "NAM": {
@@ -1863,7 +1861,7 @@
       "health_expenditure_gdp": 9.48,
       "dpt3_immunization_pct": 80.5,
       "undernourishment_pct": 18.4,
-      "suicide_rate": 10.4,
+      "suicide_rate": 16.2,
       "sanitation_access_pct": 62.5
     },
     "ARM": {
@@ -1877,7 +1875,7 @@
       "health_expenditure_gdp": 9.32,
       "dpt3_immunization_pct": 85.2,
       "undernourishment_pct": 12.7,
-      "suicide_rate": 15.8,
+      "suicide_rate": 3.7,
       "sanitation_access_pct": 10.74
     },
     "LTU": {
@@ -1891,7 +1889,7 @@
       "health_expenditure_gdp": 7.32,
       "dpt3_immunization_pct": 90.3,
       "undernourishment_pct": 7.4,
-      "suicide_rate": 16.1,
+      "suicide_rate": 20.1,
       "sanitation_access_pct": 96.4
     },
     "JAM": {
@@ -1905,7 +1903,7 @@
       "health_expenditure_gdp": 7.6,
       "dpt3_immunization_pct": 84.2,
       "undernourishment_pct": 13.9,
-      "suicide_rate": 10.7,
+      "suicide_rate": 2,
       "sanitation_access_pct": 73.61
     },
     "ALB": {
@@ -1919,7 +1917,7 @@
       "health_expenditure_gdp": 7.05,
       "dpt3_immunization_pct": 88,
       "undernourishment_pct": 11.2,
-      "suicide_rate": 15.9,
+      "suicide_rate": 5.3,
       "sanitation_access_pct": 69.28
     },
     "GMB": {
@@ -1933,7 +1931,7 @@
       "health_expenditure_gdp": 2.89,
       "dpt3_immunization_pct": 73.2,
       "undernourishment_pct": 28.1,
-      "suicide_rate": 9.9,
+      "suicide_rate": 13.6,
       "sanitation_access_pct": 28.09
     },
     "GAB": {
@@ -1947,7 +1945,7 @@
       "health_expenditure_gdp": 3.13,
       "dpt3_immunization_pct": 83.9,
       "undernourishment_pct": 15.5,
-      "suicide_rate": 10.6,
+      "suicide_rate": 26.3,
       "sanitation_access_pct": 69.4
     },
     "BWA": {
@@ -1961,7 +1959,7 @@
       "health_expenditure_gdp": 6.26,
       "dpt3_immunization_pct": 84.5,
       "undernourishment_pct": 14.7,
-      "suicide_rate": 10.7,
+      "suicide_rate": 15.7,
       "sanitation_access_pct": 71.1
     },
     "LSO": {
@@ -1975,7 +1973,7 @@
       "health_expenditure_gdp": 12.61,
       "dpt3_immunization_pct": 75.9,
       "undernourishment_pct": 25,
-      "suicide_rate": 10.1,
+      "suicide_rate": 35,
       "sanitation_access_pct": 43.75
     },
     "GNB": {
@@ -1989,7 +1987,7 @@
       "health_expenditure_gdp": 8.82,
       "dpt3_immunization_pct": 73.5,
       "undernourishment_pct": 28.3,
-      "suicide_rate": 9.9,
+      "suicide_rate": 18.6,
       "sanitation_access_pct": 22.6
     },
     "SVN": {
@@ -2003,7 +2001,7 @@
       "health_expenditure_gdp": 9.3,
       "dpt3_immunization_pct": 98,
       "undernourishment_pct": 3.8,
-      "suicide_rate": 16.3,
+      "suicide_rate": 15,
       "sanitation_access_pct": 84.54
     },
     "GNQ": {
@@ -2017,7 +2015,7 @@
       "health_expenditure_gdp": 3.5,
       "dpt3_immunization_pct": 79,
       "undernourishment_pct": 21.3,
-      "suicide_rate": 10.3,
+      "suicide_rate": 16.8,
       "sanitation_access_pct": 57
     },
     "LVA": {
@@ -2031,7 +2029,7 @@
       "health_expenditure_gdp": 7.28,
       "dpt3_immunization_pct": 90.8,
       "undernourishment_pct": 8,
-      "suicide_rate": 16,
+      "suicide_rate": 13.7,
       "sanitation_access_pct": 92.53
     },
     "MKD": {
@@ -2045,7 +2043,7 @@
       "health_expenditure_gdp": 7.43,
       "dpt3_immunization_pct": 85.3,
       "undernourishment_pct": 12.6,
-      "suicide_rate": 15.8,
+      "suicide_rate": 5.2,
       "sanitation_access_pct": 12.11
     },
     "BHR": {
@@ -2059,7 +2057,7 @@
       "health_expenditure_gdp": 4,
       "dpt3_immunization_pct": 99,
       "undernourishment_pct": 8,
-      "suicide_rate": 11,
+      "suicide_rate": 2.5,
       "sanitation_access_pct": 93.35
     },
     "TTO": {
@@ -2073,7 +2071,7 @@
       "health_expenditure_gdp": 7.53,
       "dpt3_immunization_pct": 88,
       "undernourishment_pct": 11.2,
-      "suicide_rate": 10.9,
+      "suicide_rate": 12.7,
       "sanitation_access_pct": 38.02
     },
     "TLS": {
@@ -2087,7 +2085,7 @@
       "health_expenditure_gdp": 9.6,
       "dpt3_immunization_pct": 84.3,
       "undernourishment_pct": 15.6,
-      "suicide_rate": 10.6,
+      "suicide_rate": 5,
       "sanitation_access_pct": 69.6
     },
     "CYP": {
@@ -2101,7 +2099,7 @@
       "health_expenditure_gdp": 8.12,
       "dpt3_immunization_pct": 90.2,
       "undernourishment_pct": 6.8,
-      "suicide_rate": 11.1,
+      "suicide_rate": 3.8,
       "sanitation_access_pct": 76.97
     },
     "EST": {
@@ -2115,7 +2113,7 @@
       "health_expenditure_gdp": 7.47,
       "dpt3_immunization_pct": 90.3,
       "undernourishment_pct": 6.7,
-      "suicide_rate": 16.1,
+      "suicide_rate": 14,
       "sanitation_access_pct": 90.56
     },
     "MUS": {
@@ -2129,7 +2127,7 @@
       "health_expenditure_gdp": 5.57,
       "dpt3_immunization_pct": 87.3,
       "undernourishment_pct": 10.9,
-      "suicide_rate": 10.9,
+      "suicide_rate": 10.5,
       "sanitation_access_pct": 78.9
     },
     "SWZ": {
@@ -2143,7 +2141,7 @@
       "health_expenditure_gdp": 7.5,
       "dpt3_immunization_pct": 77.9,
       "undernourishment_pct": 21.4,
-      "suicide_rate": 10.3,
+      "suicide_rate": 23,
       "sanitation_access_pct": 60.84
     },
     "DJI": {
@@ -2157,7 +2155,7 @@
       "health_expenditure_gdp": 2.28,
       "dpt3_immunization_pct": 74.4,
       "undernourishment_pct": 27.2,
-      "suicide_rate": 9.9,
+      "suicide_rate": 19.5,
       "sanitation_access_pct": 39.66
     },
     "FJI": {
@@ -2171,7 +2169,7 @@
       "health_expenditure_gdp": 3.62,
       "dpt3_immunization_pct": 85.1,
       "undernourishment_pct": 13.5,
-      "suicide_rate": 10.7,
+      "suicide_rate": 8.6,
       "sanitation_access_pct": 48.5
     },
     "COM": {
@@ -2185,7 +2183,7 @@
       "health_expenditure_gdp": 6.55,
       "dpt3_immunization_pct": 75.6,
       "undernourishment_pct": 25.8,
-      "suicide_rate": 10,
+      "suicide_rate": 20.8,
       "sanitation_access_pct": 49.36
     },
     "GUY": {
@@ -2199,7 +2197,7 @@
       "health_expenditure_gdp": 2.47,
       "dpt3_immunization_pct": 81.3,
       "undernourishment_pct": 18,
-      "suicide_rate": 10.5,
+      "suicide_rate": 54.8,
       "sanitation_access_pct": 43.44
     },
     "BTN": {
@@ -2213,7 +2211,7 @@
       "health_expenditure_gdp": 4.42,
       "dpt3_immunization_pct": 78.9,
       "undernourishment_pct": 20.2,
-      "suicide_rate": 10.3,
+      "suicide_rate": 7.7,
       "sanitation_access_pct": 49.48
     },
     "SLB": {
@@ -2227,7 +2225,7 @@
       "health_expenditure_gdp": 5.36,
       "dpt3_immunization_pct": 76.5,
       "undernourishment_pct": 23.6,
-      "suicide_rate": 10.1,
+      "suicide_rate": 14.2,
       "sanitation_access_pct": 51.6
     },
     "LUX": {
@@ -2241,7 +2239,7 @@
       "health_expenditure_gdp": 5.79,
       "dpt3_immunization_pct": 99,
       "undernourishment_pct": 3.8,
-      "suicide_rate": 16.3,
+      "suicide_rate": 9.2,
       "sanitation_access_pct": 96.32
     },
     "MNE": {
@@ -2255,7 +2253,7 @@
       "health_expenditure_gdp": 9.65,
       "dpt3_immunization_pct": 87.8,
       "undernourishment_pct": 9.7,
-      "suicide_rate": 15.9,
+      "suicide_rate": 16.8,
       "sanitation_access_pct": 50.87
     },
     "SUR": {
@@ -2269,7 +2267,7 @@
       "health_expenditure_gdp": 5.41,
       "dpt3_immunization_pct": 84.7,
       "undernourishment_pct": 14.6,
-      "suicide_rate": 10.7,
+      "suicide_rate": 35,
       "sanitation_access_pct": 25.13
     },
     "CPV": {
@@ -2283,7 +2281,7 @@
       "health_expenditure_gdp": 5.85,
       "dpt3_immunization_pct": 83.3,
       "undernourishment_pct": 15.6,
-      "suicide_rate": 10.6,
+      "suicide_rate": 19.3,
       "sanitation_access_pct": 68.8
     },
     "MDV": {
@@ -2297,7 +2295,7 @@
       "health_expenditure_gdp": 9.25,
       "dpt3_immunization_pct": 99,
       "undernourishment_pct": 14.7,
-      "suicide_rate": 10.7,
+      "suicide_rate": 3.3,
       "sanitation_access_pct": 71.5
     },
     "MLT": {
@@ -2311,7 +2309,7 @@
       "health_expenditure_gdp": 8.84,
       "dpt3_immunization_pct": 99,
       "undernourishment_pct": 6.3,
-      "suicide_rate": 11.1,
+      "suicide_rate": 6.1,
       "sanitation_access_pct": 100
     },
     "BRN": {
@@ -2325,7 +2323,7 @@
       "health_expenditure_gdp": 2.23,
       "dpt3_immunization_pct": 99,
       "undernourishment_pct": 7.6,
-      "suicide_rate": 11.1,
+      "suicide_rate": 3,
       "sanitation_access_pct": 86.3
     },
     "BLZ": {
@@ -2339,7 +2337,7 @@
       "health_expenditure_gdp": 4.15,
       "dpt3_immunization_pct": 83.2,
       "undernourishment_pct": 15.2,
-      "suicide_rate": 10.6,
+      "suicide_rate": 9.5,
       "sanitation_access_pct": 69.3
     },
     "BHS": {
@@ -2353,7 +2351,7 @@
       "health_expenditure_gdp": 6.3,
       "dpt3_immunization_pct": 88,
       "undernourishment_pct": 10,
-      "suicide_rate": 10.9,
+      "suicide_rate": 2.4,
       "sanitation_access_pct": 80.8
     },
     "ISL": {
@@ -2367,7 +2365,7 @@
       "health_expenditure_gdp": 8.71,
       "dpt3_immunization_pct": 97,
       "undernourishment_pct": 2.5,
-      "suicide_rate": 16.4,
+      "suicide_rate": 10.4,
       "sanitation_access_pct": 97.4
     },
     "VUT": {
@@ -2381,7 +2379,7 @@
       "health_expenditure_gdp": 4.12,
       "dpt3_immunization_pct": 80,
       "undernourishment_pct": 20.6,
-      "suicide_rate": 10.3,
+      "suicide_rate": 16.4,
       "sanitation_access_pct": 58.7
     },
     "BRB": {
@@ -2395,7 +2393,7 @@
       "health_expenditure_gdp": 5.4,
       "dpt3_immunization_pct": 88.2,
       "undernourishment_pct": 10.4,
-      "suicide_rate": 10.9,
+      "suicide_rate": 4.5,
       "sanitation_access_pct": 80.4
     },
     "STP": {
@@ -2409,7 +2407,7 @@
       "health_expenditure_gdp": 5.77,
       "dpt3_immunization_pct": 79.4,
       "undernourishment_pct": 21.4,
-      "suicide_rate": 10.3,
+      "suicide_rate": 2.3,
       "sanitation_access_pct": 34.69
     },
     "WSM": {
@@ -2423,7 +2421,7 @@
       "health_expenditure_gdp": 6.78,
       "dpt3_immunization_pct": 84.9,
       "undernourishment_pct": 14.9,
-      "suicide_rate": 10.6,
+      "suicide_rate": 12.1,
       "sanitation_access_pct": 44.12
     },
     "LCA": {
@@ -2437,7 +2435,7 @@
       "health_expenditure_gdp": 4.73,
       "dpt3_immunization_pct": 99,
       "undernourishment_pct": 13.2,
-      "suicide_rate": 10.7,
+      "suicide_rate": 7.6,
       "sanitation_access_pct": 73.7
     },
     "KIR": {
@@ -2451,7 +2449,7 @@
       "health_expenditure_gdp": 10.95,
       "dpt3_immunization_pct": 79.9,
       "undernourishment_pct": 20.2,
-      "suicide_rate": 10.3,
+      "suicide_rate": 18,
       "sanitation_access_pct": 24.65
     },
     "GRD": {
@@ -2465,7 +2463,7 @@
       "health_expenditure_gdp": 4.65,
       "dpt3_immunization_pct": 99,
       "undernourishment_pct": 11.9,
-      "suicide_rate": 10.8,
+      "suicide_rate": 5.5,
       "sanitation_access_pct": 76.9
     },
     "VCT": {
@@ -2479,7 +2477,7 @@
       "health_expenditure_gdp": 4.44,
       "dpt3_immunization_pct": 99,
       "undernourishment_pct": 14.4,
-      "suicide_rate": 10.7,
+      "suicide_rate": 0.2,
       "sanitation_access_pct": 71.4
     },
     "FSM": {
@@ -2493,7 +2491,7 @@
       "health_expenditure_gdp": 12.88,
       "dpt3_immunization_pct": 83.8,
       "undernourishment_pct": 15.6,
-      "suicide_rate": 10.6,
+      "suicide_rate": 14.6,
       "sanitation_access_pct": 69.2
     },
     "SYC": {
@@ -2507,7 +2505,7 @@
       "health_expenditure_gdp": 4.48,
       "dpt3_immunization_pct": 99,
       "undernourishment_pct": 10.6,
-      "suicide_rate": 10.9,
+      "suicide_rate": 8.4,
       "sanitation_access_pct": 80.5
     },
     "ATG": {
@@ -2521,7 +2519,7 @@
       "health_expenditure_gdp": 3.91,
       "dpt3_immunization_pct": 86.3,
       "undernourishment_pct": 11.4,
-      "suicide_rate": 10.8,
+      "suicide_rate": 1.4,
       "sanitation_access_pct": 77.4
     },
     "AND": {
@@ -2534,7 +2532,6 @@
       "health_expenditure_gdp": 7.7,
       "dpt3_immunization_pct": 91.3,
       "undernourishment_pct": 7.4,
-      "suicide_rate": 16.1,
       "sanitation_access_pct": 100
     },
     "DMA": {
@@ -2547,7 +2544,6 @@
       "health_expenditure_gdp": 5.01,
       "dpt3_immunization_pct": 84.5,
       "undernourishment_pct": 14.8,
-      "suicide_rate": 10.6,
       "sanitation_access_pct": 70.9
     },
     "MHL": {
@@ -2560,7 +2556,6 @@
       "health_expenditure_gdp": 13.41,
       "dpt3_immunization_pct": 83.7,
       "undernourishment_pct": 15.2,
-      "suicide_rate": 10.6,
       "sanitation_access_pct": 69.7
     },
     "KNA": {
@@ -2573,7 +2568,6 @@
       "health_expenditure_gdp": 5.74,
       "dpt3_immunization_pct": 87.2,
       "undernourishment_pct": 11.5,
-      "suicide_rate": 10.8,
       "sanitation_access_pct": 77.9
     },
     "MCO": {
@@ -2586,7 +2580,6 @@
       "health_expenditure_gdp": 3.12,
       "dpt3_immunization_pct": 99,
       "undernourishment_pct": 15.6,
-      "suicide_rate": 15.6,
       "sanitation_access_pct": 100
     },
     "LIE": {
@@ -2599,7 +2592,6 @@
       "health_expenditure_gdp": 5.71,
       "dpt3_immunization_pct": 93.3,
       "undernourishment_pct": 4.4,
-      "suicide_rate": 16.2,
       "sanitation_access_pct": 96.3
     },
     "SMR": {
@@ -2612,7 +2604,6 @@
       "health_expenditure_gdp": 6.61,
       "dpt3_immunization_pct": 83.8,
       "undernourishment_pct": 15.6,
-      "suicide_rate": 15.6,
       "sanitation_access_pct": 90.19
     },
     "PLW": {
@@ -2625,7 +2616,6 @@
       "health_expenditure_gdp": 10.85,
       "dpt3_immunization_pct": 88.6,
       "undernourishment_pct": 10.5,
-      "suicide_rate": 10.9,
       "sanitation_access_pct": 80.6
     },
     "NRU": {
@@ -2638,7 +2628,6 @@
       "health_expenditure_gdp": 18.21,
       "dpt3_immunization_pct": 83.3,
       "undernourishment_pct": 15.6,
-      "suicide_rate": 10.6,
       "sanitation_access_pct": 33.16
     },
     "TUV": {
@@ -2651,7 +2640,6 @@
       "health_expenditure_gdp": 27.09,
       "dpt3_immunization_pct": 84.3,
       "undernourishment_pct": 15.6,
-      "suicide_rate": 10.6,
       "sanitation_access_pct": 39.71
     },
     "VAT": {
@@ -2664,7 +2652,6 @@
       "health_expenditure_gdp": 6.86,
       "dpt3_immunization_pct": 84.3,
       "undernourishment_pct": 15.6,
-      "suicide_rate": 15.6,
       "sanitation_access_pct": 69.6
     },
     "BFA": {
@@ -2678,7 +2665,7 @@
       "health_expenditure_gdp": 7.8,
       "dpt3_immunization_pct": 71.1,
       "undernourishment_pct": 30,
-      "suicide_rate": 9.8,
+      "suicide_rate": 19.7,
       "sanitation_access_pct": 24.72
     },
     "KHM": {
@@ -2692,7 +2679,7 @@
       "health_expenditure_gdp": 4.62,
       "dpt3_immunization_pct": 77.6,
       "undernourishment_pct": 21.7,
-      "suicide_rate": 10.2,
+      "suicide_rate": 5.2,
       "sanitation_access_pct": 51.6
     },
     "LBN": {
@@ -2706,7 +2693,7 @@
       "health_expenditure_gdp": 5.57,
       "dpt3_immunization_pct": 85.3,
       "undernourishment_pct": 12.6,
-      "suicide_rate": 10.8,
+      "suicide_rate": 1.2,
       "sanitation_access_pct": 25.67
     },
     "MWI": {
@@ -2720,7 +2707,7 @@
       "health_expenditure_gdp": 6.53,
       "dpt3_immunization_pct": 73.5,
       "undernourishment_pct": 27.2,
-      "suicide_rate": 9.9,
+      "suicide_rate": 21.5,
       "sanitation_access_pct": 46.15
     },
     "MDA": {
@@ -2734,7 +2721,7 @@
       "health_expenditure_gdp": 6.74,
       "dpt3_immunization_pct": 83.8,
       "undernourishment_pct": 15.6,
-      "suicide_rate": 15.6,
+      "suicide_rate": 13.5,
       "sanitation_access_pct": 69.2
     },
     "TON": {
@@ -2748,7 +2735,7 @@
       "health_expenditure_gdp": 7.36,
       "dpt3_immunization_pct": 84.4,
       "undernourishment_pct": 14.2,
-      "suicide_rate": 10.7,
+      "suicide_rate": 4.1,
       "sanitation_access_pct": 31.25
     },
     "XKX": {
@@ -2761,7 +2748,6 @@
       "health_expenditure_gdp": 6.86,
       "dpt3_immunization_pct": 84.3,
       "undernourishment_pct": 15.6,
-      "suicide_rate": 15.6,
       "sanitation_access_pct": 69.6
     }
   }

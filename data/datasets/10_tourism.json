@@ -3,800 +3,2538 @@
   "updatedAt": "2026-11-24T10:00:00.000Z",
   "year": 2024,
   "source": "Official UN DESA / World Bank / IMF / WHO / UNESCO / WIPO / SIPRI / UNDP 2024",
-  "indicatorsCount": 2,
+  "indicatorsCount": 12,
   "countriesCount": 198,
   "countries": {
     "IND": {
-      "hotel_rooms_count": 340,
-      "tourism_gdp_share_pct": 2.6
+      "tourist_arrivals": 20.44,
+      "tourism_receipts": 32.2,
+      "cruise_passengers": 180,
+      "tourist_intensity": 0.02,
+      "hotel_rooms_count": 121.3,
+      "air_passengers_carried": 155,
+      "unesco_world_heritage": 43,
+      "ecotourism_sites_count": 30,
+      "museum_visits_annual": 467.2,
+      "tourism_gdp_share_pct": 6.6,
+      "travel_tourism_dev_idx": 4.32,
+      "visa_free_access_destinations": 117
     },
     "CHN": {
-      "hotel_rooms_count": 1700,
-      "tourism_gdp_share_pct": 7.5
+      "tourist_arrivals": 64.9,
+      "tourism_receipts": 34,
+      "cruise_passengers": 931,
+      "tourist_intensity": 0.05,
+      "hotel_rooms_count": 16500,
+      "air_passengers_carried": 620,
+      "unesco_world_heritage": 59,
+      "ecotourism_sites_count": 45,
+      "museum_visits_annual": 559.2,
+      "tourism_gdp_share_pct": 9,
+      "travel_tourism_dev_idx": 4.94,
+      "visa_free_access_destinations": 143
     },
     "USA": {
-      "hotel_rooms_count": 5400,
-      "tourism_gdp_share_pct": 2.97
+      "tourist_arrivals": 72.4,
+      "tourism_receipts": 175.9,
+      "cruise_passengers": 16900,
+      "tourist_intensity": 0.21,
+      "hotel_rooms_count": 5652.5,
+      "air_passengers_carried": 862,
+      "unesco_world_heritage": 26,
+      "ecotourism_sites_count": 45,
+      "museum_visits_annual": 160.1,
+      "tourism_gdp_share_pct": 8.8,
+      "travel_tourism_dev_idx": 5.24,
+      "visa_free_access_destinations": 186
     },
     "IDN": {
-      "hotel_rooms_count": 360,
-      "tourism_gdp_share_pct": 2.24
+      "tourist_arrivals": 13.6,
+      "tourism_receipts": 17.81,
+      "tourist_intensity": 0.05,
+      "hotel_rooms_count": 750.3,
+      "air_passengers_carried": 76,
+      "unesco_world_heritage": 18,
+      "ecotourism_sites_count": 20,
+      "museum_visits_annual": 101.1,
+      "tourism_gdp_share_pct": 5.8,
+      "travel_tourism_dev_idx": 4.52,
+      "visa_free_access_destinations": 130
     },
     "PAK": {
-      "hotel_rooms_count": 759,
-      "tourism_gdp_share_pct": 5.5
+      "tourist_arrivals": 0.97,
+      "tourism_receipts": 4.6,
+      "tourist_intensity": 0.02,
+      "hotel_rooms_count": 8.1,
+      "air_passengers_carried": 52,
+      "unesco_world_heritage": 6,
+      "ecotourism_sites_count": 12,
+      "museum_visits_annual": 67.8,
+      "tourism_gdp_share_pct": 1.88,
+      "travel_tourism_dev_idx": 3.71,
+      "visa_free_access_destinations": 98
     },
     "NGA": {
-      "hotel_rooms_count": 670,
-      "tourism_gdp_share_pct": 4.29
+      "tourist_arrivals": 0.54,
+      "tourism_receipts": 3.14,
+      "tourist_intensity": 0.02,
+      "hotel_rooms_count": 16.7,
+      "air_passengers_carried": 46.4,
+      "unesco_world_heritage": 10,
+      "ecotourism_sites_count": 17,
+      "museum_visits_annual": 63.8,
+      "tourism_gdp_share_pct": 4.29,
+      "travel_tourism_dev_idx": 4.05,
+      "visa_free_access_destinations": 100
     },
     "BRA": {
-      "hotel_rooms_count": 410,
-      "tourism_gdp_share_pct": 8.5
+      "tourist_arrivals": 6.7,
+      "tourism_receipts": 25,
+      "cruise_passengers": 740,
+      "tourist_intensity": 0.03,
+      "hotel_rooms_count": 1040.4,
+      "air_passengers_carried": 84,
+      "unesco_world_heritage": 24,
+      "ecotourism_sites_count": 45,
+      "museum_visits_annual": 80.6,
+      "tourism_gdp_share_pct": 7.7,
+      "travel_tourism_dev_idx": 4.57,
+      "visa_free_access_destinations": 138
     },
     "BGD": {
-      "hotel_rooms_count": 593,
-      "tourism_gdp_share_pct": 3.02
+      "tourist_arrivals": 0.32,
+      "tourism_receipts": 5.56,
+      "tourist_intensity": 0.02,
+      "hotel_rooms_count": 86.8,
+      "air_passengers_carried": 42.6,
+      "unesco_world_heritage": 4,
+      "ecotourism_sites_count": 10,
+      "museum_visits_annual": 58.1,
+      "tourism_gdp_share_pct": 3.02,
+      "travel_tourism_dev_idx": 4.08,
+      "visa_free_access_destinations": 122
     },
     "RUS": {
-      "hotel_rooms_count": 390,
-      "tourism_gdp_share_pct": 2.51
+      "tourist_arrivals": 19.94,
+      "tourism_receipts": 24.77,
+      "tourist_intensity": 0.14,
+      "air_passengers_carried": 55,
+      "unesco_world_heritage": 32,
+      "ecotourism_sites_count": 45,
+      "museum_visits_annual": 59.4,
+      "tourism_gdp_share_pct": 2.8,
+      "travel_tourism_dev_idx": 4.5,
+      "visa_free_access_destinations": 149
     },
     "ETH": {
-      "hotel_rooms_count": 387,
-      "tourism_gdp_share_pct": 2.61
+      "tourist_arrivals": 0.54,
+      "tourism_receipts": 2.06,
+      "tourist_intensity": 0.02,
+      "air_passengers_carried": 26.9,
+      "unesco_world_heritage": 5,
+      "ecotourism_sites_count": 10,
+      "museum_visits_annual": 32.5,
+      "tourism_gdp_share_pct": 2.61,
+      "travel_tourism_dev_idx": 3.58,
+      "visa_free_access_destinations": 90
     },
     "MEX": {
-      "hotel_rooms_count": 520,
-      "tourism_gdp_share_pct": 8.46
+      "tourist_arrivals": 45,
+      "tourism_receipts": 30.8,
+      "cruise_passengers": 4600,
+      "tourist_intensity": 0.34,
+      "hotel_rooms_count": 903.2,
+      "air_passengers_carried": 63,
+      "unesco_world_heritage": 35,
+      "ecotourism_sites_count": 18,
+      "museum_visits_annual": 51.1,
+      "tourism_gdp_share_pct": 14.9,
+      "travel_tourism_dev_idx": 4.71,
+      "visa_free_access_destinations": 142
     },
     "JPN": {
-      "hotel_rooms_count": 600,
-      "tourism_gdp_share_pct": 1.2
+      "tourist_arrivals": 36.9,
+      "tourism_receipts": 38.6,
+      "cruise_passengers": 250,
+      "tourist_intensity": 0.3,
+      "hotel_rooms_count": 1729.1,
+      "air_passengers_carried": 98,
+      "unesco_world_heritage": 26,
+      "ecotourism_sites_count": 12,
+      "museum_visits_annual": 56.9,
+      "tourism_gdp_share_pct": 7.7,
+      "travel_tourism_dev_idx": 5.09,
+      "visa_free_access_destinations": 192
     },
     "PHL": {
-      "hotel_rooms_count": 463,
-      "tourism_gdp_share_pct": 8.59
+      "tourist_arrivals": 2.65,
+      "tourism_receipts": 5.76,
+      "tourist_intensity": 0.02,
+      "hotel_rooms_count": 217.8,
+      "air_passengers_carried": 34,
+      "unesco_world_heritage": 8,
+      "ecotourism_sites_count": 7,
+      "museum_visits_annual": 42.3,
+      "tourism_gdp_share_pct": 11.5,
+      "travel_tourism_dev_idx": 4.43,
+      "visa_free_access_destinations": 129
     },
     "EGY": {
-      "hotel_rooms_count": 225,
-      "tourism_gdp_share_pct": 2.04
+      "tourist_arrivals": 15.8,
+      "tourism_receipts": 4.28,
+      "tourist_intensity": 0.14,
+      "hotel_rooms_count": 226.9,
+      "air_passengers_carried": 29.9,
+      "unesco_world_heritage": 11,
+      "ecotourism_sites_count": 14,
+      "museum_visits_annual": 42.4,
+      "tourism_gdp_share_pct": 8.5,
+      "travel_tourism_dev_idx": 4.56,
+      "visa_free_access_destinations": 132
     },
     "COD": {
-      "hotel_rooms_count": 296,
-      "tourism_gdp_share_pct": 9.5
+      "tourist_arrivals": 0.48,
+      "tourism_receipts": 0.9,
+      "tourist_intensity": 0.02,
+      "air_passengers_carried": 20.2,
+      "unesco_world_heritage": 14,
+      "ecotourism_sites_count": 28,
+      "museum_visits_annual": 38.2,
+      "tourism_gdp_share_pct": 0.1,
+      "travel_tourism_dev_idx": 4.48,
+      "visa_free_access_destinations": 127
     },
     "VNM": {
-      "hotel_rooms_count": 416,
-      "tourism_gdp_share_pct": 1.97
+      "tourist_arrivals": 17.5,
+      "tourism_receipts": 5.69,
+      "tourist_intensity": 0.17,
+      "hotel_rooms_count": 813.1,
+      "air_passengers_carried": 30.8,
+      "unesco_world_heritage": 6,
+      "ecotourism_sites_count": 12,
+      "museum_visits_annual": 36.7,
+      "tourism_gdp_share_pct": 6.5,
+      "travel_tourism_dev_idx": 4.31,
+      "visa_free_access_destinations": 132
     },
     "IRN": {
-      "hotel_rooms_count": 391,
-      "tourism_gdp_share_pct": 8.5
+      "tourist_arrivals": 0.88,
+      "tourism_receipts": 5.67,
+      "tourist_intensity": 0.02,
+      "hotel_rooms_count": 161.9,
+      "air_passengers_carried": 29.2,
+      "unesco_world_heritage": 28,
+      "ecotourism_sites_count": 24,
+      "museum_visits_annual": 36.5,
+      "tourism_gdp_share_pct": 1.61,
+      "travel_tourism_dev_idx": 4.67,
+      "visa_free_access_destinations": 145
     },
     "TUR": {
-      "hotel_rooms_count": 640,
-      "tourism_gdp_share_pct": 4.4
+      "tourist_arrivals": 60.6,
+      "tourism_receipts": 49.5,
+      "cruise_passengers": 1500,
+      "tourist_intensity": 0.69,
+      "hotel_rooms_count": 877.5,
+      "air_passengers_carried": 92,
+      "unesco_world_heritage": 21,
+      "ecotourism_sites_count": 16,
+      "museum_visits_annual": 37.4,
+      "tourism_gdp_share_pct": 11.8,
+      "travel_tourism_dev_idx": 4.67,
+      "visa_free_access_destinations": 156
     },
     "DEU": {
-      "hotel_rooms_count": 990,
-      "tourism_gdp_share_pct": 2.16
+      "tourist_arrivals": 37.5,
+      "tourism_receipts": 37.4,
+      "cruise_passengers": 2570,
+      "tourist_intensity": 0.44,
+      "hotel_rooms_count": 994.7,
+      "air_passengers_carried": 105,
+      "unesco_world_heritage": 54,
+      "ecotourism_sites_count": 11,
+      "museum_visits_annual": 40.2,
+      "tourism_gdp_share_pct": 11.2,
+      "travel_tourism_dev_idx": 5,
+      "visa_free_access_destinations": 192
     },
     "THA": {
-      "hotel_rooms_count": 400,
-      "tourism_gdp_share_pct": 12.8
+      "tourist_arrivals": 35.5,
+      "tourism_receipts": 29.6,
+      "tourist_intensity": 0.5,
+      "hotel_rooms_count": 801.5,
+      "air_passengers_carried": 28.4,
+      "unesco_world_heritage": 7,
+      "ecotourism_sites_count": 11,
+      "museum_visits_annual": 28.8,
+      "tourism_gdp_share_pct": 12.8,
+      "travel_tourism_dev_idx": 4.53,
+      "visa_free_access_destinations": 146
     },
     "GBR": {
-      "hotel_rooms_count": 940,
-      "tourism_gdp_share_pct": 1.77
+      "tourist_arrivals": 41.8,
+      "tourism_receipts": 73.9,
+      "cruise_passengers": 2400,
+      "tourist_intensity": 0.61,
+      "hotel_rooms_count": 833.2,
+      "air_passengers_carried": 125,
+      "unesco_world_heritage": 35,
+      "ecotourism_sites_count": 7,
+      "museum_visits_annual": 32.1,
+      "tourism_gdp_share_pct": 10,
+      "travel_tourism_dev_idx": 4.96,
+      "visa_free_access_destinations": 190
     },
     "TZA": {
-      "hotel_rooms_count": 199,
-      "tourism_gdp_share_pct": 9.5
+      "tourist_arrivals": 2.1,
+      "tourism_receipts": 1.05,
+      "tourist_intensity": 0.03,
+      "hotel_rooms_count": 9.5,
+      "air_passengers_carried": 13.8,
+      "unesco_world_heritage": 8,
+      "ecotourism_sites_count": 14,
+      "museum_visits_annual": 18.4,
+      "tourism_gdp_share_pct": 2.31,
+      "travel_tourism_dev_idx": 4.03,
+      "visa_free_access_destinations": 98
     },
     "FRA": {
-      "hotel_rooms_count": 660,
-      "tourism_gdp_share_pct": 3.56
+      "tourist_arrivals": 102,
+      "tourism_receipts": 68.6,
+      "cruise_passengers": 573,
+      "tourist_intensity": 1.53,
+      "hotel_rooms_count": 679.6,
+      "air_passengers_carried": 69,
+      "unesco_world_heritage": 53,
+      "ecotourism_sites_count": 8,
+      "museum_visits_annual": 30.3,
+      "tourism_gdp_share_pct": 9.1,
+      "travel_tourism_dev_idx": 5.07,
+      "visa_free_access_destinations": 192
     },
     "ZAF": {
-      "hotel_rooms_count": 291,
-      "tourism_gdp_share_pct": 3.54
+      "tourist_arrivals": 8.9,
+      "tourism_receipts": 4.58,
+      "cruise_passengers": 95,
+      "tourist_intensity": 0.14,
+      "hotel_rooms_count": 75.8,
+      "air_passengers_carried": 21.9,
+      "unesco_world_heritage": 8,
+      "ecotourism_sites_count": 12,
+      "museum_visits_annual": 22.9,
+      "tourism_gdp_share_pct": 8.4,
+      "travel_tourism_dev_idx": 4.21,
+      "visa_free_access_destinations": 130
     },
     "ITA": {
-      "hotel_rooms_count": 1090,
-      "tourism_gdp_share_pct": 5.71
+      "tourist_arrivals": 57.9,
+      "tourism_receipts": 55.9,
+      "cruise_passengers": 1150,
+      "tourist_intensity": 0.98,
+      "hotel_rooms_count": 1098.5,
+      "air_passengers_carried": 52,
+      "unesco_world_heritage": 60,
+      "ecotourism_sites_count": 10,
+      "museum_visits_annual": 26.9,
+      "tourism_gdp_share_pct": 10.5,
+      "travel_tourism_dev_idx": 4.9,
+      "visa_free_access_destinations": 192
     },
     "KEN": {
-      "hotel_rooms_count": 178,
-      "tourism_gdp_share_pct": 4.4
+      "tourist_arrivals": 1.36,
+      "tourism_receipts": 1.39,
+      "tourist_intensity": 0.02,
+      "hotel_rooms_count": 23.1,
+      "air_passengers_carried": 12.6,
+      "unesco_world_heritage": 5,
+      "ecotourism_sites_count": 13,
+      "museum_visits_annual": 16.6,
+      "tourism_gdp_share_pct": 7.3,
+      "travel_tourism_dev_idx": 4.01,
+      "visa_free_access_destinations": 107
     },
     "MMR": {
-      "hotel_rooms_count": 159,
-      "tourism_gdp_share_pct": 6.5
+      "tourist_arrivals": 0.81,
+      "tourism_receipts": 0.88,
+      "tourist_intensity": 0.02,
+      "air_passengers_carried": 11,
+      "unesco_world_heritage": 4,
+      "ecotourism_sites_count": 9,
+      "museum_visits_annual": 15.8,
+      "tourism_gdp_share_pct": 3.1,
+      "travel_tourism_dev_idx": 3.9,
+      "visa_free_access_destinations": 105
     },
     "COL": {
-      "hotel_rooms_count": 267,
-      "tourism_gdp_share_pct": 2.35
+      "tourist_arrivals": 6.5,
+      "tourism_receipts": 4.73,
+      "cruise_passengers": 300,
+      "tourist_intensity": 0.12,
+      "hotel_rooms_count": 323.8,
+      "air_passengers_carried": 20.4,
+      "unesco_world_heritage": 10,
+      "ecotourism_sites_count": 17,
+      "museum_visits_annual": 20,
+      "tourism_gdp_share_pct": 7.7,
+      "travel_tourism_dev_idx": 4.48,
+      "visa_free_access_destinations": 138
     },
     "KOR": {
-      "hotel_rooms_count": 220,
-      "tourism_gdp_share_pct": 2.5
+      "tourist_arrivals": 16.4,
+      "tourism_receipts": 21.23,
+      "cruise_passengers": 200,
+      "tourist_intensity": 0.32,
+      "hotel_rooms_count": 217.2,
+      "air_passengers_carried": 61,
+      "unesco_world_heritage": 16,
+      "ecotourism_sites_count": 5,
+      "museum_visits_annual": 24,
+      "tourism_gdp_share_pct": 3.9,
+      "travel_tourism_dev_idx": 4.8,
+      "visa_free_access_destinations": 191
     },
     "UGA": {
-      "hotel_rooms_count": 142,
-      "tourism_gdp_share_pct": 2.53
+      "tourist_arrivals": 1.4,
+      "tourism_receipts": 0.69,
+      "tourist_intensity": 0.03,
+      "air_passengers_carried": 9.8,
+      "unesco_world_heritage": 2,
+      "ecotourism_sites_count": 9,
+      "museum_visits_annual": 12.9,
+      "tourism_gdp_share_pct": 3.2,
+      "travel_tourism_dev_idx": 3.72,
+      "visa_free_access_destinations": 94
     },
     "SDN": {
-      "hotel_rooms_count": 162,
-      "tourism_gdp_share_pct": 9.5
+      "tourist_arrivals": 0.84,
+      "tourism_receipts": 1.41,
+      "tourist_intensity": 0.02,
+      "air_passengers_carried": 11.5,
+      "unesco_world_heritage": 12,
+      "ecotourism_sites_count": 22,
+      "museum_visits_annual": 12.4,
+      "tourism_gdp_share_pct": 1.7,
+      "travel_tourism_dev_idx": 3.93,
+      "visa_free_access_destinations": 91
     },
     "ESP": {
-      "hotel_rooms_count": 940,
-      "tourism_gdp_share_pct": 5.5
+      "tourist_arrivals": 93.8,
+      "tourism_receipts": 92,
+      "cruise_passengers": 610,
+      "tourist_intensity": 1.96,
+      "hotel_rooms_count": 966.7,
+      "air_passengers_carried": 85,
+      "unesco_world_heritage": 50,
+      "ecotourism_sites_count": 13,
+      "museum_visits_annual": 21.8,
+      "tourism_gdp_share_pct": 15.6,
+      "travel_tourism_dev_idx": 5.18,
+      "visa_free_access_destinations": 192
     },
     "ARG": {
-      "hotel_rooms_count": 327,
-      "tourism_gdp_share_pct": 1.68
+      "tourist_arrivals": 6.6,
+      "tourism_receipts": 7.35,
+      "cruise_passengers": 450,
+      "tourist_intensity": 0.14,
+      "hotel_rooms_count": 270.6,
+      "air_passengers_carried": 25.8,
+      "unesco_world_heritage": 18,
+      "ecotourism_sites_count": 27,
+      "museum_visits_annual": 19.6,
+      "tourism_gdp_share_pct": 5.8,
+      "travel_tourism_dev_idx": 4.8,
+      "visa_free_access_destinations": 155
     },
     "DZA": {
-      "hotel_rooms_count": 199,
-      "tourism_gdp_share_pct": 1.39
+      "tourist_arrivals": 3.5,
+      "tourism_receipts": 2.98,
+      "tourist_intensity": 0.08,
+      "hotel_rooms_count": 12.1,
+      "air_passengers_carried": 14.9,
+      "unesco_world_heritage": 14,
+      "ecotourism_sites_count": 29,
+      "museum_visits_annual": 17.4,
+      "tourism_gdp_share_pct": 5.5,
+      "travel_tourism_dev_idx": 4.55,
+      "visa_free_access_destinations": 137
     },
     "IRQ": {
-      "hotel_rooms_count": 208,
-      "tourism_gdp_share_pct": 6.5
+      "tourist_arrivals": 0.89,
+      "tourism_receipts": 3.28,
+      "tourist_intensity": 0.02,
+      "air_passengers_carried": 15.6,
+      "unesco_world_heritage": 5,
+      "ecotourism_sites_count": 8,
+      "museum_visits_annual": 15.8,
+      "tourism_gdp_share_pct": 0.4,
+      "travel_tourism_dev_idx": 4.2,
+      "visa_free_access_destinations": 125
     },
     "AFG": {
-      "hotel_rooms_count": 112,
-      "tourism_gdp_share_pct": 6.5
+      "tourism_receipts": 0.27,
+      "tourist_intensity": 0.02,
+      "air_passengers_carried": 7.5,
+      "unesco_world_heritage": 4,
+      "ecotourism_sites_count": 15,
+      "museum_visits_annual": 10.6,
+      "tourism_gdp_share_pct": 0.4,
+      "travel_tourism_dev_idx": 3.67,
+      "visa_free_access_destinations": 91
     },
     "POL": {
-      "hotel_rooms_count": 165,
-      "tourism_gdp_share_pct": 2.3
+      "tourist_arrivals": 19.72,
+      "tourism_receipts": 10.24,
+      "cruise_passengers": 75,
+      "tourist_intensity": 0.49,
+      "hotel_rooms_count": 200.2,
+      "air_passengers_carried": 32,
+      "unesco_world_heritage": 17,
+      "ecotourism_sites_count": 6,
+      "museum_visits_annual": 17.6,
+      "tourism_gdp_share_pct": 4,
+      "travel_tourism_dev_idx": 4.67,
+      "visa_free_access_destinations": 160
     },
     "CAN": {
-      "hotel_rooms_count": 430,
-      "tourism_gdp_share_pct": 1.58
+      "tourist_arrivals": 20,
+      "tourism_receipts": 25,
+      "cruise_passengers": 1180,
+      "tourist_intensity": 0.5,
+      "hotel_rooms_count": 472,
+      "air_passengers_carried": 68,
+      "unesco_world_heritage": 22,
+      "ecotourism_sites_count": 45,
+      "museum_visits_annual": 18.6,
+      "tourism_gdp_share_pct": 5.6,
+      "travel_tourism_dev_idx": 4.81,
+      "visa_free_access_destinations": 187
     },
     "MAR": {
-      "hotel_rooms_count": 145,
-      "tourism_gdp_share_pct": 7.06
+      "tourist_arrivals": 17.4,
+      "tourism_receipts": 1.79,
+      "tourist_intensity": 0.46,
+      "hotel_rooms_count": 134.9,
+      "air_passengers_carried": 10.6,
+      "unesco_world_heritage": 7,
+      "ecotourism_sites_count": 14,
+      "museum_visits_annual": 13.3,
+      "tourism_gdp_share_pct": 6.5,
+      "travel_tourism_dev_idx": 4.47,
+      "visa_free_access_destinations": 127
     },
     "SAU": {
-      "hotel_rooms_count": 195,
-      "tourism_gdp_share_pct": 4.36
+      "tourist_arrivals": 29.7,
+      "tourism_receipts": 13.38,
+      "tourist_intensity": 0.79,
+      "hotel_rooms_count": 414.5,
+      "air_passengers_carried": 39.5,
+      "unesco_world_heritage": 18,
+      "ecotourism_sites_count": 28,
+      "museum_visits_annual": 16.4,
+      "tourism_gdp_share_pct": 9.9,
+      "travel_tourism_dev_idx": 4.8,
+      "visa_free_access_destinations": 159
     },
     "UKR": {
-      "hotel_rooms_count": 159,
-      "tourism_gdp_share_pct": 7.5
+      "tourist_arrivals": 2.48,
+      "tourism_receipts": 2.37,
+      "tourist_intensity": 0.07,
+      "air_passengers_carried": 11.8,
+      "unesco_world_heritage": 6,
+      "ecotourism_sites_count": 15,
+      "museum_visits_annual": 13.6,
+      "tourism_gdp_share_pct": 0.3,
+      "travel_tourism_dev_idx": 4.42,
+      "visa_free_access_destinations": 134
     },
     "AGO": {
-      "hotel_rooms_count": 124,
-      "tourism_gdp_share_pct": 5.5
+      "tourist_arrivals": 0.13,
+      "tourism_receipts": 1.12,
+      "tourist_intensity": 0.02,
+      "hotel_rooms_count": 15.9,
+      "air_passengers_carried": 8.9,
+      "unesco_world_heritage": 6,
+      "ecotourism_sites_count": 20,
+      "museum_visits_annual": 11,
+      "tourism_gdp_share_pct": 2.4,
+      "travel_tourism_dev_idx": 3.83,
+      "visa_free_access_destinations": 106
     },
     "UZB": {
-      "hotel_rooms_count": 123,
-      "tourism_gdp_share_pct": 6.5
+      "tourist_arrivals": 7.96,
+      "tourism_receipts": 1.19,
+      "tourist_intensity": 0.22,
+      "hotel_rooms_count": 24,
+      "air_passengers_carried": 8.8,
+      "unesco_world_heritage": 3,
+      "ecotourism_sites_count": 13,
+      "museum_visits_annual": 12.9,
+      "tourism_gdp_share_pct": 1.36,
+      "travel_tourism_dev_idx": 4.27,
+      "visa_free_access_destinations": 129
     },
     "YEM": {
-      "hotel_rooms_count": 96,
-      "tourism_gdp_share_pct": 5.5
+      "tourist_arrivals": 0.37,
+      "tourism_receipts": 0.36,
+      "tourist_intensity": 0.02,
+      "air_passengers_carried": 6.5,
+      "unesco_world_heritage": 2,
+      "ecotourism_sites_count": 7,
+      "museum_visits_annual": 8,
+      "tourism_gdp_share_pct": 0.5,
+      "travel_tourism_dev_idx": 3.47,
+      "visa_free_access_destinations": 82
     },
     "PER": {
-      "hotel_rooms_count": 185,
-      "tourism_gdp_share_pct": 2.52
+      "tourist_arrivals": 3.2,
+      "tourism_receipts": 3.48,
+      "tourist_intensity": 0.09,
+      "hotel_rooms_count": 301.6,
+      "air_passengers_carried": 14.2,
+      "unesco_world_heritage": 8,
+      "ecotourism_sites_count": 19,
+      "museum_visits_annual": 13,
+      "tourism_gdp_share_pct": 9.2,
+      "travel_tourism_dev_idx": 4.38,
+      "visa_free_access_destinations": 137
     },
     "MYS": {
-      "hotel_rooms_count": 243,
-      "tourism_gdp_share_pct": 4.45
+      "tourist_arrivals": 25,
+      "tourism_receipts": 5.45,
+      "cruise_passengers": 350,
+      "tourist_intensity": 0.72,
+      "hotel_rooms_count": 346.7,
+      "air_passengers_carried": 19.2,
+      "unesco_world_heritage": 9,
+      "ecotourism_sites_count": 11,
+      "museum_visits_annual": 14,
+      "tourism_gdp_share_pct": 12.5,
+      "travel_tourism_dev_idx": 4.78,
+      "visa_free_access_destinations": 147
     },
     "GHA": {
-      "hotel_rooms_count": 114,
-      "tourism_gdp_share_pct": 8.5
+      "tourist_arrivals": 0.92,
+      "tourism_receipts": 1.02,
+      "tourist_intensity": 0.03,
+      "hotel_rooms_count": 60.5,
+      "air_passengers_carried": 8.1,
+      "unesco_world_heritage": 5,
+      "ecotourism_sites_count": 5,
+      "museum_visits_annual": 10.3,
+      "tourism_gdp_share_pct": 1.89,
+      "travel_tourism_dev_idx": 4.1,
+      "visa_free_access_destinations": 108
     },
     "MOZ": {
-      "hotel_rooms_count": 94,
-      "tourism_gdp_share_pct": 4.02
+      "tourist_arrivals": 2.02,
+      "tourism_receipts": 0.35,
+      "tourist_intensity": 0.06,
+      "air_passengers_carried": 6.4,
+      "unesco_world_heritage": 4,
+      "ecotourism_sites_count": 12,
+      "museum_visits_annual": 7.6,
+      "tourism_gdp_share_pct": 4.02,
+      "travel_tourism_dev_idx": 3.5,
+      "visa_free_access_destinations": 80
     },
     "NPL": {
-      "hotel_rooms_count": 92,
-      "tourism_gdp_share_pct": 1.6
+      "tourist_arrivals": 0.61,
+      "tourism_receipts": 0.59,
+      "tourist_intensity": 0.02,
+      "hotel_rooms_count": 12.4,
+      "air_passengers_carried": 6.4,
+      "unesco_world_heritage": 5,
+      "ecotourism_sites_count": 3,
+      "museum_visits_annual": 9,
+      "tourism_gdp_share_pct": 1.6,
+      "travel_tourism_dev_idx": 4.13,
+      "visa_free_access_destinations": 104
     },
     "MDG": {
-      "hotel_rooms_count": 83,
-      "tourism_gdp_share_pct": 6.5
+      "tourist_arrivals": 0.38,
+      "tourism_receipts": 0.29,
+      "tourist_intensity": 0.02,
+      "air_passengers_carried": 5.7,
+      "unesco_world_heritage": 3,
+      "ecotourism_sites_count": 7,
+      "museum_visits_annual": 8.1,
+      "tourism_gdp_share_pct": 1,
+      "travel_tourism_dev_idx": 3.73,
+      "visa_free_access_destinations": 94
     },
     "CIV": {
-      "hotel_rooms_count": 105,
-      "tourism_gdp_share_pct": 1.5
+      "tourist_arrivals": 0.67,
+      "tourism_receipts": 1.05,
+      "tourist_intensity": 0.02,
+      "hotel_rooms_count": 78.6,
+      "air_passengers_carried": 7.6,
+      "unesco_world_heritage": 3,
+      "ecotourism_sites_count": 6,
+      "museum_visits_annual": 10.9,
+      "tourism_gdp_share_pct": 1.5,
+      "travel_tourism_dev_idx": 4.24,
+      "visa_free_access_destinations": 127
     },
     "VEN": {
-      "hotel_rooms_count": 242,
-      "tourism_gdp_share_pct": 8.5
+      "tourist_arrivals": 0.43,
+      "tourism_receipts": 5.89,
+      "tourist_intensity": 0.02,
+      "hotel_rooms_count": 140.3,
+      "air_passengers_carried": 19.4,
+      "unesco_world_heritage": 10,
+      "ecotourism_sites_count": 17,
+      "museum_visits_annual": 11.2,
+      "tourism_gdp_share_pct": 3.66,
+      "travel_tourism_dev_idx": 4.57,
+      "visa_free_access_destinations": 139
     },
     "CMR": {
-      "hotel_rooms_count": 90,
-      "tourism_gdp_share_pct": 4.82
+      "tourist_arrivals": 0.81,
+      "tourism_receipts": 0.68,
+      "tourist_intensity": 0.03,
+      "hotel_rooms_count": 47.6,
+      "air_passengers_carried": 6.3,
+      "unesco_world_heritage": 3,
+      "ecotourism_sites_count": 7,
+      "museum_visits_annual": 8.1,
+      "tourism_gdp_share_pct": 7.6,
+      "travel_tourism_dev_idx": 3.84,
+      "visa_free_access_destinations": 101
     },
     "NER": {
-      "hotel_rooms_count": 73,
-      "tourism_gdp_share_pct": 9.5
+      "tourist_arrivals": 0.19,
+      "tourism_receipts": 0.3,
+      "tourist_intensity": 0.02,
+      "air_passengers_carried": 5,
+      "unesco_world_heritage": 9,
+      "ecotourism_sites_count": 17,
+      "museum_visits_annual": 5.3,
+      "tourism_gdp_share_pct": 0.6,
+      "travel_tourism_dev_idx": 3.62,
+      "visa_free_access_destinations": 72
     },
     "AUS": {
-      "hotel_rooms_count": 310,
-      "tourism_gdp_share_pct": 2.9
+      "tourist_arrivals": 5.06,
+      "tourism_receipts": 46.6,
+      "cruise_passengers": 1300,
+      "tourist_intensity": 0.19,
+      "hotel_rooms_count": 327,
+      "air_passengers_carried": 64,
+      "unesco_world_heritage": 20,
+      "ecotourism_sites_count": 45,
+      "museum_visits_annual": 12.6,
+      "tourism_gdp_share_pct": 10.9,
+      "travel_tourism_dev_idx": 5,
+      "visa_free_access_destinations": 189
     },
     "PRK": {
-      "hotel_rooms_count": 107,
-      "tourism_gdp_share_pct": 7.5
+      "tourism_receipts": 1.52,
+      "tourist_intensity": 0.02,
+      "air_passengers_carried": 7.9,
+      "unesco_world_heritage": 3,
+      "ecotourism_sites_count": 6,
+      "museum_visits_annual": 9.2,
+      "travel_tourism_dev_idx": 4.32,
+      "visa_free_access_destinations": 127
     },
     "TWN": {
-      "hotel_rooms_count": 341,
-      "tourism_gdp_share_pct": 9.5
+      "tourist_arrivals": 7.86,
+      "tourism_receipts": 9.74,
+      "cruise_passengers": 300,
+      "tourist_intensity": 0.33,
+      "air_passengers_carried": 28.1,
+      "unesco_world_heritage": 11,
+      "ecotourism_sites_count": 8,
+      "museum_visits_annual": 8.4,
+      "travel_tourism_dev_idx": 4.48,
+      "visa_free_access_destinations": 127
     },
     "MLI": {
-      "hotel_rooms_count": 67,
-      "tourism_gdp_share_pct": 6.5
+      "tourist_arrivals": 0.22,
+      "tourism_receipts": 0.35,
+      "tourist_intensity": 0.02,
+      "hotel_rooms_count": 14.3,
+      "air_passengers_carried": 4.6,
+      "unesco_world_heritage": 6,
+      "ecotourism_sites_count": 13,
+      "museum_visits_annual": 5.1,
+      "tourism_gdp_share_pct": 2.65,
+      "travel_tourism_dev_idx": 3.48,
+      "visa_free_access_destinations": 78
     },
     "LKA": {
-      "hotel_rooms_count": 87,
-      "tourism_gdp_share_pct": 3.34
+      "tourist_arrivals": 0.72,
+      "tourism_receipts": 1.11,
+      "tourist_intensity": 0.03,
+      "hotel_rooms_count": 46.5,
+      "air_passengers_carried": 6.4,
+      "unesco_world_heritage": 2,
+      "ecotourism_sites_count": 3,
+      "museum_visits_annual": 8.9,
+      "tourism_gdp_share_pct": 3.34,
+      "travel_tourism_dev_idx": 4.44,
+      "visa_free_access_destinations": 140
     },
     "SYR": {
-      "hotel_rooms_count": 63,
-      "tourism_gdp_share_pct": 9.5
+      "tourist_arrivals": 5.07,
+      "tourism_receipts": 0.21,
+      "tourist_intensity": 0.21,
+      "air_passengers_carried": 4.2,
+      "unesco_world_heritage": 5,
+      "ecotourism_sites_count": 6,
+      "museum_visits_annual": 6.4,
+      "tourism_gdp_share_pct": 7.7,
+      "travel_tourism_dev_idx": 4.02,
+      "visa_free_access_destinations": 98
     },
     "KAZ": {
-      "hotel_rooms_count": 155,
-      "tourism_gdp_share_pct": 1
+      "tourist_arrivals": 10.38,
+      "tourism_receipts": 3.66,
+      "tourist_intensity": 0.5,
+      "hotel_rooms_count": 87.6,
+      "air_passengers_carried": 12.3,
+      "unesco_world_heritage": 13,
+      "ecotourism_sites_count": 29,
+      "museum_visits_annual": 8.2,
+      "tourism_gdp_share_pct": 1.11,
+      "travel_tourism_dev_idx": 4.44,
+      "visa_free_access_destinations": 146
     },
     "CHL": {
-      "hotel_rooms_count": 166,
-      "tourism_gdp_share_pct": 3.31
+      "tourist_arrivals": 5.2,
+      "tourism_receipts": 4.11,
+      "tourist_intensity": 0.26,
+      "hotel_rooms_count": 123.9,
+      "air_passengers_carried": 13.3,
+      "unesco_world_heritage": 6,
+      "ecotourism_sites_count": 16,
+      "museum_visits_annual": 8.5,
+      "tourism_gdp_share_pct": 7.4,
+      "travel_tourism_dev_idx": 4.61,
+      "visa_free_access_destinations": 157
     },
     "ZMB": {
-      "hotel_rooms_count": 63,
-      "tourism_gdp_share_pct": 8.5
+      "tourist_arrivals": 2.2,
+      "tourism_receipts": 0.44,
+      "tourist_intensity": 0.1,
+      "hotel_rooms_count": 34,
+      "air_passengers_carried": 4.4,
+      "unesco_world_heritage": 6,
+      "ecotourism_sites_count": 16,
+      "museum_visits_annual": 6.3,
+      "tourism_gdp_share_pct": 1.75,
+      "travel_tourism_dev_idx": 4.09,
+      "visa_free_access_destinations": 107
     },
     "ROU": {
-      "hotel_rooms_count": 177,
-      "tourism_gdp_share_pct": 1.58
+      "tourist_arrivals": 13.35,
+      "tourism_receipts": 4.53,
+      "tourist_intensity": 0.7,
+      "hotel_rooms_count": 158.6,
+      "air_passengers_carried": 14.2,
+      "unesco_world_heritage": 5,
+      "ecotourism_sites_count": 7,
+      "museum_visits_annual": 7.7,
+      "tourism_gdp_share_pct": 2.37,
+      "travel_tourism_dev_idx": 4.55,
+      "visa_free_access_destinations": 148
     },
     "TCD": {
-      "hotel_rooms_count": 53,
-      "tourism_gdp_share_pct": 9.5
+      "tourist_arrivals": 0.08,
+      "tourism_receipts": 0.26,
+      "tourist_intensity": 0.02,
+      "air_passengers_carried": 3.6,
+      "unesco_world_heritage": 9,
+      "ecotourism_sites_count": 15,
+      "museum_visits_annual": 3.8,
+      "tourism_gdp_share_pct": 0.1,
+      "travel_tourism_dev_idx": 3.62,
+      "visa_free_access_destinations": 72
     },
     "SOM": {
-      "hotel_rooms_count": 52,
-      "tourism_gdp_share_pct": 9.5
+      "tourism_receipts": 0.24,
+      "tourist_intensity": 0.02,
+      "air_passengers_carried": 3.5,
+      "unesco_world_heritage": 7,
+      "ecotourism_sites_count": 12,
+      "museum_visits_annual": 3.6,
+      "travel_tourism_dev_idx": 3.58,
+      "visa_free_access_destinations": 69
     },
     "SEN": {
-      "hotel_rooms_count": 57,
-      "tourism_gdp_share_pct": 5.5
+      "tourist_arrivals": 1.37,
+      "tourism_receipts": 0.47,
+      "tourist_intensity": 0.07,
+      "hotel_rooms_count": 33.7,
+      "air_passengers_carried": 4,
+      "unesco_world_heritage": 1,
+      "ecotourism_sites_count": 9,
+      "museum_visits_annual": 4.6,
+      "tourism_gdp_share_pct": 2.47,
+      "travel_tourism_dev_idx": 3.61,
+      "visa_free_access_destinations": 92
     },
     "NLD": {
-      "hotel_rooms_count": 170,
-      "tourism_gdp_share_pct": 3.8
+      "tourist_arrivals": 21.2,
+      "tourism_receipts": 13.82,
+      "cruise_passengers": 105,
+      "tourist_intensity": 1.16,
+      "hotel_rooms_count": 151,
+      "air_passengers_carried": 37.3,
+      "unesco_world_heritage": 11,
+      "ecotourism_sites_count": 8,
+      "museum_visits_annual": 8.6,
+      "tourism_gdp_share_pct": 9.8,
+      "travel_tourism_dev_idx": 4.8,
+      "visa_free_access_destinations": 191
     },
     "GTM": {
-      "hotel_rooms_count": 82,
-      "tourism_gdp_share_pct": 7.5
+      "tourist_arrivals": 1.49,
+      "tourism_receipts": 1.32,
+      "tourist_intensity": 0.08,
+      "hotel_rooms_count": 62.8,
+      "air_passengers_carried": 6.2,
+      "unesco_world_heritage": 3,
+      "ecotourism_sites_count": 10,
+      "museum_visits_annual": 6,
+      "tourism_gdp_share_pct": 1.79,
+      "travel_tourism_dev_idx": 4.18,
+      "visa_free_access_destinations": 118
     },
     "ECU": {
-      "hotel_rooms_count": 87,
-      "tourism_gdp_share_pct": 2.28
+      "tourist_arrivals": 2.11,
+      "tourism_receipts": 1.53,
+      "tourist_intensity": 0.12,
+      "hotel_rooms_count": 104.2,
+      "air_passengers_carried": 6.6,
+      "unesco_world_heritage": 3,
+      "ecotourism_sites_count": 9,
+      "museum_visits_annual": 6.8,
+      "tourism_gdp_share_pct": 2.28,
+      "travel_tourism_dev_idx": 4.39,
+      "visa_free_access_destinations": 137
     },
     "ZWE": {
-      "hotel_rooms_count": 51,
-      "tourism_gdp_share_pct": 6.5
+      "tourist_arrivals": 1.6,
+      "tourism_receipts": 0.42,
+      "tourist_intensity": 0.1,
+      "hotel_rooms_count": 7.6,
+      "air_passengers_carried": 3.6,
+      "unesco_world_heritage": 3,
+      "ecotourism_sites_count": 8,
+      "museum_visits_annual": 4.4,
+      "tourism_gdp_share_pct": 2.09,
+      "travel_tourism_dev_idx": 3.78,
+      "visa_free_access_destinations": 97
     },
     "GIN": {
-      "hotel_rooms_count": 45,
-      "tourism_gdp_share_pct": 0.92
+      "tourist_arrivals": 0.1,
+      "tourism_receipts": 0.38,
+      "tourist_intensity": 0.02,
+      "air_passengers_carried": 3.2,
+      "unesco_world_heritage": 3,
+      "ecotourism_sites_count": 10,
+      "museum_visits_annual": 3.4,
+      "tourism_gdp_share_pct": 0.92,
+      "travel_tourism_dev_idx": 3.65,
+      "visa_free_access_destinations": 84
     },
     "RWA": {
-      "hotel_rooms_count": 41,
-      "tourism_gdp_share_pct": 0.9
+      "tourist_arrivals": 1.54,
+      "tourism_receipts": 0.27,
+      "tourist_intensity": 0.11,
+      "hotel_rooms_count": 17.3,
+      "air_passengers_carried": 2.8,
+      "unesco_world_heritage": 4,
+      "ecotourism_sites_count": 2,
+      "museum_visits_annual": 3.8,
+      "tourism_gdp_share_pct": 0.9,
+      "travel_tourism_dev_idx": 3.99,
+      "visa_free_access_destinations": 95
     },
     "BEN": {
-      "hotel_rooms_count": 42,
-      "tourism_gdp_share_pct": 8.5
+      "tourist_arrivals": 0.31,
+      "tourism_receipts": 0.34,
+      "tourist_intensity": 0.02,
+      "hotel_rooms_count": 21,
+      "air_passengers_carried": 2.9,
+      "unesco_world_heritage": 4,
+      "ecotourism_sites_count": 9,
+      "museum_visits_annual": 3.6,
+      "tourism_gdp_share_pct": 1.4,
+      "travel_tourism_dev_idx": 3.88,
+      "visa_free_access_destinations": 94
     },
     "BDI": {
-      "hotel_rooms_count": 36,
-      "tourism_gdp_share_pct": 7.5
+      "tourist_arrivals": 0.3,
+      "tourism_receipts": 0.13,
+      "tourist_intensity": 0.02,
+      "air_passengers_carried": 2.4,
+      "unesco_world_heritage": 2,
+      "ecotourism_sites_count": 2,
+      "museum_visits_annual": 2.9,
+      "tourism_gdp_share_pct": 0.1,
+      "travel_tourism_dev_idx": 3.53,
+      "visa_free_access_destinations": 76
     },
     "BOL": {
-      "hotel_rooms_count": 47,
-      "tourism_gdp_share_pct": 6.5
+      "tourist_arrivals": 0.72,
+      "tourism_receipts": 0.65,
+      "tourist_intensity": 0.06,
+      "hotel_rooms_count": 27.8,
+      "air_passengers_carried": 3.5,
+      "unesco_world_heritage": 6,
+      "ecotourism_sites_count": 16,
+      "museum_visits_annual": 4.4,
+      "tourism_gdp_share_pct": 1.86,
+      "travel_tourism_dev_idx": 4.22,
+      "visa_free_access_destinations": 126
     },
     "TUN": {
-      "hotel_rooms_count": 48,
-      "tourism_gdp_share_pct": 4.89
+      "tourist_arrivals": 10.3,
+      "tourism_receipts": 0.68,
+      "tourist_intensity": 0.82,
+      "hotel_rooms_count": 115.8,
+      "air_passengers_carried": 3.6,
+      "unesco_world_heritage": 3,
+      "ecotourism_sites_count": 7,
+      "museum_visits_annual": 4.6,
+      "tourism_gdp_share_pct": 14,
+      "travel_tourism_dev_idx": 4.42,
+      "visa_free_access_destinations": 134
     },
     "HTI": {
-      "hotel_rooms_count": 37,
-      "tourism_gdp_share_pct": 9.5
+      "tourist_arrivals": 0.29,
+      "tourism_receipts": 0.34,
+      "tourist_intensity": 0.02,
+      "air_passengers_carried": 2.6,
+      "unesco_world_heritage": 4,
+      "ecotourism_sites_count": 6,
+      "museum_visits_annual": 3,
+      "tourism_gdp_share_pct": 1.48,
+      "travel_tourism_dev_idx": 3.91,
+      "visa_free_access_destinations": 91
     },
     "BEL": {
-      "hotel_rooms_count": 259,
-      "tourism_gdp_share_pct": 3.43
+      "tourist_arrivals": 9.64,
+      "tourism_receipts": 7.96,
+      "cruise_passengers": 250,
+      "tourist_intensity": 0.82,
+      "hotel_rooms_count": 66.8,
+      "air_passengers_carried": 21.6,
+      "unesco_world_heritage": 6,
+      "ecotourism_sites_count": 6,
+      "museum_visits_annual": 5.5,
+      "tourism_gdp_share_pct": 5.9,
+      "travel_tourism_dev_idx": 4.8,
+      "visa_free_access_destinations": 190
     },
     "JOR": {
-      "hotel_rooms_count": 47,
-      "tourism_gdp_share_pct": 5.9
+      "tourist_arrivals": 5.22,
+      "tourism_receipts": 0.71,
+      "tourist_intensity": 0.45,
+      "hotel_rooms_count": 29.1,
+      "air_passengers_carried": 3.4,
+      "unesco_world_heritage": 1,
+      "ecotourism_sites_count": 4,
+      "museum_visits_annual": 4.2,
+      "tourism_gdp_share_pct": 19.2,
+      "travel_tourism_dev_idx": 4.26,
+      "visa_free_access_destinations": 134
     },
     "DOM": {
-      "hotel_rooms_count": 71,
-      "tourism_gdp_share_pct": 9.5
+      "tourist_arrivals": 8.5,
+      "tourism_receipts": 1.56,
+      "cruise_passengers": 2200,
+      "tourist_intensity": 0.74,
+      "hotel_rooms_count": 81,
+      "air_passengers_carried": 5.5,
+      "unesco_world_heritage": 5,
+      "ecotourism_sites_count": 10,
+      "museum_visits_annual": 4.2,
+      "tourism_gdp_share_pct": 15.3,
+      "travel_tourism_dev_idx": 4.58,
+      "visa_free_access_destinations": 134
     },
     "CUB": {
-      "hotel_rooms_count": 66,
-      "tourism_gdp_share_pct": 8.5
+      "tourist_arrivals": 1.61,
+      "tourism_receipts": 1.39,
+      "tourist_intensity": 0.14,
+      "air_passengers_carried": 5.1,
+      "unesco_world_heritage": 4,
+      "ecotourism_sites_count": 5,
+      "museum_visits_annual": 4.3,
+      "tourism_gdp_share_pct": 1.1,
+      "travel_tourism_dev_idx": 4.62,
+      "visa_free_access_destinations": 141
     },
     "SSD": {
-      "hotel_rooms_count": 32,
-      "tourism_gdp_share_pct": 9.5
+      "tourism_receipts": 0.24,
+      "tourist_intensity": 0.02,
+      "air_passengers_carried": 2.2,
+      "unesco_world_heritage": 7,
+      "ecotourism_sites_count": 7,
+      "museum_visits_annual": 2.1,
+      "tourism_gdp_share_pct": 0.1,
+      "travel_tourism_dev_idx": 3.59,
+      "visa_free_access_destinations": 69
     },
     "SWE": {
-      "hotel_rooms_count": 245,
-      "tourism_gdp_share_pct": 1.93
+      "tourist_arrivals": 7.8,
+      "tourism_receipts": 7.58,
+      "cruise_passengers": 450,
+      "tourist_intensity": 0.74,
+      "hotel_rooms_count": 139.7,
+      "air_passengers_carried": 20.5,
+      "unesco_world_heritage": 11,
+      "ecotourism_sites_count": 10,
+      "museum_visits_annual": 5,
+      "tourism_gdp_share_pct": 7.5,
+      "travel_tourism_dev_idx": 4.8,
+      "visa_free_access_destinations": 191
     },
     "HND": {
-      "hotel_rooms_count": 39,
-      "tourism_gdp_share_pct": 6.52
+      "tourist_arrivals": 0.84,
+      "tourism_receipts": 0.51,
+      "cruise_passengers": 1400,
+      "tourist_intensity": 0.08,
+      "hotel_rooms_count": 33.4,
+      "air_passengers_carried": 2.8,
+      "unesco_world_heritage": 4,
+      "ecotourism_sites_count": 5,
+      "museum_visits_annual": 3.3,
+      "tourism_gdp_share_pct": 6.52,
+      "travel_tourism_dev_idx": 4.17,
+      "visa_free_access_destinations": 112
     },
     "CZE": {
-      "hotel_rooms_count": 146,
-      "tourism_gdp_share_pct": 2.22
+      "tourist_arrivals": 10.6,
+      "tourism_receipts": 4.22,
+      "tourist_intensity": 1.01,
+      "hotel_rooms_count": 154.6,
+      "air_passengers_carried": 12,
+      "unesco_world_heritage": 4,
+      "ecotourism_sites_count": 4,
+      "museum_visits_annual": 4.7,
+      "tourism_gdp_share_pct": 2.36,
+      "travel_tourism_dev_idx": 4.79,
+      "visa_free_access_destinations": 163
     },
     "AZE": {
-      "hotel_rooms_count": 51,
-      "tourism_gdp_share_pct": 3.73
+      "tourist_arrivals": 1.51,
+      "tourism_receipts": 0.97,
+      "tourist_intensity": 0.14,
+      "hotel_rooms_count": 25.7,
+      "air_passengers_carried": 3.9,
+      "unesco_world_heritage": 5,
+      "ecotourism_sites_count": 11,
+      "museum_visits_annual": 4,
+      "tourism_gdp_share_pct": 6.8,
+      "travel_tourism_dev_idx": 4.64,
+      "visa_free_access_destinations": 138
     },
     "GRC": {
-      "hotel_rooms_count": 440,
-      "tourism_gdp_share_pct": 19.4
+      "tourist_arrivals": 36,
+      "tourism_receipts": 2.96,
+      "cruise_passengers": 5000,
+      "tourist_intensity": 3.48,
+      "hotel_rooms_count": 459.3,
+      "air_passengers_carried": 8.9,
+      "unesco_world_heritage": 19,
+      "ecotourism_sites_count": 7,
+      "museum_visits_annual": 4.6,
+      "tourism_gdp_share_pct": 19.4,
+      "travel_tourism_dev_idx": 4.7,
+      "visa_free_access_destinations": 189
     },
     "PNG": {
-      "hotel_rooms_count": 37,
-      "tourism_gdp_share_pct": 9.5
+      "tourist_arrivals": 0.07,
+      "tourism_receipts": 0.47,
+      "tourist_intensity": 0.02,
+      "air_passengers_carried": 2.7,
+      "unesco_world_heritage": 6,
+      "ecotourism_sites_count": 10,
+      "museum_visits_annual": 2.9,
+      "tourism_gdp_share_pct": 0,
+      "travel_tourism_dev_idx": 4.04,
+      "visa_free_access_destinations": 99
     },
     "PRT": {
-      "hotel_rooms_count": 210,
-      "tourism_gdp_share_pct": 9.1
+      "tourist_arrivals": 29,
+      "tourism_receipts": 3.69,
+      "cruise_passengers": 1200,
+      "tourist_intensity": 2.83,
+      "hotel_rooms_count": 171.9,
+      "air_passengers_carried": 10.7,
+      "unesco_world_heritage": 4,
+      "ecotourism_sites_count": 6,
+      "museum_visits_annual": 4.3,
+      "tourism_gdp_share_pct": 21.3,
+      "travel_tourism_dev_idx": 4.78,
+      "visa_free_access_destinations": 190
     },
     "HUN": {
-      "hotel_rooms_count": 99,
-      "tourism_gdp_share_pct": 1.64
+      "tourist_arrivals": 13.16,
+      "tourism_receipts": 2.65,
+      "tourist_intensity": 1.36,
+      "hotel_rooms_count": 78.5,
+      "air_passengers_carried": 8,
+      "unesco_world_heritage": 2,
+      "ecotourism_sites_count": 4,
+      "museum_visits_annual": 4.1,
+      "tourism_gdp_share_pct": 3.75,
+      "travel_tourism_dev_idx": 4.55,
+      "visa_free_access_destinations": 153
     },
     "TJK": {
-      "hotel_rooms_count": 30,
-      "tourism_gdp_share_pct": 3.37
+      "tourist_arrivals": 0,
+      "tourism_receipts": 0.24,
+      "tourist_intensity": 0.02,
+      "hotel_rooms_count": 8.3,
+      "air_passengers_carried": 2.1,
+      "unesco_world_heritage": 4,
+      "ecotourism_sites_count": 11,
+      "museum_visits_annual": 3.4,
+      "tourism_gdp_share_pct": 3.37,
+      "travel_tourism_dev_idx": 4.26,
+      "visa_free_access_destinations": 118
     },
     "ARE": {
-      "hotel_rooms_count": 210,
-      "tourism_gdp_share_pct": 6.2
+      "tourist_arrivals": 18.72,
+      "tourism_receipts": 51.9,
+      "cruise_passengers": 900,
+      "tourist_intensity": 1.97,
+      "hotel_rooms_count": 238.4,
+      "air_passengers_carried": 58,
+      "unesco_world_heritage": 6,
+      "ecotourism_sites_count": 3,
+      "museum_visits_annual": 4.5,
+      "tourism_gdp_share_pct": 6.2,
+      "travel_tourism_dev_idx": 4.8,
+      "visa_free_access_destinations": 171
     },
     "BLR": {
-      "hotel_rooms_count": 49,
-      "tourism_gdp_share_pct": 1.9
+      "tourist_arrivals": 1.49,
+      "tourism_receipts": 0.96,
+      "tourist_intensity": 0.16,
+      "air_passengers_carried": 3.7,
+      "unesco_world_heritage": 5,
+      "ecotourism_sites_count": 12,
+      "museum_visits_annual": 3.8,
+      "tourism_gdp_share_pct": 1.9,
+      "travel_tourism_dev_idx": 4.78,
+      "visa_free_access_destinations": 147
     },
     "ISR": {
-      "hotel_rooms_count": 209,
-      "tourism_gdp_share_pct": 1.88
+      "tourist_arrivals": 0.96,
+      "tourism_receipts": 6.47,
+      "tourist_intensity": 0.1,
+      "hotel_rooms_count": 60.5,
+      "air_passengers_carried": 17.5,
+      "unesco_world_heritage": 7,
+      "ecotourism_sites_count": 6,
+      "museum_visits_annual": 4.3,
+      "tourism_gdp_share_pct": 1.88,
+      "travel_tourism_dev_idx": 4.8,
+      "visa_free_access_destinations": 167
     },
     "TGO": {
-      "hotel_rooms_count": 26,
-      "tourism_gdp_share_pct": 9.5
+      "tourist_arrivals": 0.88,
+      "tourism_receipts": 0.21,
+      "tourist_intensity": 0.1,
+      "air_passengers_carried": 1.8,
+      "unesco_world_heritage": 4,
+      "ecotourism_sites_count": 2,
+      "museum_visits_annual": 2.3,
+      "tourism_gdp_share_pct": 2.2,
+      "travel_tourism_dev_idx": 3.93,
+      "visa_free_access_destinations": 92
     },
     "AUT": {
-      "hotel_rooms_count": 320,
-      "tourism_gdp_share_pct": 2.66
+      "tourist_arrivals": 31.9,
+      "tourism_receipts": 6.6,
+      "cruise_passengers": 130,
+      "tourist_intensity": 3.5,
+      "hotel_rooms_count": 294.1,
+      "air_passengers_carried": 17.8,
+      "unesco_world_heritage": 9,
+      "ecotourism_sites_count": 3,
+      "museum_visits_annual": 4.2,
+      "tourism_gdp_share_pct": 11,
+      "travel_tourism_dev_idx": 4.8,
+      "visa_free_access_destinations": 191
     },
     "CHE": {
-      "hotel_rooms_count": 145,
-      "tourism_gdp_share_pct": 2.14
+      "tourist_arrivals": 12.31,
+      "tourism_receipts": 21.8,
+      "cruise_passengers": 140,
+      "tourist_intensity": 1.38,
+      "hotel_rooms_count": 144.8,
+      "air_passengers_carried": 29.6,
+      "unesco_world_heritage": 11,
+      "ecotourism_sites_count": 3,
+      "museum_visits_annual": 4.3,
+      "tourism_gdp_share_pct": 7.2,
+      "travel_tourism_dev_idx": 4.81,
+      "visa_free_access_destinations": 189
     },
     "SLE": {
-      "hotel_rooms_count": 24,
-      "tourism_gdp_share_pct": 5.6
+      "tourist_arrivals": 0.06,
+      "tourism_receipts": 0.15,
+      "tourist_intensity": 0.02,
+      "hotel_rooms_count": 4.5,
+      "air_passengers_carried": 1.6,
+      "unesco_world_heritage": 3,
+      "ecotourism_sites_count": 6,
+      "museum_visits_annual": 1.9,
+      "tourism_gdp_share_pct": 5.6,
+      "travel_tourism_dev_idx": 3.61,
+      "visa_free_access_destinations": 76
     },
     "LAO": {
-      "hotel_rooms_count": 25,
-      "tourism_gdp_share_pct": 5.5
+      "tourist_arrivals": 4.38,
+      "tourism_receipts": 0.29,
+      "tourist_intensity": 0.57,
+      "hotel_rooms_count": 64.5,
+      "air_passengers_carried": 1.8,
+      "unesco_world_heritage": 1,
+      "ecotourism_sites_count": 8,
+      "museum_visits_annual": 2.3,
+      "tourism_gdp_share_pct": 1.08,
+      "travel_tourism_dev_idx": 3.88,
+      "visa_free_access_destinations": 109
     },
     "HKG": {
-      "hotel_rooms_count": 161,
-      "tourism_gdp_share_pct": 22.5
+      "tourist_arrivals": 45,
+      "tourism_receipts": 4.98,
+      "cruise_passengers": 220,
+      "tourist_intensity": 6,
+      "air_passengers_carried": 13.5,
+      "unesco_world_heritage": 6,
+      "ecotourism_sites_count": 4,
+      "museum_visits_annual": 3.6,
+      "tourism_gdp_share_pct": 0.41,
+      "travel_tourism_dev_idx": 4.8,
+      "visa_free_access_destinations": 174
     },
     "SRB": {
-      "hotel_rooms_count": 44,
-      "tourism_gdp_share_pct": 6.5
+      "tourist_arrivals": 2.38,
+      "tourism_receipts": 1,
+      "tourist_intensity": 0.34,
+      "hotel_rooms_count": 22.4,
+      "air_passengers_carried": 3.4,
+      "unesco_world_heritage": 2,
+      "ecotourism_sites_count": 9,
+      "museum_visits_annual": 2.8,
+      "tourism_gdp_share_pct": 2.59,
+      "travel_tourism_dev_idx": 4.48,
+      "visa_free_access_destinations": 143
     },
     "NIC": {
-      "hotel_rooms_count": 24,
-      "tourism_gdp_share_pct": 8.5
+      "tourist_arrivals": 0.82,
+      "tourism_receipts": 0.31,
+      "tourist_intensity": 0.11,
+      "hotel_rooms_count": 13.6,
+      "air_passengers_carried": 1.7,
+      "unesco_world_heritage": 4,
+      "ecotourism_sites_count": 5,
+      "museum_visits_annual": 2.3,
+      "tourism_gdp_share_pct": 4.99,
+      "travel_tourism_dev_idx": 4.28,
+      "visa_free_access_destinations": 120
     },
     "LBY": {
-      "hotel_rooms_count": 35,
-      "tourism_gdp_share_pct": 6.5
+      "tourist_arrivals": 0.03,
+      "tourism_receipts": 0.71,
+      "tourist_intensity": 0.02,
+      "air_passengers_carried": 2.7,
+      "unesco_world_heritage": 8,
+      "ecotourism_sites_count": 23,
+      "museum_visits_annual": 2.5,
+      "tourism_gdp_share_pct": 0.4,
+      "travel_tourism_dev_idx": 4.26,
+      "visa_free_access_destinations": 128
     },
     "PRY": {
-      "hotel_rooms_count": 32,
-      "tourism_gdp_share_pct": 1.09
+      "tourist_arrivals": 1.06,
+      "tourism_receipts": 0.62,
+      "tourist_intensity": 0.15,
+      "hotel_rooms_count": 11.6,
+      "air_passengers_carried": 2.4,
+      "unesco_world_heritage": 3,
+      "ecotourism_sites_count": 13,
+      "museum_visits_annual": 2.4,
+      "tourism_gdp_share_pct": 1.09,
+      "travel_tourism_dev_idx": 4.25,
+      "visa_free_access_destinations": 128
     },
     "KGZ": {
-      "hotel_rooms_count": 23,
-      "tourism_gdp_share_pct": 3.6
+      "tourist_arrivals": 0.35,
+      "tourism_receipts": 0.27,
+      "tourist_intensity": 0.05,
+      "hotel_rooms_count": 3.9,
+      "air_passengers_carried": 1.6,
+      "unesco_world_heritage": 2,
+      "ecotourism_sites_count": 6,
+      "museum_visits_annual": 2.4,
+      "tourism_gdp_share_pct": 3.6,
+      "travel_tourism_dev_idx": 4.16,
+      "visa_free_access_destinations": 122
     },
     "BGR": {
-      "hotel_rooms_count": 52,
-      "tourism_gdp_share_pct": 9.5
+      "tourist_arrivals": 13.25,
+      "tourism_receipts": 1.32,
+      "tourist_intensity": 1.98,
+      "hotel_rooms_count": 135.3,
+      "air_passengers_carried": 4.2,
+      "unesco_world_heritage": 5,
+      "ecotourism_sites_count": 6,
+      "museum_visits_annual": 2.7,
+      "tourism_gdp_share_pct": 1.84,
+      "travel_tourism_dev_idx": 4.8,
+      "visa_free_access_destinations": 148
     },
     "TKM": {
-      "hotel_rooms_count": 37,
-      "tourism_gdp_share_pct": 6.5
+      "tourist_arrivals": 0.01,
+      "tourism_receipts": 0.82,
+      "tourist_intensity": 0.02,
+      "air_passengers_carried": 2.9,
+      "unesco_world_heritage": 3,
+      "ecotourism_sites_count": 8,
+      "museum_visits_annual": 2.3,
+      "tourism_gdp_share_pct": 0.1,
+      "travel_tourism_dev_idx": 4.26,
+      "visa_free_access_destinations": 128
     },
     "SLV": {
-      "hotel_rooms_count": 28,
-      "tourism_gdp_share_pct": 3.52
+      "tourist_arrivals": 3.19,
+      "tourism_receipts": 0.51,
+      "tourist_intensity": 0.5,
+      "hotel_rooms_count": 9.6,
+      "air_passengers_carried": 2.1,
+      "unesco_world_heritage": 1,
+      "ecotourism_sites_count": 4,
+      "museum_visits_annual": 2.2,
+      "tourism_gdp_share_pct": 3.52,
+      "travel_tourism_dev_idx": 4.09,
+      "visa_free_access_destinations": 123
     },
     "COG": {
-      "hotel_rooms_count": 21,
-      "tourism_gdp_share_pct": 7.5
+      "tourist_arrivals": 0.16,
+      "tourism_receipts": 0.28,
+      "tourist_intensity": 0.03,
+      "air_passengers_carried": 1.5,
+      "unesco_world_heritage": 3,
+      "ecotourism_sites_count": 6,
+      "museum_visits_annual": 1.9,
+      "tourism_gdp_share_pct": 0.3,
+      "travel_tourism_dev_idx": 4.06,
+      "visa_free_access_destinations": 110
     },
     "SGP": {
-      "hotel_rooms_count": 199,
-      "tourism_gdp_share_pct": 2.63
+      "tourist_arrivals": 13.03,
+      "tourism_receipts": 20.5,
+      "cruise_passengers": 817,
+      "tourist_intensity": 2.16,
+      "hotel_rooms_count": 77.6,
+      "air_passengers_carried": 16.8,
+      "unesco_world_heritage": 8,
+      "ecotourism_sites_count": 2,
+      "museum_visits_annual": 2.9,
+      "tourism_gdp_share_pct": 10.1,
+      "travel_tourism_dev_idx": 4.8,
+      "visa_free_access_destinations": 195
     },
     "DNK": {
-      "hotel_rooms_count": 158,
-      "tourism_gdp_share_pct": 1.83
+      "tourist_arrivals": 15,
+      "tourism_receipts": 5.02,
+      "cruise_passengers": 700,
+      "tourist_intensity": 2.53,
+      "hotel_rooms_count": 61,
+      "air_passengers_carried": 13.3,
+      "unesco_world_heritage": 4,
+      "ecotourism_sites_count": 7,
+      "museum_visits_annual": 2.8,
+      "tourism_gdp_share_pct": 6.3,
+      "travel_tourism_dev_idx": 4.8,
+      "visa_free_access_destinations": 191
     },
     "SVK": {
-      "hotel_rooms_count": 61,
-      "tourism_gdp_share_pct": 2
+      "tourist_arrivals": 15.3,
+      "tourism_receipts": 1.69,
+      "tourist_intensity": 2.68,
+      "hotel_rooms_count": 44.5,
+      "air_passengers_carried": 4.9,
+      "unesco_world_heritage": 5,
+      "ecotourism_sites_count": 3,
+      "museum_visits_annual": 2.4,
+      "tourism_gdp_share_pct": 2,
+      "travel_tourism_dev_idx": 4.8,
+      "visa_free_access_destinations": 156
     },
     "CAF": {
-      "hotel_rooms_count": 15,
-      "tourism_gdp_share_pct": 7.5
+      "tourist_arrivals": 0.09,
+      "tourism_receipts": 0.13,
+      "tourist_intensity": 0.02,
+      "air_passengers_carried": 1,
+      "unesco_world_heritage": 5,
+      "ecotourism_sites_count": 11,
+      "museum_visits_annual": 1.1,
+      "tourism_gdp_share_pct": 0.5,
+      "travel_tourism_dev_idx": 3.39,
+      "visa_free_access_destinations": 67
     },
     "FIN": {
-      "hotel_rooms_count": 122,
-      "tourism_gdp_share_pct": 1.77
+      "tourist_arrivals": 4.47,
+      "tourism_receipts": 3.8,
+      "cruise_passengers": 120,
+      "tourist_intensity": 0.81,
+      "hotel_rooms_count": 61.5,
+      "air_passengers_carried": 10.2,
+      "unesco_world_heritage": 5,
+      "ecotourism_sites_count": 10,
+      "museum_visits_annual": 2.6,
+      "tourism_gdp_share_pct": 2.44,
+      "travel_tourism_dev_idx": 4.8,
+      "visa_free_access_destinations": 191
     },
     "NOR": {
-      "hotel_rooms_count": 198,
-      "tourism_gdp_share_pct": 2.5
+      "tourist_arrivals": 6.1,
+      "tourism_receipts": 6.42,
+      "cruise_passengers": 4500,
+      "tourist_intensity": 1.11,
+      "hotel_rooms_count": 96.8,
+      "air_passengers_carried": 16.7,
+      "unesco_world_heritage": 10,
+      "ecotourism_sites_count": 10,
+      "museum_visits_annual": 2.7,
+      "tourism_gdp_share_pct": 2.5,
+      "travel_tourism_dev_idx": 4.8,
+      "visa_free_access_destinations": 190
     },
     "LBR": {
-      "hotel_rooms_count": 15,
-      "tourism_gdp_share_pct": 9.5
+      "tourism_receipts": 0.15,
+      "tourist_intensity": 0.02,
+      "air_passengers_carried": 1.1,
+      "unesco_world_heritage": 4,
+      "ecotourism_sites_count": 11,
+      "museum_visits_annual": 1.2,
+      "tourism_gdp_share_pct": 2.3,
+      "travel_tourism_dev_idx": 3.74,
+      "visa_free_access_destinations": 79
     },
     "PSE": {
-      "hotel_rooms_count": 20,
-      "tourism_gdp_share_pct": 0.66
+      "tourist_arrivals": 1.11,
+      "tourism_receipts": 0.31,
+      "tourist_intensity": 0.2,
+      "air_passengers_carried": 1.4,
+      "unesco_world_heritage": 2,
+      "ecotourism_sites_count": 9,
+      "museum_visits_annual": 1.9,
+      "tourism_gdp_share_pct": 0.66,
+      "travel_tourism_dev_idx": 4.28,
+      "visa_free_access_destinations": 125
     },
     "NZL": {
-      "hotel_rooms_count": 103,
-      "tourism_gdp_share_pct": 3.7
+      "tourist_arrivals": 3.18,
+      "tourism_receipts": 3.2,
+      "cruise_passengers": 280,
+      "tourist_intensity": 0.6,
+      "hotel_rooms_count": 98.6,
+      "air_passengers_carried": 8.6,
+      "unesco_world_heritage": 7,
+      "ecotourism_sites_count": 5,
+      "museum_visits_annual": 2.5,
+      "tourism_gdp_share_pct": 9.9,
+      "travel_tourism_dev_idx": 4.8,
+      "visa_free_access_destinations": 189
     },
     "CRI": {
-      "hotel_rooms_count": 43,
-      "tourism_gdp_share_pct": 2.72
+      "tourist_arrivals": 2.92,
+      "tourism_receipts": 1.14,
+      "tourist_intensity": 0.56,
+      "hotel_rooms_count": 58.5,
+      "air_passengers_carried": 3.5,
+      "unesco_world_heritage": 3,
+      "ecotourism_sites_count": 8,
+      "museum_visits_annual": 2.1,
+      "tourism_gdp_share_pct": 2.72,
+      "travel_tourism_dev_idx": 4.58,
+      "visa_free_access_destinations": 145
     },
     "IRL": {
-      "hotel_rooms_count": 210,
-      "tourism_gdp_share_pct": 4.76
+      "tourist_arrivals": 9.45,
+      "tourism_receipts": 6.87,
+      "cruise_passengers": 90,
+      "tourist_intensity": 1.84,
+      "hotel_rooms_count": 70.9,
+      "air_passengers_carried": 184,
+      "unesco_world_heritage": 6,
+      "ecotourism_sites_count": 9,
+      "museum_visits_annual": 2.4,
+      "tourism_gdp_share_pct": 7.4,
+      "travel_tourism_dev_idx": 4.8,
+      "visa_free_access_destinations": 191
     },
     "MRT": {
-      "hotel_rooms_count": 16,
-      "tourism_gdp_share_pct": 8.5
+      "tourist_arrivals": 0.03,
+      "tourism_receipts": 0.23,
+      "tourist_intensity": 0.02,
+      "air_passengers_carried": 1.2,
+      "unesco_world_heritage": 7,
+      "ecotourism_sites_count": 11,
+      "museum_visits_annual": 1.3,
+      "tourism_gdp_share_pct": 0.1,
+      "travel_tourism_dev_idx": 3.9,
+      "visa_free_access_destinations": 95
     },
     "OMN": {
-      "hotel_rooms_count": 49,
-      "tourism_gdp_share_pct": 2.43
+      "tourist_arrivals": 2.66,
+      "tourism_receipts": 1.4,
+      "tourist_intensity": 0.57,
+      "hotel_rooms_count": 35.3,
+      "air_passengers_carried": 4,
+      "unesco_world_heritage": 6,
+      "ecotourism_sites_count": 5,
+      "museum_visits_annual": 1.9,
+      "tourism_gdp_share_pct": 7.6,
+      "travel_tourism_dev_idx": 4.8,
+      "visa_free_access_destinations": 149
     },
     "PAN": {
-      "hotel_rooms_count": 41,
-      "tourism_gdp_share_pct": 10.8
+      "tourist_arrivals": 1.49,
+      "tourism_receipts": 1.1,
+      "cruise_passengers": 350,
+      "tourist_intensity": 0.33,
+      "hotel_rooms_count": 37.6,
+      "air_passengers_carried": 3.3,
+      "unesco_world_heritage": 4,
+      "ecotourism_sites_count": 10,
+      "museum_visits_annual": 1.8,
+      "tourism_gdp_share_pct": 10.8,
+      "travel_tourism_dev_idx": 4.65,
+      "visa_free_access_destinations": 144
     },
     "KWT": {
-      "hotel_rooms_count": 67,
-      "tourism_gdp_share_pct": 0.59
+      "tourist_arrivals": 0.12,
+      "tourism_receipts": 2.04,
+      "tourist_intensity": 0.03,
+      "hotel_rooms_count": 8.6,
+      "air_passengers_carried": 5.6,
+      "unesco_world_heritage": 2,
+      "ecotourism_sites_count": 5,
+      "museum_visits_annual": 1.7,
+      "tourism_gdp_share_pct": 0.6,
+      "travel_tourism_dev_idx": 4.53,
+      "visa_free_access_destinations": 146
     },
     "HRV": {
-      "hotel_rooms_count": 39,
-      "tourism_gdp_share_pct": 22.4
+      "tourist_arrivals": 17.38,
+      "tourism_receipts": 1.09,
+      "cruise_passengers": 1300,
+      "tourist_intensity": 4.34,
+      "hotel_rooms_count": 83.1,
+      "air_passengers_carried": 3.1,
+      "unesco_world_heritage": 1,
+      "ecotourism_sites_count": 8,
+      "museum_visits_annual": 1.7,
+      "tourism_gdp_share_pct": 20,
+      "travel_tourism_dev_idx": 4.53,
+      "visa_free_access_destinations": 151
     },
     "GEO": {
-      "hotel_rooms_count": 20,
-      "tourism_gdp_share_pct": 9.5
+      "tourist_arrivals": 5.09,
+      "tourism_receipts": 0.47,
+      "tourist_intensity": 1.37,
+      "hotel_rooms_count": 45.7,
+      "air_passengers_carried": 1.5,
+      "unesco_world_heritage": 5,
+      "ecotourism_sites_count": 6,
+      "museum_visits_annual": 1.5,
+      "tourism_gdp_share_pct": 9.28,
+      "travel_tourism_dev_idx": 4.7,
+      "visa_free_access_destinations": 142
     },
     "ERI": {
-      "hotel_rooms_count": 10,
-      "tourism_gdp_share_pct": 9.5
+      "tourist_arrivals": 0.14,
+      "tourism_receipts": 0.12,
+      "tourist_intensity": 0.04,
+      "air_passengers_carried": 0.7,
+      "unesco_world_heritage": 4,
+      "ecotourism_sites_count": 11,
+      "museum_visits_annual": 0.8,
+      "tourism_gdp_share_pct": 2.3,
+      "travel_tourism_dev_idx": 3.75,
+      "visa_free_access_destinations": 80
     },
     "URY": {
-      "hotel_rooms_count": 36,
-      "tourism_gdp_share_pct": 8.9
+      "tourist_arrivals": 3.06,
+      "tourism_receipts": 1.03,
+      "tourist_intensity": 0.89,
+      "hotel_rooms_count": 13.3,
+      "air_passengers_carried": 2.9,
+      "unesco_world_heritage": 2,
+      "ecotourism_sites_count": 7,
+      "museum_visits_annual": 1.4,
+      "tourism_gdp_share_pct": 8.9,
+      "travel_tourism_dev_idx": 4.53,
+      "visa_free_access_destinations": 146
     },
     "MNG": {
-      "hotel_rooms_count": 16,
-      "tourism_gdp_share_pct": 0.04
+      "tourist_arrivals": 0.73,
+      "tourism_receipts": 0.34,
+      "tourist_intensity": 0.21,
+      "hotel_rooms_count": 10.1,
+      "air_passengers_carried": 1.2,
+      "unesco_world_heritage": 7,
+      "ecotourism_sites_count": 16,
+      "museum_visits_annual": 1.3,
+      "tourism_gdp_share_pct": 0.04,
+      "travel_tourism_dev_idx": 4.35,
+      "visa_free_access_destinations": 135
     },
     "BIH": {
-      "hotel_rooms_count": 17,
-      "tourism_gdp_share_pct": 6.5
+      "tourist_arrivals": 1.39,
+      "tourism_receipts": 0.42,
+      "tourist_intensity": 0.43,
+      "hotel_rooms_count": 16.1,
+      "air_passengers_carried": 1.3,
+      "unesco_world_heritage": 1,
+      "ecotourism_sites_count": 6,
+      "museum_visits_annual": 1.2,
+      "tourism_gdp_share_pct": 2.75,
+      "travel_tourism_dev_idx": 4.43,
+      "visa_free_access_destinations": 140
     },
     "QAT": {
-      "hotel_rooms_count": 93,
-      "tourism_gdp_share_pct": 2.86
+      "tourist_arrivals": 2.56,
+      "tourism_receipts": 3.04,
+      "tourist_intensity": 0.84,
+      "hotel_rooms_count": 32.4,
+      "air_passengers_carried": 7.9,
+      "unesco_world_heritage": 2,
+      "ecotourism_sites_count": 7,
+      "museum_visits_annual": 1.3,
+      "tourism_gdp_share_pct": 15.1,
+      "travel_tourism_dev_idx": 4.6,
+      "visa_free_access_destinations": 156
     },
     "NAM": {
-      "hotel_rooms_count": 12,
-      "tourism_gdp_share_pct": 2
+      "tourist_arrivals": 0.86,
+      "tourism_receipts": 0.25,
+      "tourist_intensity": 0.28,
+      "hotel_rooms_count": 32.5,
+      "air_passengers_carried": 0.9,
+      "unesco_world_heritage": 3,
+      "ecotourism_sites_count": 13,
+      "museum_visits_annual": 1,
+      "tourism_gdp_share_pct": 6.9,
+      "travel_tourism_dev_idx": 4.01,
+      "visa_free_access_destinations": 118
     },
     "ARM": {
-      "hotel_rooms_count": 16,
-      "tourism_gdp_share_pct": 9.5
+      "tourist_arrivals": 2.21,
+      "tourism_receipts": 0.39,
+      "tourist_intensity": 0.74,
+      "hotel_rooms_count": 16.8,
+      "air_passengers_carried": 1.2,
+      "unesco_world_heritage": 4,
+      "ecotourism_sites_count": 10,
+      "museum_visits_annual": 1.1,
+      "tourism_gdp_share_pct": 5.26,
+      "travel_tourism_dev_idx": 4.63,
+      "visa_free_access_destinations": 137
     },
     "LTU": {
-      "hotel_rooms_count": 34,
-      "tourism_gdp_share_pct": 2.74
+      "tourist_arrivals": 2.38,
+      "tourism_receipts": 1.03,
+      "tourist_intensity": 0.88,
+      "hotel_rooms_count": 16.3,
+      "air_passengers_carried": 2.8,
+      "unesco_world_heritage": 1,
+      "ecotourism_sites_count": 5,
+      "museum_visits_annual": 1.2,
+      "tourism_gdp_share_pct": 2.56,
+      "travel_tourism_dev_idx": 4.6,
+      "visa_free_access_destinations": 156
     },
     "JAM": {
-      "hotel_rooms_count": 14,
-      "tourism_gdp_share_pct": 9.8
+      "tourist_arrivals": 2.48,
+      "tourism_receipts": 0.33,
+      "cruise_passengers": 1200,
+      "tourist_intensity": 0.88,
+      "hotel_rooms_count": 27.5,
+      "air_passengers_carried": 1.1,
+      "unesco_world_heritage": 1,
+      "ecotourism_sites_count": 2,
+      "museum_visits_annual": 1,
+      "tourism_gdp_share_pct": 9.8,
+      "travel_tourism_dev_idx": 4.33,
+      "visa_free_access_destinations": 133
     },
     "ALB": {
-      "hotel_rooms_count": 15,
-      "tourism_gdp_share_pct": 5.56
+      "tourist_arrivals": 11.48,
+      "tourism_receipts": 0.38,
+      "tourist_intensity": 4.11,
+      "hotel_rooms_count": 29.9,
+      "air_passengers_carried": 1.2,
+      "unesco_world_heritage": 2,
+      "ecotourism_sites_count": 2,
+      "museum_visits_annual": 1.1,
+      "tourism_gdp_share_pct": 25,
+      "travel_tourism_dev_idx": 4.56,
+      "visa_free_access_destinations": 143
     },
     "GMB": {
-      "hotel_rooms_count": 8,
-      "tourism_gdp_share_pct": 9.5
+      "tourist_arrivals": 0.57,
+      "tourism_receipts": 0.13,
+      "tourist_intensity": 0.21,
+      "air_passengers_carried": 0.5,
+      "unesco_world_heritage": 4,
+      "ecotourism_sites_count": 9,
+      "museum_visits_annual": 0.6,
+      "tourism_gdp_share_pct": 2,
+      "travel_tourism_dev_idx": 3.81,
+      "visa_free_access_destinations": 84
     },
     "GAB": {
-      "hotel_rooms_count": 13,
-      "tourism_gdp_share_pct": 7.5
+      "tourist_arrivals": 0.27,
+      "tourism_receipts": 0.35,
+      "tourist_intensity": 0.11,
+      "air_passengers_carried": 1,
+      "unesco_world_heritage": 3,
+      "ecotourism_sites_count": 8,
+      "museum_visits_annual": 0.9,
+      "tourism_gdp_share_pct": 0.1,
+      "travel_tourism_dev_idx": 4.33,
+      "visa_free_access_destinations": 128
     },
     "BWA": {
-      "hotel_rooms_count": 13,
-      "tourism_gdp_share_pct": 5.1
+      "tourist_arrivals": 1.45,
+      "tourism_receipts": 0.33,
+      "tourist_intensity": 0.54,
+      "hotel_rooms_count": 13.3,
+      "air_passengers_carried": 1,
+      "unesco_world_heritage": 5,
+      "ecotourism_sites_count": 9,
+      "museum_visits_annual": 1,
+      "tourism_gdp_share_pct": 12.8,
+      "travel_tourism_dev_idx": 4.45,
+      "visa_free_access_destinations": 130
     },
     "LSO": {
-      "hotel_rooms_count": 7,
-      "tourism_gdp_share_pct": 8.5
+      "tourist_arrivals": 0.32,
+      "tourism_receipts": 0.12,
+      "tourist_intensity": 0.14,
+      "air_passengers_carried": 0.4,
+      "unesco_world_heritage": 3,
+      "ecotourism_sites_count": 6,
+      "museum_visits_annual": 0.6,
+      "tourism_gdp_share_pct": 0.9,
+      "travel_tourism_dev_idx": 3.9,
+      "visa_free_access_destinations": 95
     },
     "GNB": {
-      "hotel_rooms_count": 6,
-      "tourism_gdp_share_pct": 5.5
+      "tourist_arrivals": 0.05,
+      "tourism_receipts": 0.12,
+      "tourist_intensity": 0.02,
+      "air_passengers_carried": 0.4,
+      "unesco_world_heritage": 1,
+      "ecotourism_sites_count": 10,
+      "museum_visits_annual": 0.5,
+      "tourism_gdp_share_pct": 0.7,
+      "travel_tourism_dev_idx": 3.47,
+      "visa_free_access_destinations": 83
     },
     "SVN": {
-      "hotel_rooms_count": 29,
-      "tourism_gdp_share_pct": 3.27
+      "tourist_arrivals": 5.05,
+      "tourism_receipts": 0.92,
+      "tourist_intensity": 2.38,
+      "hotel_rooms_count": 27.4,
+      "air_passengers_carried": 2.4,
+      "unesco_world_heritage": 3,
+      "ecotourism_sites_count": 6,
+      "museum_visits_annual": 1,
+      "tourism_gdp_share_pct": 5.21,
+      "travel_tourism_dev_idx": 4.8,
+      "visa_free_access_destinations": 169
     },
     "GNQ": {
-      "hotel_rooms_count": 9,
-      "tourism_gdp_share_pct": 7.29
+      "tourism_receipts": 0.25,
+      "tourist_intensity": 0.02,
+      "air_passengers_carried": 0.6,
+      "unesco_world_heritage": 1,
+      "ecotourism_sites_count": 7,
+      "museum_visits_annual": 0.5,
+      "tourism_gdp_share_pct": 7.29,
+      "travel_tourism_dev_idx": 3.85,
+      "visa_free_access_destinations": 108
     },
     "LVA": {
-      "hotel_rooms_count": 20,
-      "tourism_gdp_share_pct": 2.6
+      "tourist_arrivals": 1.94,
+      "tourism_receipts": 0.62,
+      "tourist_intensity": 1.04,
+      "hotel_rooms_count": 12.8,
+      "air_passengers_carried": 1.6,
+      "unesco_world_heritage": 3,
+      "ecotourism_sites_count": 5,
+      "museum_visits_annual": 0.8,
+      "tourism_gdp_share_pct": 2.6,
+      "travel_tourism_dev_idx": 4.73,
+      "visa_free_access_destinations": 154
     },
     "MKD": {
-      "hotel_rooms_count": 10,
-      "tourism_gdp_share_pct": 2.36
+      "tourist_arrivals": 0.83,
+      "tourism_receipts": 0.28,
+      "tourist_intensity": 0.46,
+      "hotel_rooms_count": 11.3,
+      "air_passengers_carried": 0.7,
+      "unesco_world_heritage": 1,
+      "ecotourism_sites_count": 6,
+      "museum_visits_annual": 0.7,
+      "tourism_gdp_share_pct": 2.36,
+      "travel_tourism_dev_idx": 4.32,
+      "visa_free_access_destinations": 138
     },
     "BHR": {
-      "hotel_rooms_count": 19,
-      "tourism_gdp_share_pct": 7.14
+      "tourist_arrivals": 6.62,
+      "tourism_receipts": 0.62,
+      "tourist_intensity": 4.2,
+      "hotel_rooms_count": 17.9,
+      "air_passengers_carried": 1.6,
+      "unesco_world_heritage": 1,
+      "ecotourism_sites_count": 6,
+      "museum_visits_annual": 0.7,
+      "tourism_gdp_share_pct": 13.4,
+      "travel_tourism_dev_idx": 4.57,
+      "visa_free_access_destinations": 154
     },
     "TTO": {
-      "hotel_rooms_count": 14,
-      "tourism_gdp_share_pct": 21.5
+      "tourist_arrivals": 0.33,
+      "tourism_receipts": 0.44,
+      "tourist_intensity": 0.21,
+      "hotel_rooms_count": 6.9,
+      "air_passengers_carried": 1.1,
+      "unesco_world_heritage": 2,
+      "ecotourism_sites_count": 6,
+      "museum_visits_annual": 0.6,
+      "tourism_gdp_share_pct": 7.7,
+      "travel_tourism_dev_idx": 4.56,
+      "visa_free_access_destinations": 143
     },
     "TLS": {
-      "hotel_rooms_count": 5,
-      "tourism_gdp_share_pct": 8.5
+      "tourist_arrivals": 0.08,
+      "tourism_receipts": 0.13,
+      "tourist_intensity": 0.06,
+      "air_passengers_carried": 0.3,
+      "unesco_world_heritage": 3,
+      "ecotourism_sites_count": 2,
+      "museum_visits_annual": 0.5,
+      "tourism_gdp_share_pct": 4.1,
+      "travel_tourism_dev_idx": 4.4,
+      "visa_free_access_destinations": 127
     },
     "CYP": {
-      "hotel_rooms_count": 14,
-      "tourism_gdp_share_pct": 20.5
+      "tourist_arrivals": 4.04,
+      "tourism_receipts": 0.49,
+      "cruise_passengers": 200,
+      "tourist_intensity": 3.21,
+      "hotel_rooms_count": 46.7,
+      "air_passengers_carried": 1.2,
+      "unesco_world_heritage": 1,
+      "ecotourism_sites_count": 4,
+      "museum_visits_annual": 0.5,
+      "tourism_gdp_share_pct": 5.52,
+      "travel_tourism_dev_idx": 4.71,
+      "visa_free_access_destinations": 158
     },
     "EST": {
-      "hotel_rooms_count": 18,
-      "tourism_gdp_share_pct": 5.4
+      "tourist_arrivals": 2.17,
+      "tourism_receipts": 0.59,
+      "cruise_passengers": 150,
+      "tourist_intensity": 1.59,
+      "hotel_rooms_count": 17,
+      "air_passengers_carried": 1.4,
+      "unesco_world_heritage": 1,
+      "ecotourism_sites_count": 4,
+      "museum_visits_annual": 0.6,
+      "tourism_gdp_share_pct": 5.4,
+      "travel_tourism_dev_idx": 4.72,
+      "visa_free_access_destinations": 159
     },
     "MUS": {
-      "hotel_rooms_count": 8,
-      "tourism_gdp_share_pct": 8.6
+      "tourist_arrivals": 1.4,
+      "tourism_receipts": 0.27,
+      "tourist_intensity": 1.08,
+      "hotel_rooms_count": 13.7,
+      "air_passengers_carried": 0.6,
+      "unesco_world_heritage": 1,
+      "ecotourism_sites_count": 4,
+      "museum_visits_annual": 0.5,
+      "tourism_gdp_share_pct": 19.4,
+      "travel_tourism_dev_idx": 4.41,
+      "visa_free_access_destinations": 144
     },
     "SWZ": {
-      "hotel_rooms_count": 5,
-      "tourism_gdp_share_pct": 0.69
+      "tourist_arrivals": 0.39,
+      "tourism_receipts": 0.16,
+      "tourist_intensity": 0.32,
+      "air_passengers_carried": 0.3,
+      "unesco_world_heritage": 1,
+      "ecotourism_sites_count": 10,
+      "museum_visits_annual": 0.4,
+      "tourism_gdp_share_pct": 1.3,
+      "travel_tourism_dev_idx": 3.85,
+      "visa_free_access_destinations": 107
     },
     "DJI": {
-      "hotel_rooms_count": 5,
-      "tourism_gdp_share_pct": 5.5
+      "tourist_arrivals": 0.14,
+      "tourism_receipts": 0.15,
+      "tourist_intensity": 0.12,
+      "air_passengers_carried": 0.3,
+      "unesco_world_heritage": 1,
+      "ecotourism_sites_count": 10,
+      "museum_visits_annual": 0.3,
+      "tourism_gdp_share_pct": 1.2,
+      "travel_tourism_dev_idx": 3.53,
+      "visa_free_access_destinations": 87
     },
     "FJI": {
-      "hotel_rooms_count": 5,
-      "tourism_gdp_share_pct": 9.9
+      "tourist_arrivals": 0.93,
+      "tourism_receipts": 0.17,
+      "tourist_intensity": 0.93,
+      "air_passengers_carried": 0.3,
+      "unesco_world_heritage": 2,
+      "ecotourism_sites_count": 3,
+      "museum_visits_annual": 0.3,
+      "tourism_gdp_share_pct": 36.6,
+      "travel_tourism_dev_idx": 4.43,
+      "visa_free_access_destinations": 135
     },
     "COM": {
-      "hotel_rooms_count": 5,
-      "tourism_gdp_share_pct": 22.5
+      "tourist_arrivals": 0.05,
+      "tourism_receipts": 0.12,
+      "tourist_intensity": 0.05,
+      "air_passengers_carried": 0.2,
+      "unesco_world_heritage": 3,
+      "ecotourism_sites_count": 9,
+      "museum_visits_annual": 0.2,
+      "tourism_gdp_share_pct": 1,
+      "travel_tourism_dev_idx": 3.85,
+      "visa_free_access_destinations": 92
     },
     "GUY": {
-      "hotel_rooms_count": 8,
-      "tourism_gdp_share_pct": 33
+      "tourist_arrivals": 0.29,
+      "tourism_receipts": 0.3,
+      "tourist_intensity": 0.29,
+      "air_passengers_carried": 0.6,
+      "unesco_world_heritage": 1,
+      "ecotourism_sites_count": 6,
+      "museum_visits_annual": 0.3,
+      "tourism_gdp_share_pct": 2.1,
+      "travel_tourism_dev_idx": 4.03,
+      "visa_free_access_destinations": 119
     },
     "BTN": {
-      "hotel_rooms_count": 5,
-      "tourism_gdp_share_pct": 9.52
+      "tourist_arrivals": 0.02,
+      "tourism_receipts": 0.13,
+      "tourist_intensity": 0.02,
+      "air_passengers_carried": 0.2,
+      "unesco_world_heritage": 3,
+      "ecotourism_sites_count": 5,
+      "museum_visits_annual": 0.2,
+      "tourism_gdp_share_pct": 9.52,
+      "travel_tourism_dev_idx": 4.15,
+      "visa_free_access_destinations": 111
     },
     "SLB": {
-      "hotel_rooms_count": 5,
-      "tourism_gdp_share_pct": 5.5
+      "tourist_arrivals": 0.03,
+      "tourism_receipts": 0.12,
+      "tourist_intensity": 0.03,
+      "air_passengers_carried": 0.2,
+      "unesco_world_heritage": 1,
+      "ecotourism_sites_count": 2,
+      "museum_visits_annual": 0.2,
+      "tourism_gdp_share_pct": 0.4,
+      "travel_tourism_dev_idx": 3.73,
+      "visa_free_access_destinations": 99
     },
     "LUX": {
-      "hotel_rooms_count": 32,
-      "tourism_gdp_share_pct": 0.8
+      "tourist_arrivals": 1.01,
+      "tourism_receipts": 1.13,
+      "tourist_intensity": 1.01,
+      "hotel_rooms_count": 8.1,
+      "air_passengers_carried": 2.7,
+      "unesco_world_heritage": 5,
+      "ecotourism_sites_count": 8,
+      "museum_visits_annual": 0.3,
+      "tourism_gdp_share_pct": 0.8,
+      "travel_tourism_dev_idx": 4.8,
+      "visa_free_access_destinations": 190
     },
     "MNE": {
-      "hotel_rooms_count": 5,
-      "tourism_gdp_share_pct": 26.8
+      "tourist_arrivals": 2.04,
+      "tourism_receipts": 0.19,
+      "tourist_intensity": 2.04,
+      "hotel_rooms_count": 22.3,
+      "air_passengers_carried": 0.3,
+      "unesco_world_heritage": 4,
+      "ecotourism_sites_count": 10,
+      "museum_visits_annual": 0.3,
+      "tourism_gdp_share_pct": 26,
+      "travel_tourism_dev_idx": 4.8,
+      "visa_free_access_destinations": 148
     },
     "SUR": {
-      "hotel_rooms_count": 5,
-      "tourism_gdp_share_pct": 5.5
+      "tourist_arrivals": 0.28,
+      "tourism_receipts": 0.15,
+      "tourist_intensity": 0.28,
+      "air_passengers_carried": 0.2,
+      "unesco_world_heritage": 1,
+      "ecotourism_sites_count": 10,
+      "museum_visits_annual": 0.2,
+      "tourism_gdp_share_pct": 0.4,
+      "travel_tourism_dev_idx": 4.22,
+      "visa_free_access_destinations": 131
     },
     "CPV": {
-      "hotel_rooms_count": 5,
-      "tourism_gdp_share_pct": 22.5
+      "tourist_arrivals": 0.79,
+      "tourism_receipts": 0.13,
+      "tourist_intensity": 0.79,
+      "air_passengers_carried": 0.2,
+      "unesco_world_heritage": 3,
+      "ecotourism_sites_count": 10,
+      "museum_visits_annual": 0.2,
+      "tourism_gdp_share_pct": 25,
+      "travel_tourism_dev_idx": 4.4,
+      "visa_free_access_destinations": 127
     },
     "MDV": {
-      "hotel_rooms_count": 5,
-      "tourism_gdp_share_pct": 61
+      "tourist_arrivals": 1.68,
+      "tourism_receipts": 0.18,
+      "tourist_intensity": 1.68,
+      "air_passengers_carried": 0.3,
+      "unesco_world_heritage": 1,
+      "ecotourism_sites_count": 8,
+      "museum_visits_annual": 0.2,
+      "tourism_gdp_share_pct": 61,
+      "travel_tourism_dev_idx": 4.29,
+      "visa_free_access_destinations": 130
     },
     "MLT": {
-      "hotel_rooms_count": 9,
-      "tourism_gdp_share_pct": 21.5
+      "tourist_arrivals": 3.56,
+      "tourism_receipts": 0.35,
+      "cruise_passengers": 900,
+      "tourist_intensity": 3.56,
+      "hotel_rooms_count": 24.6,
+      "air_passengers_carried": 0.7,
+      "unesco_world_heritage": 2,
+      "ecotourism_sites_count": 5,
+      "museum_visits_annual": 0.2,
+      "tourism_gdp_share_pct": 15.9,
+      "travel_tourism_dev_idx": 4.8,
+      "visa_free_access_destinations": 160
     },
     "BRN": {
-      "hotel_rooms_count": 6,
-      "tourism_gdp_share_pct": 0.83
+      "tourist_arrivals": 0.33,
+      "tourism_receipts": 0.28,
+      "tourist_intensity": 0.33,
+      "air_passengers_carried": 0.5,
+      "unesco_world_heritage": 1,
+      "ecotourism_sites_count": 3,
+      "museum_visits_annual": 0.2,
+      "tourism_gdp_share_pct": 0.83,
+      "travel_tourism_dev_idx": 4.67,
+      "visa_free_access_destinations": 155
     },
     "BLZ": {
-      "hotel_rooms_count": 5,
-      "tourism_gdp_share_pct": 7.5
+      "tourist_arrivals": 0.37,
+      "tourism_receipts": 0.14,
+      "cruise_passengers": 900,
+      "tourist_intensity": 0.37,
+      "air_passengers_carried": 0.2,
+      "unesco_world_heritage": 2,
+      "ecotourism_sites_count": 9,
+      "museum_visits_annual": 0.1,
+      "tourism_gdp_share_pct": 3,
+      "travel_tourism_dev_idx": 4.34,
+      "visa_free_access_destinations": 129
     },
     "BHS": {
-      "hotel_rooms_count": 6,
-      "tourism_gdp_share_pct": 44.7
+      "tourist_arrivals": 1.87,
+      "tourism_receipts": 0.27,
+      "cruise_passengers": 5600,
+      "tourist_intensity": 1.87,
+      "air_passengers_carried": 0.5,
+      "unesco_world_heritage": 1,
+      "ecotourism_sites_count": 7,
+      "museum_visits_annual": 0.2,
+      "tourism_gdp_share_pct": 35,
+      "travel_tourism_dev_idx": 4.54,
+      "visa_free_access_destinations": 147
     },
     "ISL": {
-      "hotel_rooms_count": 12,
-      "tourism_gdp_share_pct": 6.1
+      "tourist_arrivals": 2.01,
+      "tourism_receipts": 0.47,
+      "cruise_passengers": 500,
+      "tourist_intensity": 2.01,
+      "hotel_rooms_count": 16,
+      "air_passengers_carried": 1,
+      "unesco_world_heritage": 3,
+      "ecotourism_sites_count": 10,
+      "museum_visits_annual": 0.2,
+      "tourism_gdp_share_pct": 6.1,
+      "travel_tourism_dev_idx": 4.8,
+      "visa_free_access_destinations": 175
     },
     "VUT": {
-      "hotel_rooms_count": 5,
-      "tourism_gdp_share_pct": 5.5
+      "tourist_arrivals": 0.03,
+      "tourism_receipts": 0.11,
+      "tourist_intensity": 0.03,
+      "air_passengers_carried": 0.1,
+      "unesco_world_heritage": 1,
+      "ecotourism_sites_count": 5,
+      "museum_visits_annual": 0.1,
+      "tourism_gdp_share_pct": 4.9,
+      "travel_tourism_dev_idx": 3.89,
+      "visa_free_access_destinations": 110
     },
     "BRB": {
-      "hotel_rooms_count": 5,
-      "tourism_gdp_share_pct": 23.5
+      "tourist_arrivals": 0.7,
+      "tourism_receipts": 0.18,
+      "cruise_passengers": 750,
+      "tourist_intensity": 0.7,
+      "hotel_rooms_count": 6.6,
+      "air_passengers_carried": 0.2,
+      "unesco_world_heritage": 4,
+      "ecotourism_sites_count": 9,
+      "museum_visits_annual": 0.1,
+      "tourism_gdp_share_pct": 22,
+      "travel_tourism_dev_idx": 4.76,
+      "visa_free_access_destinations": 146
     },
     "STP": {
-      "hotel_rooms_count": 5,
-      "tourism_gdp_share_pct": 21.5
+      "tourist_arrivals": 0.03,
+      "tourism_receipts": 0.11,
+      "tourist_intensity": 0.03,
+      "air_passengers_carried": 0.1,
+      "unesco_world_heritage": 2,
+      "ecotourism_sites_count": 6,
+      "museum_visits_annual": 0.1,
+      "tourism_gdp_share_pct": 7.3,
+      "travel_tourism_dev_idx": 4.01,
+      "visa_free_access_destinations": 107
     },
     "WSM": {
-      "hotel_rooms_count": 5,
-      "tourism_gdp_share_pct": 3.69
+      "tourist_arrivals": 0.05,
+      "tourism_receipts": 0.11,
+      "tourist_intensity": 0.05,
+      "air_passengers_carried": 0.1,
+      "unesco_world_heritage": 2,
+      "ecotourism_sites_count": 6,
+      "museum_visits_annual": 0.1,
+      "tourism_gdp_share_pct": 3.69,
+      "travel_tourism_dev_idx": 4.36,
+      "visa_free_access_destinations": 130
     },
     "LCA": {
-      "hotel_rooms_count": 5,
-      "tourism_gdp_share_pct": 22.5
+      "tourist_arrivals": 0.36,
+      "tourism_receipts": 0.13,
+      "cruise_passengers": 650,
+      "tourist_intensity": 0.36,
+      "air_passengers_carried": 0.1,
+      "unesco_world_heritage": 3,
+      "ecotourism_sites_count": 3,
+      "museum_visits_annual": 0.1,
+      "tourism_gdp_share_pct": 42,
+      "travel_tourism_dev_idx": 4.53,
+      "visa_free_access_destinations": 136
     },
     "KIR": {
-      "hotel_rooms_count": 5,
-      "tourism_gdp_share_pct": 0.72
+      "tourist_arrivals": 0,
+      "tourism_receipts": 0.1,
+      "tourist_intensity": 0.02,
+      "air_passengers_carried": 0.1,
+      "unesco_world_heritage": 1,
+      "ecotourism_sites_count": 7,
+      "museum_visits_annual": 0.1,
+      "tourism_gdp_share_pct": 0.72,
+      "travel_tourism_dev_idx": 3.91,
+      "visa_free_access_destinations": 111
     },
     "GRD": {
-      "hotel_rooms_count": 5,
-      "tourism_gdp_share_pct": 20.5
+      "tourist_arrivals": 0.15,
+      "tourism_receipts": 0.12,
+      "tourist_intensity": 0.15,
+      "air_passengers_carried": 0.1,
+      "unesco_world_heritage": 1,
+      "ecotourism_sites_count": 7,
+      "museum_visits_annual": 0.1,
+      "tourism_gdp_share_pct": 38.6,
+      "travel_tourism_dev_idx": 4.44,
+      "visa_free_access_destinations": 141
     },
     "VCT": {
-      "hotel_rooms_count": 5,
-      "tourism_gdp_share_pct": 21.5
+      "tourist_arrivals": 0.06,
+      "tourism_receipts": 0.11,
+      "tourist_intensity": 0.06,
+      "air_passengers_carried": 0.1,
+      "unesco_world_heritage": 2,
+      "ecotourism_sites_count": 5,
+      "museum_visits_annual": 0.1,
+      "tourism_gdp_share_pct": 6.8,
+      "travel_tourism_dev_idx": 4.38,
+      "visa_free_access_destinations": 132
     },
     "FSM": {
-      "hotel_rooms_count": 5,
-      "tourism_gdp_share_pct": 1.79
+      "tourist_arrivals": 0.02,
+      "tourism_receipts": 0.11,
+      "tourist_intensity": 0.02,
+      "air_passengers_carried": 0.1,
+      "unesco_world_heritage": 1,
+      "ecotourism_sites_count": 7,
+      "museum_visits_annual": 0.1,
+      "tourism_gdp_share_pct": 1.79,
+      "travel_tourism_dev_idx": 4.16,
+      "visa_free_access_destinations": 127
     },
     "SYC": {
-      "hotel_rooms_count": 5,
-      "tourism_gdp_share_pct": 51.5
+      "tourist_arrivals": 0.33,
+      "tourism_receipts": 0.13,
+      "tourist_intensity": 0.33,
+      "air_passengers_carried": 0.1,
+      "unesco_world_heritage": 4,
+      "ecotourism_sites_count": 7,
+      "museum_visits_annual": 0.1,
+      "tourism_gdp_share_pct": 38,
+      "travel_tourism_dev_idx": 4.75,
+      "visa_free_access_destinations": 145
     },
     "ATG": {
-      "hotel_rooms_count": 5,
-      "tourism_gdp_share_pct": 38.2
+      "tourist_arrivals": 0.33,
+      "tourism_receipts": 0.12,
+      "cruise_passengers": 700,
+      "tourist_intensity": 0.33,
+      "air_passengers_carried": 0.1,
+      "unesco_world_heritage": 1,
+      "ecotourism_sites_count": 6,
+      "museum_visits_annual": 0.1,
+      "tourism_gdp_share_pct": 48,
+      "travel_tourism_dev_idx": 4.38,
+      "visa_free_access_destinations": 142
     },
     "AND": {
-      "hotel_rooms_count": 5,
-      "tourism_gdp_share_pct": 20.5
+      "tourist_arrivals": 4.17,
+      "tourism_receipts": 0.14,
+      "tourist_intensity": 4.17,
+      "air_passengers_carried": 0.1,
+      "unesco_world_heritage": 1,
+      "ecotourism_sites_count": 6,
+      "museum_visits_annual": 0.1,
+      "tourism_gdp_share_pct": 42.4,
+      "travel_tourism_dev_idx": 4.68,
+      "visa_free_access_destinations": 156
     },
     "DMA": {
-      "hotel_rooms_count": 5,
-      "tourism_gdp_share_pct": 19.5
+      "tourist_arrivals": 0.06,
+      "tourism_receipts": 0.11,
+      "tourist_intensity": 0.06,
+      "air_passengers_carried": 0.1,
+      "unesco_world_heritage": 1,
+      "ecotourism_sites_count": 5,
+      "museum_visits_annual": 0.1,
+      "tourism_gdp_share_pct": 15.3,
+      "travel_tourism_dev_idx": 4.2,
+      "visa_free_access_destinations": 130
     },
     "MHL": {
-      "hotel_rooms_count": 5,
-      "tourism_gdp_share_pct": 1.8
+      "tourist_arrivals": 0.01,
+      "tourism_receipts": 0.1,
+      "tourist_intensity": 0.02,
+      "air_passengers_carried": 0.1,
+      "unesco_world_heritage": 1,
+      "ecotourism_sites_count": 2,
+      "museum_visits_annual": 0.1,
+      "tourism_gdp_share_pct": 1.8,
+      "travel_tourism_dev_idx": 4.18,
+      "visa_free_access_destinations": 129
     },
     "KNA": {
-      "hotel_rooms_count": 5,
-      "tourism_gdp_share_pct": 22.5
+      "tourist_arrivals": 0.08,
+      "tourism_receipts": 0.11,
+      "tourist_intensity": 0.08,
+      "air_passengers_carried": 0.1,
+      "unesco_world_heritage": 3,
+      "ecotourism_sites_count": 4,
+      "museum_visits_annual": 0.1,
+      "tourism_gdp_share_pct": 31,
+      "travel_tourism_dev_idx": 4.62,
+      "visa_free_access_destinations": 142
     },
     "MCO": {
-      "hotel_rooms_count": 5,
-      "tourism_gdp_share_pct": 22.5
+      "tourist_arrivals": 0.35,
+      "tourism_receipts": 0.21,
+      "tourist_intensity": 0.35,
+      "air_passengers_carried": 0.3,
+      "unesco_world_heritage": 3,
+      "ecotourism_sites_count": 9,
+      "museum_visits_annual": 0.1,
+      "travel_tourism_dev_idx": 4.4,
+      "visa_free_access_destinations": 127
     },
     "LIE": {
-      "hotel_rooms_count": 5,
-      "tourism_gdp_share_pct": 22.5
+      "tourist_arrivals": 0.12,
+      "tourism_receipts": 0.19,
+      "tourist_intensity": 0.12,
+      "hotel_rooms_count": 0.8,
+      "air_passengers_carried": 0.2,
+      "unesco_world_heritage": 3,
+      "ecotourism_sites_count": 4,
+      "museum_visits_annual": 0.1,
+      "travel_tourism_dev_idx": 4.8,
+      "visa_free_access_destinations": 167
     },
     "SMR": {
-      "hotel_rooms_count": 5,
-      "tourism_gdp_share_pct": 21.5
+      "tourist_arrivals": 0.11,
+      "tourism_receipts": 0.12,
+      "tourist_intensity": 0.11,
+      "air_passengers_carried": 0.1,
+      "unesco_world_heritage": 2,
+      "ecotourism_sites_count": 10,
+      "museum_visits_annual": 0.1,
+      "travel_tourism_dev_idx": 4.32,
+      "visa_free_access_destinations": 127
     },
     "PLW": {
-      "hotel_rooms_count": 5,
-      "tourism_gdp_share_pct": 9.76
+      "tourist_arrivals": 0.09,
+      "tourism_receipts": 0.1,
+      "tourist_intensity": 0.09,
+      "air_passengers_carried": 0.1,
+      "unesco_world_heritage": 3,
+      "ecotourism_sites_count": 2,
+      "museum_visits_annual": 0.1,
+      "tourism_gdp_share_pct": 9.76,
+      "travel_tourism_dev_idx": 4.67,
+      "visa_free_access_destinations": 145
     },
     "NRU": {
-      "hotel_rooms_count": 5,
-      "tourism_gdp_share_pct": 19.5
+      "tourism_receipts": 0.1,
+      "tourist_intensity": 0.02,
+      "air_passengers_carried": 0.1,
+      "unesco_world_heritage": 1,
+      "ecotourism_sites_count": 4,
+      "museum_visits_annual": 0.1,
+      "tourism_gdp_share_pct": 0.9,
+      "travel_tourism_dev_idx": 4.16,
+      "visa_free_access_destinations": 127
     },
     "TUV": {
-      "hotel_rooms_count": 5,
-      "tourism_gdp_share_pct": 19.5
+      "tourist_arrivals": 0,
+      "tourism_receipts": 0.1,
+      "tourist_intensity": 0.02,
+      "air_passengers_carried": 0.1,
+      "unesco_world_heritage": 1,
+      "ecotourism_sites_count": 5,
+      "museum_visits_annual": 0.1,
+      "tourism_gdp_share_pct": 4.2,
+      "travel_tourism_dev_idx": 4.16,
+      "visa_free_access_destinations": 127
     },
     "VAT": {
-      "hotel_rooms_count": 5,
-      "tourism_gdp_share_pct": 19.5
+      "tourism_receipts": 0.1,
+      "tourist_intensity": 0.02,
+      "air_passengers_carried": 0.1,
+      "unesco_world_heritage": 1,
+      "ecotourism_sites_count": 3,
+      "museum_visits_annual": 0.1,
+      "travel_tourism_dev_idx": 4.16,
+      "visa_free_access_destinations": 127
     },
     "BFA": {
-      "hotel_rooms_count": 65,
-      "tourism_gdp_share_pct": 6.5
+      "tourist_arrivals": 0.13,
+      "tourism_receipts": 0.34,
+      "tourist_intensity": 0.02,
+      "air_passengers_carried": 4.5,
+      "unesco_world_heritage": 2,
+      "ecotourism_sites_count": 7,
+      "museum_visits_annual": 4.9,
+      "tourism_gdp_share_pct": 0.6,
+      "travel_tourism_dev_idx": 3.46,
+      "visa_free_access_destinations": 77
     },
     "KHM": {
-      "hotel_rooms_count": 53,
-      "tourism_gdp_share_pct": 9.5
+      "tourist_arrivals": 6.7,
+      "tourism_receipts": 0.48,
+      "tourist_intensity": 0.4,
+      "hotel_rooms_count": 85.3,
+      "air_passengers_carried": 3.8,
+      "unesco_world_heritage": 5,
+      "ecotourism_sites_count": 12,
+      "museum_visits_annual": 4.9,
+      "tourism_gdp_share_pct": 5.01,
+      "travel_tourism_dev_idx": 4.15,
+      "visa_free_access_destinations": 106
     },
     "LBN": {
-      "hotel_rooms_count": 21,
-      "tourism_gdp_share_pct": 9.1
+      "tourist_arrivals": 1.47,
+      "tourism_receipts": 0.35,
+      "tourist_intensity": 0.27,
+      "hotel_rooms_count": 35.9,
+      "air_passengers_carried": 1.5,
+      "unesco_world_heritage": 1,
+      "ecotourism_sites_count": 6,
+      "museum_visits_annual": 2,
+      "tourism_gdp_share_pct": 19.8,
+      "travel_tourism_dev_idx": 4.32,
+      "visa_free_access_destinations": 138
     },
     "MWI": {
-      "hotel_rooms_count": 58,
-      "tourism_gdp_share_pct": 1.6
+      "tourist_arrivals": 0.98,
+      "tourism_receipts": 0.27,
+      "tourist_intensity": 0.05,
+      "hotel_rooms_count": 2.1,
+      "air_passengers_carried": 3.9,
+      "unesco_world_heritage": 3,
+      "ecotourism_sites_count": 6,
+      "museum_visits_annual": 5,
+      "tourism_gdp_share_pct": 1.6,
+      "travel_tourism_dev_idx": 3.7,
+      "visa_free_access_destinations": 87
     },
     "MDA": {
-      "hotel_rooms_count": 12,
-      "tourism_gdp_share_pct": 0.52
+      "tourist_arrivals": 0.25,
+      "tourism_receipts": 0.3,
+      "tourist_intensity": 0.1,
+      "hotel_rooms_count": 3.2,
+      "air_passengers_carried": 0.9,
+      "unesco_world_heritage": 1,
+      "ecotourism_sites_count": 5,
+      "museum_visits_annual": 0.9,
+      "tourism_gdp_share_pct": 0.6,
+      "travel_tourism_dev_idx": 4.16,
+      "visa_free_access_destinations": 127
     },
     "TON": {
-      "hotel_rooms_count": 5,
-      "tourism_gdp_share_pct": 20.5
+      "tourist_arrivals": 0.02,
+      "tourism_receipts": 0.11,
+      "tourist_intensity": 0.02,
+      "air_passengers_carried": 0.1,
+      "unesco_world_heritage": 1,
+      "ecotourism_sites_count": 9,
+      "museum_visits_annual": 0.1,
+      "tourism_gdp_share_pct": 7,
+      "travel_tourism_dev_idx": 4.31,
+      "visa_free_access_destinations": 132
     },
     "XKX": {
-      "hotel_rooms_count": 8,
-      "tourism_gdp_share_pct": 6.5
+      "tourism_receipts": 0.23,
+      "tourist_intensity": 0.02,
+      "air_passengers_carried": 0.6,
+      "unesco_world_heritage": 1,
+      "ecotourism_sites_count": 10,
+      "museum_visits_annual": 0.6,
+      "travel_tourism_dev_idx": 4.24,
+      "visa_free_access_destinations": 127
     }
   }
 }
