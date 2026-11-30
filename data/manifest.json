@@ -37,8 +37,8 @@
     {
       "id": "04_health",
       "path": "datasets/04_health.json",
-      "sizeBytes": 86219,
-      "sha256": "e3e2f581c082b12d9876cace8b81bba8cb5db65910bc13563295e8d33d1f9a00",
+      "sizeBytes": 85671,
+      "sha256": "7c0bccccc984b4d191f4429cd67fdd6bd390c64b9b3cb992e7b37dffcfa6460d",
       "schemaVersion": "2.0.0",
       "lastUpdated": "2026-11-24T10:00:00.000Z",
       "indicatorsCount": 12
@@ -55,8 +55,8 @@
     {
       "id": "06_technology",
       "path": "datasets/06_technology.json",
-      "sizeBytes": 87756,
-      "sha256": "41d8921189abe66f7fdea713b80d206303920b03e80925ace435f4513d42a353",
+      "sizeBytes": 87909,
+      "sha256": "6d9886d5e9f9eb9463707eddf6f3c17eae9f4f5d959e1e21bd1a93769edabd8c",
       "schemaVersion": "2.0.0",
       "lastUpdated": "2026-11-24T10:00:00.000Z",
       "indicatorsCount": 12
@@ -190,8 +190,8 @@
     {
       "id": "historical_trends",
       "path": "datasets/historical_trends.json",
-      "sizeBytes": 551316,
-      "sha256": "307192ced63de2e2faa5333de60b817dc380c5d3578dac48da1443b5bf13904c",
+      "sizeBytes": 551457,
+      "sha256": "adb9c30e371c63b94a5663b3c1fc9d6df29e62d9a7e18f5b58fe4cba03f0dd8e",
       "schemaVersion": "2.0.0",
       "lastUpdated": "2026-11-24T10:00:00.000Z",
       "indicatorsCount": 19
