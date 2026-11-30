@@ -2847,12 +2847,12 @@
     "indicatorId": "guinness_records_held",
     "categoryId": "sports",
     "subcategoryId": "sports_world_records",
-    "name": "Guinness World Records Recognized",
+    "name": "Ratified Athletic World Records",
     "unit": "records count",
     "sortDirection": "DESC",
-    "sourceName": "Guinness World Records Database 2024",
-    "description": "Total officially ratified athletic and sporting Guinness World Records currently held.",
-    "methodology": "Certified adjudicator measurements and anti-doping clearances.",
+    "sourceName": "World Athletics 2024",
+    "description": "Total officially ratified World Athletics world records currently held by athletes of each nation.",
+    "methodology": "Verified against official World Athletics ratified world record progression tables.",
     "latestYear": 2024
   },
   {
