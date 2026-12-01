@@ -1,200 +1,169 @@
 {
-  "manifestVersion": "2.0.0",
-  "generatedAt": "2026-11-24T10:00:00.000Z",
+  "manifestVersion": "1.0.0",
+  "generatedAt": "2026-12-01T18:30:06.315Z",
   "apiCompatibility": ">=1.0.0",
   "categoriesCount": 20,
-  "subcategoriesCount": 273,
-  "indicatorsCount": 273,
-  "countriesCount": 198,
+  "countriesCount": 40,
   "datasets": [
     {
       "id": "01_population",
       "path": "datasets/01_population.json",
-      "sizeBytes": 77576,
-      "sha256": "39e186927e739528fce6d58023ba355c2ca23ffb28f6fb95c60cc8a5039c8d35",
-      "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-11-24T10:00:00.000Z",
-      "indicatorsCount": 12
+      "sizeBytes": 2504,
+      "sha256": "1548fb1b5d067dd28b87ebf1858f8fa9ffaa8ad5ae17e9c92207e025e5bbcc59",
+      "schemaVersion": "1.0.0",
+      "lastUpdated": "2026-12-01T18:30:06.312Z"
     },
     {
       "id": "02_economy",
       "path": "datasets/02_economy.json",
-      "sizeBytes": 65807,
-      "sha256": "e3b1de2d75c730a814790447e644ebd53c30ef9a3f1d61418c2e59807dc79acf",
-      "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-11-24T10:00:00.000Z",
-      "indicatorsCount": 12
+      "sizeBytes": 2608,
+      "sha256": "6c1cc02365ec6553cba764731bd661d45f153e0dd1402676de3d9dadc353abb3",
+      "schemaVersion": "1.0.0",
+      "lastUpdated": "2026-12-01T18:30:06.312Z"
     },
     {
       "id": "03_environment",
       "path": "datasets/03_environment.json",
-      "sizeBytes": 74328,
-      "sha256": "edf5b12f2b1df2902bcd87c5abce2097429f7c1b7b068f93cb1b6d280e3b1ce4",
-      "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-11-24T10:00:00.000Z",
-      "indicatorsCount": 12
+      "sizeBytes": 1563,
+      "sha256": "905a7589caff78af953d835f03d3346ce2c32d0a60b19864f0661cafe1177c70",
+      "schemaVersion": "1.0.0",
+      "lastUpdated": "2026-12-01T18:30:06.312Z"
     },
     {
       "id": "04_health",
       "path": "datasets/04_health.json",
-      "sizeBytes": 77128,
-      "sha256": "5d7fc0c1aa019f5764ac7d853e2c8553dfbd4954c09493e6c1008058198a7128",
-      "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-11-24T10:00:00.000Z",
-      "indicatorsCount": 12
+      "sizeBytes": 1697,
+      "sha256": "41745dc7ddb6281063608a21f2e5076e9d2aef95d0c37f414c0780bcabbb6a5b",
+      "schemaVersion": "1.0.0",
+      "lastUpdated": "2026-12-01T18:30:06.312Z"
     },
     {
       "id": "05_education",
       "path": "datasets/05_education.json",
-      "sizeBytes": 75539,
-      "sha256": "fce976d6af9dec9389b98544cfcebdac8cffe2aac79b1f1c4a06f4f328704a41",
-      "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-11-24T10:00:00.000Z",
-      "indicatorsCount": 12
+      "sizeBytes": 1215,
+      "sha256": "f1f77e7a1cd6aa86a5fdf668f930e14159710bf877d656b090f98b7e4efa9e01",
+      "schemaVersion": "1.0.0",
+      "lastUpdated": "2026-12-01T18:30:06.312Z"
     },
     {
       "id": "06_technology",
       "path": "datasets/06_technology.json",
-      "sizeBytes": 75976,
-      "sha256": "ad343b6f3e77e931c3bda5f2f6506d9e59d4c0d0521f0582ff5f3a47d2d97a6e",
-      "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-11-24T10:00:00.000Z",
-      "indicatorsCount": 12
+      "sizeBytes": 1269,
+      "sha256": "bd56a08a5bc1a258eed7190db89694554ef58fe186211a001e163ddb725025fa",
+      "schemaVersion": "1.0.0",
+      "lastUpdated": "2026-12-01T18:30:06.312Z"
     },
     {
       "id": "07_military",
       "path": "datasets/07_military.json",
-      "sizeBytes": 63220,
-      "sha256": "dcbdcd4481bb34b0deac1797218ebedbb17552b3453fc071ab33dbc1f6c21662",
-      "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-11-24T10:00:00.000Z",
-      "indicatorsCount": 12
+      "sizeBytes": 1249,
+      "sha256": "01d6f79ea901ff94b06f457312331eafe6950d59c9339765078295457789f038",
+      "schemaVersion": "1.0.0",
+      "lastUpdated": "2026-12-01T18:30:06.312Z"
     },
     {
       "id": "08_global_indices",
       "path": "datasets/08_global_indices.json",
-      "sizeBytes": 74915,
-      "sha256": "8e8e61c49021e26619e8c22133d9b382f334e3f0326dcf51bafafffc8ad8cd17",
-      "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-11-24T10:00:00.000Z",
-      "indicatorsCount": 14
+      "sizeBytes": 1352,
+      "sha256": "dbf5d3a5c51eecf0f1582deede71e12666b77100a527dbf2d77bac3350e2e7b7",
+      "schemaVersion": "1.0.0",
+      "lastUpdated": "2026-12-01T18:30:06.313Z"
     },
     {
       "id": "09_geography",
       "path": "datasets/09_geography.json",
-      "sizeBytes": 84794,
-      "sha256": "72ba5bd2d871f14fca92f065ff00da12b1fdc9df9f60ab1ce5f7d29bdccd1940",
-      "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-11-24T10:00:00.000Z",
-      "indicatorsCount": 14
+      "sizeBytes": 876,
+      "sha256": "d90bf08d3d0f931f1e01b4d4bbd7176ffb38c3aa1d5f43394f5845ff4dbb659e",
+      "schemaVersion": "1.0.0",
+      "lastUpdated": "2026-12-01T18:30:06.313Z"
     },
     {
       "id": "10_tourism",
       "path": "datasets/10_tourism.json",
-      "sizeBytes": 69113,
-      "sha256": "977497a97a9c11c627d21ee7154ba8b642c822ec12b155315129846374cedebe",
-      "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-11-24T10:00:00.000Z",
-      "indicatorsCount": 12
+      "sizeBytes": 1053,
+      "sha256": "a122dd2128e24cb04a99d1d5515291918a4699741227e4efb5aa0176591a5a5d",
+      "schemaVersion": "1.0.0",
+      "lastUpdated": "2026-12-01T18:30:06.313Z"
     },
     {
       "id": "11_energy",
       "path": "datasets/11_energy.json",
-      "sizeBytes": 96079,
-      "sha256": "6dbdfb0f0d1049004ff58e2c0149d8150500d7d5474987edabe0280eee85d346",
-      "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-11-24T10:00:00.000Z",
-      "indicatorsCount": 15
+      "sizeBytes": 1042,
+      "sha256": "c8634fbf0ac0d9f94528a8e4ae6ccee815ea99672b86b426d4793a704c70189f",
+      "schemaVersion": "1.0.0",
+      "lastUpdated": "2026-12-01T18:30:06.313Z"
     },
     {
       "id": "12_agriculture",
       "path": "datasets/12_agriculture.json",
-      "sizeBytes": 95835,
-      "sha256": "d193d096d1648195390c9f367c150122f6aab9df399734651b790ac5ddcc58d2",
-      "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-11-24T10:00:00.000Z",
-      "indicatorsCount": 14
+      "sizeBytes": 817,
+      "sha256": "68af77957e054392a2f0731aab61bb56e01ae1f793908715d88712b297c9f6ab",
+      "schemaVersion": "1.0.0",
+      "lastUpdated": "2026-12-01T18:30:06.313Z"
     },
     {
       "id": "13_politics",
       "path": "datasets/13_politics.json",
-      "sizeBytes": 90274,
-      "sha256": "14bcfbaeb3caa10c13da28f40a1b7c9772d311a46a89fbd7b567f4d0a1288831",
-      "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-11-24T10:00:00.000Z",
-      "indicatorsCount": 14
+      "sizeBytes": 978,
+      "sha256": "2515f5a051e42fff7d1e1b9f288fe3fa8416d786aebbfb0409f281b050783071",
+      "schemaVersion": "1.0.0",
+      "lastUpdated": "2026-12-01T18:30:06.314Z"
     },
     {
       "id": "14_infrastructure",
       "path": "datasets/14_infrastructure.json",
-      "sizeBytes": 72810,
-      "sha256": "063dff95df3aecd99481378c6a090f5e4b588d304482699ab64930ae1b937280",
-      "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-11-24T10:00:00.000Z",
-      "indicatorsCount": 15
+      "sizeBytes": 977,
+      "sha256": "f1a0ffcaef899ac580f6fec0f6ba160f50d3bd28a8e8003d6b5c450b483f24fd",
+      "schemaVersion": "1.0.0",
+      "lastUpdated": "2026-12-01T18:30:06.314Z"
     },
     {
       "id": "15_climate",
       "path": "datasets/15_climate.json",
-      "sizeBytes": 94518,
-      "sha256": "680a24846a1b88609c76dd4450060cc85b67d804268f24bfbed10c1146b0075f",
-      "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-11-24T10:00:00.000Z",
-      "indicatorsCount": 14
+      "sizeBytes": 1336,
+      "sha256": "77a27250a8c1adf93088d6e19d4ad4e86e49a9ab6c14c0b794b069279c98a1ee",
+      "schemaVersion": "1.0.0",
+      "lastUpdated": "2026-12-01T18:30:06.314Z"
     },
     {
       "id": "16_employment",
       "path": "datasets/16_employment.json",
-      "sizeBytes": 95302,
-      "sha256": "024bb56f5f1e636f4a1aa9d45554979762724ac14dd5c8630c1ba785bc674656",
-      "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-11-24T10:00:00.000Z",
-      "indicatorsCount": 15
+      "sizeBytes": 1256,
+      "sha256": "2c2cd6848fa375ed0d7c507b5f222c217ef75181cc8f555ea22a3fe7153a6a42",
+      "schemaVersion": "1.0.0",
+      "lastUpdated": "2026-12-01T18:30:06.315Z"
     },
     {
       "id": "17_science",
       "path": "datasets/17_science.json",
-      "sizeBytes": 65563,
-      "sha256": "b31e44e4ef3eadff83eab41f980ae2a591c355f84d1b5d158bd287f87cab63d7",
-      "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-11-24T10:00:00.000Z",
-      "indicatorsCount": 15
+      "sizeBytes": 1080,
+      "sha256": "8b77d96e488b565dfbdd8f3ce9f09bb26d7c3e043dc130671efb28d69aab1439",
+      "schemaVersion": "1.0.0",
+      "lastUpdated": "2026-12-01T18:30:06.315Z"
     },
     {
       "id": "18_sports",
       "path": "datasets/18_sports.json",
-      "sizeBytes": 54655,
-      "sha256": "e4ab51c56b11e066f70f539f0855bf6ebfebcbf6e271a771d9f330bb3be82bd1",
-      "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-11-24T10:00:00.000Z",
-      "indicatorsCount": 15
+      "sizeBytes": 1013,
+      "sha256": "33ed897ea3d80d114905675ca922f614435b688924315ca23ce306206aaa4c74",
+      "schemaVersion": "1.0.0",
+      "lastUpdated": "2026-12-01T18:30:06.315Z"
     },
     {
       "id": "19_city_rankings",
       "path": "datasets/19_city_rankings.json",
-      "sizeBytes": 60352,
-      "sha256": "5b62f0555aae2e7924daeb8c393aaceec046c7241182cd54bfe79ae4677ad50a",
-      "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-11-24T10:00:00.000Z",
-      "indicatorsCount": 15
+      "sizeBytes": 1008,
+      "sha256": "3f2446365adc86826748830c01a678b673328cc94113754b9a60b6a119de1bba",
+      "schemaVersion": "1.0.0",
+      "lastUpdated": "2026-12-01T18:30:06.315Z"
     },
     {
       "id": "20_un_sdg_goals",
       "path": "datasets/20_un_sdg_goals.json",
-      "sizeBytes": 84874,
-      "sha256": "6e8303190c39b78224c769eeaf00fc40a8ebbe05398ec1ad7bba771928db7fcb",
-      "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-11-24T10:00:00.000Z",
-      "indicatorsCount": 17
-    },
-    {
-      "id": "historical_trends",
-      "path": "datasets/historical_trends.json",
-      "sizeBytes": 552407,
-      "sha256": "29ce055424263fa41a8322946417f2905dff409fdd076c716e386c0ab34857f7",
-      "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-11-24T10:00:00.000Z",
-      "indicatorsCount": 19
+      "sizeBytes": 981,
+      "sha256": "a7a490d400d0a865879dfb1d35c58387eb539dfc93b3eb540bf812bee7a2b256",
+      "schemaVersion": "1.0.0",
+      "lastUpdated": "2026-12-01T18:30:06.315Z"
     }
   ]
 }
