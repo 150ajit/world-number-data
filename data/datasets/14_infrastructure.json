@@ -2,24 +2,11 @@
   "categoryKey": "14_infrastructure",
   "updatedAt": "2026-12-11T12:32:44.629Z",
   "year": 2024,
-  "source": "Official UN DESA / World Bank / IMF / WHO / UNESCO / WIPO / SIPRI / UNDP 2024",
-  "indicatorsCount": 15,
-  "countriesCount": 198,
+  "source": "World Bank LPI / UIC",
   "countries": {
-    "IND": {
-      "road_density_km": 204,
-      "rail_network_km": 68102.73,
-      "airports_count": 346,
-      "port_traffic_teu": 23.9,
-      "longest_bridge_meters": 29808,
-      "large_dams_count": 4540,
-      "power_grid_reliability": 99.9,
-      "mobile_cell_towers": 20.1,
-      "piped_water_coverage": 95.72,
-      "fixed_broadband_infra": 3.15,
-      "logistics_performance_idx": 3.4,
-      "urban_infrastructure_index": 35.69,
-      "transport_infrastructure_inv": 1.08
+    "USA": {
+      "rail_network_km": 250000,
+      "port_traffic_teu": 55.4
     },
     "CHN": {
       "road_density_km": 57,
@@ -120,18 +107,8 @@
       "urban_infrastructure_index": 33.24
     },
     "RUS": {
-      "road_density_km": 9,
-      "rail_network_km": 85544,
-      "airports_count": 1218,
-      "port_traffic_teu": 5.19,
-      "longest_bridge_meters": 18100,
-      "large_dams_count": 465,
-      "power_grid_reliability": 100,
-      "mobile_cell_towers": 159.2,
-      "piped_water_coverage": 96.9,
-      "fixed_broadband_infra": 27.13,
-      "logistics_performance_idx": 2.6,
-      "urban_infrastructure_index": 75.25
+      "rail_network_km": 85500,
+      "port_traffic_teu": 5.2
     },
     "ETH": {
       "road_density_km": 11,
@@ -516,20 +493,8 @@
       "transport_infrastructure_inv": 0.62
     },
     "CAN": {
-      "road_density_km": 10,
-      "rail_network_km": 48149.91,
-      "airports_count": 1467,
-      "port_traffic_teu": 6.39,
-      "longest_bridge_meters": 14500,
-      "large_dams_count": 1440,
-      "power_grid_reliability": 100,
-      "mobile_cell_towers": 269.1,
-      "piped_water_coverage": 98.29,
-      "fixed_broadband_infra": 42.52,
-      "logistics_performance_idx": 4,
-      "urban_infrastructure_index": 82.88,
-      "housing_overcrowding_pct": 3.1,
-      "transport_infrastructure_inv": 0.57
+      "rail_network_km": 48000,
+      "port_traffic_teu": 7.1
     },
     "MAR": {
       "road_density_km": 8,
@@ -724,29 +689,12 @@
       "logistics_performance_idx": 2.07
     },
     "AUS": {
-      "road_density_km": 13,
-      "rail_network_km": 33343,
-      "airports_count": 418,
-      "port_traffic_teu": 9.58,
-      "longest_bridge_meters": 5000,
-      "large_dams_count": 510,
-      "power_grid_reliability": 100,
-      "mobile_cell_towers": 289,
-      "piped_water_coverage": 99.97,
-      "fixed_broadband_infra": 36.48,
-      "logistics_performance_idx": 3.7,
-      "urban_infrastructure_index": 87.72,
-      "housing_overcrowding_pct": 2.8,
-      "transport_infrastructure_inv": 1.9
+      "rail_network_km": 36000,
+      "port_traffic_teu": 8.5
     },
-    "PRK": {
-      "road_density_km": 21,
-      "rail_network_km": 7435,
-      "airports_count": 82,
-      "power_grid_reliability": 61.4,
-      "mobile_cell_towers": 0.2,
-      "piped_water_coverage": 93.91,
-      "urban_infrastructure_index": 64.19
+    "JPN": {
+      "rail_network_km": 27300,
+      "port_traffic_teu": 22
     },
     "TWN": {
       "road_density_km": 115,

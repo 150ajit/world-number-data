@@ -2,9 +2,7 @@
   "categoryKey": "06_technology",
   "updatedAt": "2026-12-11T12:30:07.884Z",
   "year": 2024,
-  "source": "Official UN DESA / World Bank / IMF / WHO / UNESCO / WIPO / SIPRI / UNDP 2024",
-  "indicatorsCount": 12,
-  "countriesCount": 198,
+  "source": "ITU / WIPO",
   "countries": {
     "IND": {
       "internet_users_pct": 70,

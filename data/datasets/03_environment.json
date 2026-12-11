@@ -2,9 +2,7 @@
   "categoryKey": "03_environment",
   "updatedAt": "2026-12-11T12:27:17.774Z",
   "year": 2024,
-  "source": "Official UN DESA / World Bank / IMF / WHO / UNESCO / WIPO / SIPRI / UNDP 2024",
-  "indicatorsCount": 12,
-  "countriesCount": 198,
+  "source": "UNEP / Global Carbon Project",
   "countries": {
     "IND": {
       "pm25_concentration": 54.05,

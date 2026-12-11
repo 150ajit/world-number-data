@@ -1,10 +1,8 @@
 {
   "categoryKey": "10_tourism",
-  "updatedAt": "2026-11-24T10:00:00.000Z",
+  "updatedAt": "2026-12-01T18:30:06.313Z",
   "year": 2024,
-  "source": "Official UN DESA / World Bank / IMF / WHO / UNESCO / WIPO / SIPRI / UNDP 2024",
-  "indicatorsCount": 12,
-  "countriesCount": 198,
+  "source": "UN Tourism (UNWTO)",
   "countries": {
     "IND": {
       "tourist_arrivals": 20.44,
@@ -403,18 +401,9 @@
       "travel_tourism_dev_idx": 5.18,
       "visa_free_access_destinations": 185
     },
-    "ARG": {
-      "tourist_arrivals": 6.6,
-      "tourism_receipts": 7.35,
-      "cruise_passengers": 450,
-      "tourist_intensity": 0.14,
-      "hotel_rooms_count": 270.6,
-      "air_passengers_carried": 21.06,
-      "unesco_world_heritage": 12,
-      "ecotourism_sites_count": 15,
-      "tourism_gdp_share_pct": 5.8,
-      "travel_tourism_dev_idx": 4.1,
-      "visa_free_access_destinations": 168
+    "USA": {
+      "tourist_arrivals": 66.5,
+      "tourism_receipts": 175.9
     },
     "DZA": {
       "tourist_arrivals": 3.5,
@@ -428,23 +417,13 @@
       "travel_tourism_dev_idx": 3.42,
       "visa_free_access_destinations": 54
     },
-    "IRQ": {
-      "tourist_arrivals": 0.89,
-      "tourism_receipts": 3.28,
-      "tourist_intensity": 0.02,
-      "air_passengers_carried": 3.76,
-      "unesco_world_heritage": 6,
-      "ecotourism_sites_count": 0,
-      "tourism_gdp_share_pct": 0.4,
-      "visa_free_access_destinations": 28
+    "TUR": {
+      "tourist_arrivals": 55.2,
+      "tourism_receipts": 54.3
     },
-    "AFG": {
-      "tourism_receipts": 0.27,
-      "air_passengers_carried": 1.03,
-      "unesco_world_heritage": 2,
-      "ecotourism_sites_count": 0,
-      "tourism_gdp_share_pct": 0.4,
-      "visa_free_access_destinations": 22
+    "MEX": {
+      "tourist_arrivals": 42.2,
+      "tourism_receipts": 30.8
     },
     "POL": {
       "tourist_arrivals": 19.72,

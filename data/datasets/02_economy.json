@@ -2,9 +2,7 @@
   "categoryKey": "02_economy",
   "updatedAt": "2026-12-11T12:27:17.174Z",
   "year": 2024,
-  "source": "Official UN DESA / World Bank / IMF / WHO / UNESCO / WIPO / SIPRI / UNDP 2024",
-  "indicatorsCount": 12,
-  "countriesCount": 198,
+  "source": "World Bank / IMF",
   "countries": {
     "IND": {
       "gdp_nominal": 3956.07,

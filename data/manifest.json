@@ -3,9 +3,7 @@
   "generatedAt": "2026-12-11T12:34:32.337Z",
   "apiCompatibility": ">=1.0.0",
   "categoriesCount": 20,
-  "subcategoriesCount": 273,
-  "indicatorsCount": 273,
-  "countriesCount": 198,
+  "countriesCount": 40,
   "datasets": [
     {
       "id": "01_population",
@@ -73,11 +71,10 @@
     {
       "id": "08_global_indices",
       "path": "datasets/08_global_indices.json",
-      "sizeBytes": 74915,
-      "sha256": "8e8e61c49021e26619e8c22133d9b382f334e3f0326dcf51bafafffc8ad8cd17",
-      "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-11-24T10:00:00.000Z",
-      "indicatorsCount": 14
+      "sizeBytes": 1352,
+      "sha256": "dbf5d3a5c51eecf0f1582deede71e12666b77100a527dbf2d77bac3350e2e7b7",
+      "schemaVersion": "1.0.0",
+      "lastUpdated": "2026-12-01T18:30:06.313Z"
     },
     {
       "id": "09_geography",
@@ -100,11 +97,10 @@
     {
       "id": "11_energy",
       "path": "datasets/11_energy.json",
-      "sizeBytes": 96079,
-      "sha256": "6dbdfb0f0d1049004ff58e2c0149d8150500d7d5474987edabe0280eee85d346",
-      "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-11-24T10:00:00.000Z",
-      "indicatorsCount": 15
+      "sizeBytes": 1042,
+      "sha256": "c8634fbf0ac0d9f94528a8e4ae6ccee815ea99672b86b426d4793a704c70189f",
+      "schemaVersion": "1.0.0",
+      "lastUpdated": "2026-12-01T18:30:06.313Z"
     },
     {
       "id": "12_agriculture",
@@ -136,11 +132,10 @@
     {
       "id": "15_climate",
       "path": "datasets/15_climate.json",
-      "sizeBytes": 94518,
-      "sha256": "680a24846a1b88609c76dd4450060cc85b67d804268f24bfbed10c1146b0075f",
-      "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-11-24T10:00:00.000Z",
-      "indicatorsCount": 14
+      "sizeBytes": 1336,
+      "sha256": "77a27250a8c1adf93088d6e19d4ad4e86e49a9ab6c14c0b794b069279c98a1ee",
+      "schemaVersion": "1.0.0",
+      "lastUpdated": "2026-12-01T18:30:06.314Z"
     },
     {
       "id": "16_employment",
@@ -163,11 +158,10 @@
     {
       "id": "18_sports",
       "path": "datasets/18_sports.json",
-      "sizeBytes": 54655,
-      "sha256": "e4ab51c56b11e066f70f539f0855bf6ebfebcbf6e271a771d9f330bb3be82bd1",
-      "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-11-24T10:00:00.000Z",
-      "indicatorsCount": 15
+      "sizeBytes": 1013,
+      "sha256": "33ed897ea3d80d114905675ca922f614435b688924315ca23ce306206aaa4c74",
+      "schemaVersion": "1.0.0",
+      "lastUpdated": "2026-12-01T18:30:06.315Z"
     },
     {
       "id": "19_city_rankings",

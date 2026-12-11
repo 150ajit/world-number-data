@@ -2,9 +2,7 @@
   "categoryKey": "05_education",
   "updatedAt": "2026-12-11T12:30:07.503Z",
   "year": 2024,
-  "source": "Official UN DESA / World Bank / IMF / WHO / UNESCO / WIPO / SIPRI / UNDP 2024",
-  "indicatorsCount": 12,
-  "countriesCount": 198,
+  "source": "UNESCO Institute for Statistics",
   "countries": {
     "IND": {
       "literacy_rate": 78.16,

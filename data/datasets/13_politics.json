@@ -2,9 +2,7 @@
   "categoryKey": "13_politics",
   "updatedAt": "2026-12-11T12:32:21.773Z",
   "year": 2024,
-  "source": "Official UN DESA / World Bank / IMF / WHO / UNESCO / WIPO / SIPRI / UNDP 2024",
-  "indicatorsCount": 14,
-  "countriesCount": 198,
+  "source": "IPU / World Bank WGI",
   "countries": {
     "IND": {
       "democracy_score": 6.96,
@@ -2642,11 +2640,7 @@
     "AND": {
       "political_stability_idx": 1.581,
       "women_in_parliament": 50,
-      "voter_turnout": 68.33,
-      "constitutional_age_years": 31,
-      "govt_effectiveness_idx": 1.749,
-      "civil_liberties_score": 55,
-      "un_treaties_ratified": 13
+      "voter_turnout": 60.5
     },
     "DMA": {
       "political_stability_idx": 1.334,
@@ -2658,32 +2652,17 @@
       "civil_liberties_score": 56,
       "un_treaties_ratified": 10
     },
-    "MHL": {
-      "political_stability_idx": 0.934,
-      "women_in_parliament": 12.12,
-      "voter_turnout": 37.84,
-      "constitutional_age_years": 45,
-      "govt_effectiveness_idx": 0.022,
-      "civil_liberties_score": 55,
-      "un_treaties_ratified": 10
+    "DEU": {
+      "women_in_parliament": 35.3,
+      "voter_turnout": 76.6
     },
-    "KNA": {
-      "political_stability_idx": 0.95,
-      "women_in_parliament": 31.25,
-      "voter_turnout": 58.41,
-      "constitutional_age_years": 41,
-      "govt_effectiveness_idx": 0.361,
-      "civil_liberties_score": 54,
-      "un_treaties_ratified": 6
+    "GBR": {
+      "women_in_parliament": 40.5,
+      "voter_turnout": 59.8
     },
-    "MCO": {
-      "political_stability_idx": 1.173,
-      "women_in_parliament": 45.83,
-      "voter_turnout": 57.26,
-      "constitutional_age_years": 62,
-      "govt_effectiveness_idx": 2.026,
-      "civil_liberties_score": 57,
-      "un_treaties_ratified": 13
+    "USA": {
+      "women_in_parliament": 28.7,
+      "voter_turnout": 66.8
     },
     "LIE": {
       "political_stability_idx": 1.596,

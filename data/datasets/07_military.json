@@ -2,9 +2,7 @@
   "categoryKey": "07_military",
   "updatedAt": "2026-12-11T12:30:42.706Z",
   "year": 2024,
-  "source": "Official UN DESA / World Bank / IMF / WHO / UNESCO / WIPO / SIPRI / UNDP 2024",
-  "indicatorsCount": 12,
-  "countriesCount": 198,
+  "source": "SIPRI Yearbook 2024",
   "countries": {
     "IND": {
       "defense_budget_usd": 92.06,
@@ -705,8 +703,7 @@
       "combat_aircraft_count": 720,
       "naval_fleet_strength": 91,
       "military_expenditure_gdp": 2.1,
-      "conflict_fatalities": 0,
-      "military_strength_score": 0.3927
+      "defense_budget_usd": 61.3
     },
     "MLI": {
       "defense_budget_usd": 0.95,
