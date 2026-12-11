@@ -1,6 +1,6 @@
 {
   "categoryKey": "13_politics",
-  "updatedAt": "2026-11-24T10:00:00.000Z",
+  "updatedAt": "2026-12-11T12:32:21.773Z",
   "year": 2024,
   "source": "Official UN DESA / World Bank / IMF / WHO / UNESCO / WIPO / SIPRI / UNDP 2024",
   "indicatorsCount": 14,
@@ -9,7 +9,7 @@
     "IND": {
       "democracy_score": 6.96,
       "political_stability_idx": -0.691,
-      "women_in_parliament": 13.65,
+      "women_in_parliament": 13.79,
       "voter_turnout": 65.79,
       "party_institutionalization": 0.537,
       "constitutional_age_years": 75,
@@ -40,7 +40,7 @@
     "USA": {
       "democracy_score": 7.65,
       "political_stability_idx": -0.014,
-      "women_in_parliament": 28.74,
+      "women_in_parliament": 28.94,
       "voter_turnout": 70.75,
       "party_institutionalization": 0.657,
       "constitutional_age_years": 235,
@@ -56,7 +56,7 @@
     "IDN": {
       "democracy_score": 6.37,
       "political_stability_idx": -0.531,
-      "women_in_parliament": 21.03,
+      "women_in_parliament": 21.9,
       "voter_turnout": 82.39,
       "party_institutionalization": 0.596,
       "constitutional_age_years": 65,
@@ -88,7 +88,7 @@
     "NGA": {
       "democracy_score": 4.1,
       "political_stability_idx": -1.787,
-      "women_in_parliament": 3.91,
+      "women_in_parliament": 4.21,
       "voter_turnout": 26.71,
       "party_institutionalization": 0.608,
       "constitutional_age_years": 25,
@@ -104,7 +104,7 @@
     "BRA": {
       "democracy_score": 6.76,
       "political_stability_idx": -0.42,
-      "women_in_parliament": 17.54,
+      "women_in_parliament": 18.13,
       "voter_turnout": 79.42,
       "party_institutionalization": 0.575,
       "constitutional_age_years": 36,
@@ -152,7 +152,7 @@
     "ETH": {
       "democracy_score": 3.13,
       "political_stability_idx": -2.184,
-      "women_in_parliament": 41.31,
+      "women_in_parliament": 41.91,
       "voter_turnout": 93.64,
       "party_institutionalization": 0.402,
       "constitutional_age_years": 30,
@@ -199,7 +199,7 @@
     "PHL": {
       "democracy_score": 6.31,
       "political_stability_idx": -0.984,
-      "women_in_parliament": 27.33,
+      "women_in_parliament": 28.34,
       "voter_turnout": 83.4,
       "party_institutionalization": 0.589,
       "constitutional_age_years": 37,
@@ -215,7 +215,7 @@
     "EGY": {
       "democracy_score": 2.79,
       "political_stability_idx": -1.033,
-      "women_in_parliament": 27.7,
+      "women_in_parliament": 26.85,
       "voter_turnout": 66.8,
       "party_institutionalization": 0.196,
       "constitutional_age_years": 10,
@@ -231,7 +231,7 @@
     "COD": {
       "democracy_score": 1.92,
       "political_stability_idx": -1.661,
-      "women_in_parliament": 13,
+      "women_in_parliament": 12.8,
       "voter_turnout": 45.4,
       "party_institutionalization": 0.435,
       "constitutional_age_years": 19,
@@ -246,7 +246,7 @@
     "VNM": {
       "democracy_score": 2.62,
       "political_stability_idx": -0.118,
-      "women_in_parliament": 30.63,
+      "women_in_parliament": 31.38,
       "voter_turnout": 95.6,
       "party_institutionalization": 0.556,
       "constitutional_age_years": 32,
@@ -262,7 +262,7 @@
     "IRN": {
       "democracy_score": 1.96,
       "political_stability_idx": -1.584,
-      "women_in_parliament": 4.83,
+      "women_in_parliament": 4.91,
       "voter_turnout": 40.64,
       "party_institutionalization": 0.084,
       "constitutional_age_years": 45,
@@ -278,7 +278,7 @@
     "TUR": {
       "democracy_score": 4.26,
       "political_stability_idx": -1.137,
-      "women_in_parliament": 19.87,
+      "women_in_parliament": 19.9,
       "voter_turnout": 87.04,
       "party_institutionalization": 0.44,
       "constitutional_age_years": 42,
@@ -294,7 +294,7 @@
     "DEU": {
       "democracy_score": 8.73,
       "political_stability_idx": 0.726,
-      "women_in_parliament": 35.33,
+      "women_in_parliament": 32.38,
       "voter_turnout": 82.54,
       "party_institutionalization": 0.662,
       "constitutional_age_years": 75,
@@ -310,7 +310,7 @@
     "THA": {
       "democracy_score": 6.59,
       "political_stability_idx": -0.569,
-      "women_in_parliament": 19.4,
+      "women_in_parliament": 19.6,
       "voter_turnout": 75.71,
       "party_institutionalization": 0.385,
       "constitutional_age_years": 7,
@@ -341,7 +341,7 @@
     "TZA": {
       "democracy_score": 5.13,
       "political_stability_idx": -0.336,
-      "women_in_parliament": 37.4,
+      "women_in_parliament": 39.53,
       "party_institutionalization": 0.581,
       "constitutional_age_years": 47,
       "pol_democracy_score": 5.13,
@@ -355,7 +355,7 @@
     "FRA": {
       "democracy_score": 8.05,
       "political_stability_idx": 0.326,
-      "women_in_parliament": 36.05,
+      "women_in_parliament": 36.17,
       "voter_turnout": 66.71,
       "party_institutionalization": 0.644,
       "constitutional_age_years": 66,
@@ -371,7 +371,7 @@
     "ZAF": {
       "democracy_score": 7.16,
       "political_stability_idx": -0.751,
-      "women_in_parliament": 44.7,
+      "women_in_parliament": 44.86,
       "voter_turnout": 58.64,
       "party_institutionalization": 0.573,
       "constitutional_age_years": 28,
@@ -387,7 +387,7 @@
     "ITA": {
       "democracy_score": 7.58,
       "political_stability_idx": 0.551,
-      "women_in_parliament": 32.25,
+      "women_in_parliament": 32.75,
       "voter_turnout": 63.79,
       "party_institutionalization": 0.755,
       "constitutional_age_years": 77,
@@ -403,7 +403,7 @@
     "KEN": {
       "democracy_score": 5.05,
       "political_stability_idx": -1.032,
-      "women_in_parliament": 23.28,
+      "women_in_parliament": 23.39,
       "voter_turnout": 64.77,
       "party_institutionalization": 0.614,
       "constitutional_age_years": 14,
@@ -450,7 +450,7 @@
     "KOR": {
       "democracy_score": 7.75,
       "political_stability_idx": 0.629,
-      "women_in_parliament": 20,
+      "women_in_parliament": 20.33,
       "voter_turnout": 79.38,
       "party_institutionalization": 0.624,
       "constitutional_age_years": 76,
@@ -466,7 +466,7 @@
     "UGA": {
       "democracy_score": 4.31,
       "political_stability_idx": -0.938,
-      "women_in_parliament": 33.93,
+      "women_in_parliament": 34.05,
       "voter_turnout": 55.23,
       "party_institutionalization": 0.435,
       "constitutional_age_years": 29,
@@ -506,7 +506,7 @@
     "ARG": {
       "democracy_score": 6.89,
       "political_stability_idx": 0.001,
-      "women_in_parliament": 42.41,
+      "women_in_parliament": 41.25,
       "voter_turnout": 67.92,
       "party_institutionalization": 0.616,
       "constitutional_age_years": 41,
@@ -538,7 +538,7 @@
     "IRQ": {
       "democracy_score": 3.13,
       "political_stability_idx": -2.385,
-      "women_in_parliament": 28.88,
+      "women_in_parliament": 25.53,
       "voter_turnout": 56.04,
       "party_institutionalization": 0.444,
       "constitutional_age_years": 19,
@@ -569,7 +569,7 @@
     "POL": {
       "democracy_score": 7.65,
       "political_stability_idx": 0.492,
-      "women_in_parliament": 29.57,
+      "women_in_parliament": 31.3,
       "voter_turnout": 71.63,
       "party_institutionalization": 0.563,
       "constitutional_age_years": 27,
@@ -585,7 +585,7 @@
     "CAN": {
       "democracy_score": 9.08,
       "political_stability_idx": 0.962,
-      "women_in_parliament": 30.65,
+      "women_in_parliament": 30.32,
       "voter_turnout": 68.7,
       "party_institutionalization": 0.648,
       "constitutional_age_years": 157,
@@ -632,7 +632,7 @@
     "UKR": {
       "democracy_score": 4.79,
       "political_stability_idx": -1.127,
-      "women_in_parliament": 21.09,
+      "women_in_parliament": 21.2,
       "voter_turnout": 49.2,
       "party_institutionalization": 0.555,
       "constitutional_age_years": 28,
@@ -648,7 +648,7 @@
     "AGO": {
       "democracy_score": 3.94,
       "political_stability_idx": -0.71,
-      "women_in_parliament": 39.55,
+      "women_in_parliament": 39.09,
       "voter_turnout": 44.82,
       "party_institutionalization": 0.125,
       "constitutional_age_years": 14,
@@ -691,7 +691,7 @@
     "PER": {
       "democracy_score": 5.88,
       "political_stability_idx": -0.355,
-      "women_in_parliament": 38.46,
+      "women_in_parliament": 41.54,
       "voter_turnout": 74.57,
       "party_institutionalization": 0.659,
       "constitutional_age_years": 31,
@@ -738,7 +738,7 @@
     "MOZ": {
       "democracy_score": 3.38,
       "political_stability_idx": -1.257,
-      "women_in_parliament": 39.2,
+      "women_in_parliament": 38.31,
       "voter_turnout": 51.41,
       "party_institutionalization": 0.565,
       "constitutional_age_years": 20,
@@ -768,7 +768,7 @@
     "MDG": {
       "democracy_score": 5.06,
       "political_stability_idx": -0.542,
-      "women_in_parliament": 15.95,
+      "women_in_parliament": 14.11,
       "voter_turnout": 46.66,
       "party_institutionalization": 0.519,
       "constitutional_age_years": 14,
@@ -798,7 +798,7 @@
     "VEN": {
       "democracy_score": 2.13,
       "political_stability_idx": -1.455,
-      "women_in_parliament": 22.16,
+      "women_in_parliament": 32.13,
       "voter_turnout": 42.6,
       "party_institutionalization": 0.462,
       "constitutional_age_years": 25,
@@ -828,7 +828,7 @@
     "NER": {
       "democracy_score": 1.95,
       "political_stability_idx": -1.539,
-      "women_in_parliament": 25.9,
+      "women_in_parliament": 19.59,
       "voter_turnout": 62.91,
       "party_institutionalization": 0.588,
       "constitutional_age_years": 14,
@@ -843,7 +843,7 @@
     "AUS": {
       "democracy_score": 8.85,
       "political_stability_idx": 0.835,
-      "women_in_parliament": 38,
+      "women_in_parliament": 46,
       "voter_turnout": 90.67,
       "party_institutionalization": 0.669,
       "constitutional_age_years": 123,
@@ -887,7 +887,7 @@
     "MLI": {
       "democracy_score": 2.4,
       "political_stability_idx": -2.333,
-      "women_in_parliament": 30.66,
+      "women_in_parliament": 30.08,
       "voter_turnout": 35.58,
       "party_institutionalization": 0.495,
       "constitutional_age_years": 4,
@@ -902,7 +902,7 @@
     "LKA": {
       "democracy_score": 6.57,
       "political_stability_idx": -0.377,
-      "women_in_parliament": 10,
+      "women_in_parliament": 9.78,
       "voter_turnout": 75,
       "party_institutionalization": 0.528,
       "constitutional_age_years": 46,
@@ -918,7 +918,7 @@
     "SYR": {
       "democracy_score": 1.37,
       "political_stability_idx": -2.66,
-      "women_in_parliament": 9.6,
+      "women_in_parliament": 4.92,
       "voter_turnout": 38.16,
       "party_institutionalization": 0.134,
       "constitutional_age_years": 12,
@@ -933,7 +933,7 @@
     "KAZ": {
       "democracy_score": 2.91,
       "political_stability_idx": -0.232,
-      "women_in_parliament": 19.39,
+      "women_in_parliament": 18.37,
       "voter_turnout": 54.15,
       "party_institutionalization": 0.204,
       "constitutional_age_years": 29,
@@ -949,7 +949,7 @@
     "CHL": {
       "democracy_score": 7.97,
       "political_stability_idx": 0.161,
-      "women_in_parliament": 35.48,
+      "women_in_parliament": 33.55,
       "voter_turnout": 85.12,
       "party_institutionalization": 0.649,
       "constitutional_age_years": 44,
@@ -980,7 +980,7 @@
     "ROU": {
       "democracy_score": 6.11,
       "political_stability_idx": 0.582,
-      "women_in_parliament": 19.21,
+      "women_in_parliament": 22.36,
       "voter_turnout": 64.69,
       "party_institutionalization": 0.729,
       "constitutional_age_years": 33,
@@ -996,7 +996,7 @@
     "TCD": {
       "democracy_score": 1.76,
       "political_stability_idx": -1.39,
-      "women_in_parliament": 26.11,
+      "women_in_parliament": 33.51,
       "voter_turnout": 75.89,
       "party_institutionalization": 0.336,
       "constitutional_age_years": 6,
@@ -1010,7 +1010,7 @@
     },
     "SOM": {
       "political_stability_idx": -2.727,
-      "women_in_parliament": 19.64,
+      "women_in_parliament": 18.98,
       "party_institutionalization": 0.266,
       "constitutional_age_years": 12,
       "govt_effectiveness_idx": -2.086,
@@ -1038,7 +1038,7 @@
     "NLD": {
       "democracy_score": 8.93,
       "political_stability_idx": 0.893,
-      "women_in_parliament": 38.67,
+      "women_in_parliament": 43.33,
       "voter_turnout": 78.3,
       "party_institutionalization": 0.608,
       "constitutional_age_years": 210,
@@ -1069,7 +1069,7 @@
     "ECU": {
       "democracy_score": 5.2,
       "political_stability_idx": -0.257,
-      "women_in_parliament": 43.07,
+      "women_in_parliament": 45.03,
       "voter_turnout": 82.95,
       "party_institutionalization": 0.652,
       "constitutional_age_years": 16,
@@ -1084,7 +1084,7 @@
     "ZWE": {
       "democracy_score": 2.98,
       "political_stability_idx": -0.954,
-      "women_in_parliament": 28.09,
+      "women_in_parliament": 30.11,
       "voter_turnout": 68.86,
       "party_institutionalization": 0.591,
       "constitutional_age_years": 11,
@@ -1144,7 +1144,7 @@
     "BDI": {
       "democracy_score": 2.13,
       "political_stability_idx": -1.258,
-      "women_in_parliament": 38.21,
+      "women_in_parliament": 39.64,
       "voter_turnout": 98.88,
       "party_institutionalization": 0.213,
       "constitutional_age_years": 6,
@@ -1159,7 +1159,7 @@
     "BOL": {
       "democracy_score": 5.38,
       "political_stability_idx": -0.279,
-      "women_in_parliament": 46.15,
+      "women_in_parliament": 50.77,
       "voter_turnout": 86.95,
       "party_institutionalization": 0.668,
       "constitutional_age_years": 15,
@@ -1174,7 +1174,7 @@
     "TUN": {
       "democracy_score": 4.65,
       "political_stability_idx": -0.757,
-      "women_in_parliament": 15.69,
+      "women_in_parliament": 15.79,
       "voter_turnout": 11.4,
       "party_institutionalization": 0.579,
       "constitutional_age_years": 10,
@@ -1234,7 +1234,7 @@
     "DOM": {
       "democracy_score": 6.75,
       "political_stability_idx": 0.287,
-      "women_in_parliament": 36.84,
+      "women_in_parliament": 37.37,
       "voter_turnout": 54.37,
       "party_institutionalization": 0.625,
       "constitutional_age_years": 9,
@@ -1277,7 +1277,7 @@
     "SWE": {
       "democracy_score": 9.35,
       "political_stability_idx": 1.015,
-      "women_in_parliament": 46.7,
+      "women_in_parliament": 44.99,
       "voter_turnout": 84.21,
       "party_institutionalization": 0.653,
       "constitutional_age_years": 50,
@@ -1293,7 +1293,7 @@
     "HND": {
       "democracy_score": 4.87,
       "political_stability_idx": -0.628,
-      "women_in_parliament": 27.34,
+      "women_in_parliament": 29.69,
       "voter_turnout": 69.09,
       "party_institutionalization": 0.572,
       "constitutional_age_years": 42,
@@ -1308,7 +1308,7 @@
     "CZE": {
       "democracy_score": 8.15,
       "political_stability_idx": 0.948,
-      "women_in_parliament": 26,
+      "women_in_parliament": 33.5,
       "voter_turnout": 68.95,
       "party_institutionalization": 0.593,
       "constitutional_age_years": 31,
@@ -1339,7 +1339,7 @@
     "GRC": {
       "democracy_score": 8.07,
       "political_stability_idx": 0.101,
-      "women_in_parliament": 23,
+      "women_in_parliament": 22.9,
       "voter_turnout": 61.1,
       "party_institutionalization": 0.653,
       "constitutional_age_years": 49,
@@ -1369,7 +1369,7 @@
     "PRT": {
       "democracy_score": 8.28,
       "political_stability_idx": 0.937,
-      "women_in_parliament": 32.61,
+      "women_in_parliament": 35.65,
       "voter_turnout": 58.23,
       "party_institutionalization": 0.624,
       "constitutional_age_years": 48,
@@ -1385,7 +1385,7 @@
     "HUN": {
       "democracy_score": 6.58,
       "political_stability_idx": 0.799,
-      "women_in_parliament": 14.57,
+      "women_in_parliament": 15.58,
       "voter_turnout": 69.59,
       "party_institutionalization": 0.59,
       "constitutional_age_years": 13,
@@ -1401,7 +1401,7 @@
     "TJK": {
       "democracy_score": 1.94,
       "political_stability_idx": -0.677,
-      "women_in_parliament": 26.98,
+      "women_in_parliament": 28.57,
       "voter_turnout": 85.35,
       "party_institutionalization": 0.142,
       "constitutional_age_years": 30,
@@ -1431,7 +1431,7 @@
     "BLR": {
       "democracy_score": 1.99,
       "political_stability_idx": -0.754,
-      "women_in_parliament": 33.64,
+      "women_in_parliament": 33.94,
       "voter_turnout": 85.7,
       "party_institutionalization": 0.16,
       "constitutional_age_years": 30,
@@ -1446,7 +1446,7 @@
     "ISR": {
       "democracy_score": 7.8,
       "political_stability_idx": -1.122,
-      "women_in_parliament": 25,
+      "women_in_parliament": 24.17,
       "voter_turnout": 70.63,
       "party_institutionalization": 0.606,
       "constitutional_age_years": 66,
@@ -1462,7 +1462,7 @@
     "TGO": {
       "democracy_score": 2.88,
       "political_stability_idx": -0.696,
-      "women_in_parliament": 18.58,
+      "women_in_parliament": 15.04,
       "voter_turnout": 61,
       "party_institutionalization": 0.536,
       "constitutional_age_years": 32,
@@ -1477,7 +1477,7 @@
     "AUT": {
       "democracy_score": 8.42,
       "political_stability_idx": 0.9,
-      "women_in_parliament": 36.07,
+      "women_in_parliament": 35.52,
       "voter_turnout": 76.25,
       "party_institutionalization": 0.664,
       "constitutional_age_years": 79,
@@ -1493,7 +1493,7 @@
     "CHE": {
       "democracy_score": 9.32,
       "political_stability_idx": 1.115,
-      "women_in_parliament": 38.5,
+      "women_in_parliament": 39,
       "voter_turnout": 46.64,
       "party_institutionalization": 0.882,
       "constitutional_age_years": 25,
@@ -1543,7 +1543,7 @@
     "SRB": {
       "democracy_score": 6.3,
       "political_stability_idx": -0.085,
-      "women_in_parliament": 38,
+      "women_in_parliament": 37.2,
       "voter_turnout": 58.77,
       "party_institutionalization": 0.541,
       "constitutional_age_years": 18,
@@ -1558,7 +1558,7 @@
     "NIC": {
       "democracy_score": 1.97,
       "political_stability_idx": -0.472,
-      "women_in_parliament": 53.85,
+      "women_in_parliament": 54.95,
       "voter_turnout": 66.24,
       "party_institutionalization": 0.31,
       "constitutional_age_years": 37,
@@ -1602,7 +1602,7 @@
     "KGZ": {
       "democracy_score": 3.27,
       "political_stability_idx": -0.466,
-      "women_in_parliament": 21.11,
+      "women_in_parliament": 33.33,
       "voter_turnout": 36.9,
       "party_institutionalization": 0.459,
       "constitutional_age_years": 3,
@@ -1617,7 +1617,7 @@
     "BGR": {
       "democracy_score": 6.34,
       "political_stability_idx": 0.365,
-      "women_in_parliament": 20.83,
+      "women_in_parliament": 25,
       "voter_turnout": 38.94,
       "party_institutionalization": 0.697,
       "constitutional_age_years": 33,
@@ -1678,7 +1678,7 @@
     "SGP": {
       "democracy_score": 6.18,
       "political_stability_idx": 1.443,
-      "women_in_parliament": 29.29,
+      "women_in_parliament": 32.32,
       "voter_turnout": 92.83,
       "party_institutionalization": 0.145,
       "constitutional_age_years": 61,
@@ -1694,7 +1694,7 @@
     "DNK": {
       "democracy_score": 9.42,
       "political_stability_idx": 0.929,
-      "women_in_parliament": 45.25,
+      "women_in_parliament": 43.58,
       "voter_turnout": 84.16,
       "party_institutionalization": 0.704,
       "constitutional_age_years": 71,
@@ -1710,7 +1710,7 @@
     "SVK": {
       "democracy_score": 6.94,
       "political_stability_idx": 0.618,
-      "women_in_parliament": 22.67,
+      "women_in_parliament": 23.33,
       "voter_turnout": 61.12,
       "party_institutionalization": 0.673,
       "constitutional_age_years": 32,
@@ -1741,7 +1741,7 @@
     "FIN": {
       "democracy_score": 9.37,
       "political_stability_idx": 0.963,
-      "women_in_parliament": 46,
+      "women_in_parliament": 45.5,
       "voter_turnout": 71.55,
       "party_institutionalization": 0.646,
       "constitutional_age_years": 25,
@@ -1757,7 +1757,7 @@
     "NOR": {
       "democracy_score": 9.81,
       "political_stability_idx": 1.089,
-      "women_in_parliament": 44.38,
+      "women_in_parliament": 40.24,
       "voter_turnout": 80.12,
       "party_institutionalization": 0.655,
       "pol_democracy_score": 9.81,
@@ -1868,7 +1868,7 @@
     "PAN": {
       "democracy_score": 7.04,
       "political_stability_idx": 0.307,
-      "women_in_parliament": 21.43,
+      "women_in_parliament": 21.74,
       "voter_turnout": 77.65,
       "party_institutionalization": 0.526,
       "constitutional_age_years": 52,
@@ -1913,7 +1913,7 @@
     "GEO": {
       "democracy_score": 4.36,
       "political_stability_idx": -0.43,
-      "women_in_parliament": 22.67,
+      "women_in_parliament": 16.83,
       "voter_turnout": 58.73,
       "party_institutionalization": 0.56,
       "constitutional_age_years": 29,
@@ -1942,7 +1942,7 @@
     "URY": {
       "democracy_score": 8.92,
       "political_stability_idx": 1.046,
-      "women_in_parliament": 28.28,
+      "women_in_parliament": 31.31,
       "voter_turnout": 89.52,
       "party_institutionalization": 0.76,
       "constitutional_age_years": 39,
@@ -1988,7 +1988,7 @@
     "QAT": {
       "democracy_score": 3.17,
       "political_stability_idx": 0.833,
-      "women_in_parliament": 4.44,
+      "women_in_parliament": 6.12,
       "voter_turnout": 63.5,
       "party_institutionalization": 0.057,
       "constitutional_age_years": 21,
@@ -2004,7 +2004,7 @@
     "NAM": {
       "democracy_score": 6.48,
       "political_stability_idx": 0.519,
-      "women_in_parliament": 40.63,
+      "women_in_parliament": 42.31,
       "voter_turnout": 76.86,
       "party_institutionalization": 0.536,
       "constitutional_age_years": 34,
@@ -2019,7 +2019,7 @@
     "ARM": {
       "democracy_score": 5.35,
       "political_stability_idx": -0.804,
-      "women_in_parliament": 36.45,
+      "women_in_parliament": 38.32,
       "voter_turnout": 49.41,
       "party_institutionalization": 0.568,
       "constitutional_age_years": 29,
@@ -2049,7 +2049,7 @@
     "JAM": {
       "democracy_score": 6.74,
       "political_stability_idx": 0.218,
-      "women_in_parliament": 27.42,
+      "women_in_parliament": 30.16,
       "voter_turnout": 39.96,
       "party_institutionalization": 0.597,
       "constitutional_age_years": 62,
@@ -2064,7 +2064,7 @@
     "ALB": {
       "democracy_score": 6.2,
       "political_stability_idx": 0.196,
-      "women_in_parliament": 35.71,
+      "women_in_parliament": 35,
       "voter_turnout": 43.28,
       "party_institutionalization": 0.559,
       "constitutional_age_years": 26,
@@ -2094,7 +2094,7 @@
     "GAB": {
       "democracy_score": 3.49,
       "political_stability_idx": -0.076,
-      "women_in_parliament": 25.51,
+      "women_in_parliament": 21.58,
       "voter_turnout": 70.69,
       "party_institutionalization": 0.577,
       "constitutional_age_years": 33,
@@ -2109,7 +2109,7 @@
     "BWA": {
       "democracy_score": 7.63,
       "political_stability_idx": 1.041,
-      "women_in_parliament": 8.7,
+      "women_in_parliament": 8.96,
       "voter_turnout": 81.42,
       "party_institutionalization": 0.624,
       "constitutional_age_years": 58,
@@ -2154,7 +2154,7 @@
     "SVN": {
       "democracy_score": 7.82,
       "political_stability_idx": 0.756,
-      "women_in_parliament": 37.78,
+      "women_in_parliament": 35.56,
       "voter_turnout": 70.97,
       "party_institutionalization": 0.674,
       "constitutional_age_years": 33,
@@ -2169,7 +2169,7 @@
     "GNQ": {
       "democracy_score": 1.92,
       "political_stability_idx": -0.203,
-      "women_in_parliament": 32,
+      "women_in_parliament": 31,
       "voter_turnout": 98.41,
       "party_institutionalization": 0.126,
       "constitutional_age_years": 33,
@@ -2184,7 +2184,7 @@
     "LVA": {
       "democracy_score": 7.73,
       "political_stability_idx": 0.673,
-      "women_in_parliament": 32,
+      "women_in_parliament": 31,
       "voter_turnout": 59.43,
       "party_institutionalization": 0.681,
       "constitutional_age_years": 33,
@@ -2229,7 +2229,7 @@
     "TTO": {
       "democracy_score": 7.09,
       "political_stability_idx": 0.239,
-      "women_in_parliament": 28.57,
+      "women_in_parliament": 23.81,
       "voter_turnout": 53.92,
       "party_institutionalization": 0.569,
       "constitutional_age_years": 48,
@@ -2274,7 +2274,7 @@
     "EST": {
       "democracy_score": 8.07,
       "political_stability_idx": 0.749,
-      "women_in_parliament": 29.7,
+      "women_in_parliament": 28.71,
       "voter_turnout": 63.53,
       "party_institutionalization": 0.642,
       "constitutional_age_years": 32,
@@ -2289,7 +2289,7 @@
     "MUS": {
       "democracy_score": 8.23,
       "political_stability_idx": 0.833,
-      "women_in_parliament": 19.4,
+      "women_in_parliament": 17.91,
       "voter_turnout": 79.3,
       "party_institutionalization": 0.57,
       "constitutional_age_years": 56,
@@ -2347,7 +2347,7 @@
     "COM": {
       "democracy_score": 2.81,
       "political_stability_idx": -0.228,
-      "women_in_parliament": 16.67,
+      "women_in_parliament": 18.18,
       "voter_turnout": 66.27,
       "party_institutionalization": 0.536,
       "constitutional_age_years": 6,
@@ -2361,7 +2361,7 @@
     "GUY": {
       "democracy_score": 6.09,
       "political_stability_idx": -0.137,
-      "women_in_parliament": 39.44,
+      "women_in_parliament": 36.11,
       "voter_turnout": 58.41,
       "party_institutionalization": 0.536,
       "constitutional_age_years": 44,
@@ -2403,7 +2403,7 @@
     "LUX": {
       "democracy_score": 9.08,
       "political_stability_idx": 1.194,
-      "women_in_parliament": 33.33,
+      "women_in_parliament": 35,
       "voter_turnout": 87.18,
       "party_institutionalization": 0.646,
       "constitutional_age_years": 156,
@@ -2446,7 +2446,7 @@
     "CPV": {
       "democracy_score": 7.58,
       "political_stability_idx": 0.894,
-      "women_in_parliament": 38.89,
+      "women_in_parliament": 44.44,
       "voter_turnout": 57.46,
       "party_institutionalization": 0.551,
       "constitutional_age_years": 44,
@@ -2472,10 +2472,10 @@
     "MLT": {
       "democracy_score": 7.93,
       "political_stability_idx": 0.888,
-      "women_in_parliament": 27.85,
+      "women_in_parliament": 29.11,
       "voter_turnout": 85.63,
       "party_institutionalization": 0.673,
-      "constitutional_age_years": 3,
+      "constitutional_age_years": 60,
       "pol_democracy_score": 7.93,
       "govt_effectiveness_idx": 0.853,
       "pol_corruption_index": 46,
@@ -2485,7 +2485,7 @@
     },
     "BRN": {
       "political_stability_idx": 1.172,
-      "women_in_parliament": 11.76,
+      "women_in_parliament": 11.43,
       "constitutional_age_years": 65,
       "govt_effectiveness_idx": 1.407,
       "pol_corruption_index": 60,
@@ -2494,7 +2494,7 @@
     },
     "BLZ": {
       "political_stability_idx": 0.272,
-      "women_in_parliament": 15.63,
+      "women_in_parliament": 12.5,
       "voter_turnout": 81.86,
       "constitutional_age_years": 43,
       "govt_effectiveness_idx": -0.527,
@@ -2503,7 +2503,7 @@
     },
     "BHS": {
       "political_stability_idx": 0.851,
-      "women_in_parliament": 17.95,
+      "women_in_parliament": 18.42,
       "voter_turnout": 65,
       "constitutional_age_years": 51,
       "govt_effectiveness_idx": 0.42,
@@ -2528,7 +2528,7 @@
     },
     "VUT": {
       "political_stability_idx": 0.901,
-      "women_in_parliament": 1.96,
+      "women_in_parliament": 1.92,
       "voter_turnout": 69.09,
       "party_institutionalization": 0.556,
       "constitutional_age_years": 44,
@@ -2564,7 +2564,7 @@
     },
     "WSM": {
       "political_stability_idx": 1.108,
-      "women_in_parliament": 12.96,
+      "women_in_parliament": 9.8,
       "voter_turnout": 69.47,
       "constitutional_age_years": 62,
       "govt_effectiveness_idx": 0.38,
@@ -2573,7 +2573,7 @@
     },
     "LCA": {
       "political_stability_idx": 0.832,
-      "women_in_parliament": 11.11,
+      "women_in_parliament": 10.53,
       "voter_turnout": 51.08,
       "constitutional_age_years": 46,
       "govt_effectiveness_idx": -0.12,
@@ -2602,7 +2602,7 @@
     },
     "VCT": {
       "political_stability_idx": 1.04,
-      "women_in_parliament": 21.74,
+      "women_in_parliament": 13.33,
       "voter_turnout": 66.95,
       "constitutional_age_years": 45,
       "govt_effectiveness_idx": 0.306,
@@ -2612,7 +2612,7 @@
     },
     "FSM": {
       "political_stability_idx": 1.198,
-      "women_in_parliament": 15.38,
+      "women_in_parliament": 21.43,
       "constitutional_age_years": 46,
       "govt_effectiveness_idx": 0.305,
       "civil_liberties_score": 55,
@@ -2620,7 +2620,7 @@
     },
     "SYC": {
       "political_stability_idx": 0.745,
-      "women_in_parliament": 20.59,
+      "women_in_parliament": 26.47,
       "voter_turnout": 84.09,
       "party_institutionalization": 0.29,
       "constitutional_age_years": 31,
@@ -2650,7 +2650,7 @@
     },
     "DMA": {
       "political_stability_idx": 1.334,
-      "women_in_parliament": 37.5,
+      "women_in_parliament": 40.63,
       "voter_turnout": 31.6,
       "constitutional_age_years": 46,
       "govt_effectiveness_idx": -0.12,
@@ -2687,7 +2687,7 @@
     },
     "LIE": {
       "political_stability_idx": 1.596,
-      "women_in_parliament": 28,
+      "women_in_parliament": 32,
       "voter_turnout": 78.01,
       "constitutional_age_years": 103,
       "govt_effectiveness_idx": 1.465,
@@ -2777,7 +2777,7 @@
     "MWI": {
       "democracy_score": 6.1,
       "political_stability_idx": -0.109,
-      "women_in_parliament": 20.73,
+      "women_in_parliament": 21.43,
       "voter_turnout": 76.4,
       "party_institutionalization": 0.621,
       "constitutional_age_years": 30,
@@ -2792,7 +2792,7 @@
     "MDA": {
       "democracy_score": 5.86,
       "political_stability_idx": -0.205,
-      "women_in_parliament": 40.82,
+      "women_in_parliament": 39.6,
       "voter_turnout": 52.21,
       "party_institutionalization": 0.664,
       "constitutional_age_years": 30,
@@ -2806,7 +2806,7 @@
     },
     "TON": {
       "political_stability_idx": 1.079,
-      "women_in_parliament": 7.14,
+      "women_in_parliament": 3.85,
       "voter_turnout": 61.92,
       "constitutional_age_years": 149,
       "govt_effectiveness_idx": 0.307,
