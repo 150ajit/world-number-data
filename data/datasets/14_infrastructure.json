@@ -1,12 +1,25 @@
 {
   "categoryKey": "14_infrastructure",
-  "updatedAt": "2026-12-11T12:32:44.629Z",
+  "updatedAt": "2026-11-24T10:00:00.000Z",
   "year": 2024,
-  "source": "World Bank LPI / UIC",
+  "source": "Official UN DESA / World Bank / IMF / WHO / UNESCO / WIPO / SIPRI / UNDP (Latest)",
+  "indicatorsCount": 15,
+  "countriesCount": 198,
   "countries": {
-    "USA": {
-      "rail_network_km": 250000,
-      "port_traffic_teu": 55.4
+    "IND": {
+      "road_density_km": 204,
+      "rail_network_km": 68102.73,
+      "airports_count": 346,
+      "port_traffic_teu": 23.9,
+      "longest_bridge_meters": 29808,
+      "large_dams_count": 4540,
+      "power_grid_reliability": 99.9,
+      "mobile_cell_towers": 20.1,
+      "piped_water_coverage": 95.72,
+      "fixed_broadband_infra": 3.15,
+      "logistics_performance_idx": 3.4,
+      "urban_infrastructure_index": 35.69,
+      "transport_infrastructure_inv": 1.08
     },
     "CHN": {
       "road_density_km": 57,
@@ -63,8 +76,7 @@
       "mobile_cell_towers": 6.2,
       "piped_water_coverage": 90.69,
       "fixed_broadband_infra": 1.47,
-      "urban_infrastructure_index": 39.53,
-      "logistics_performance_idx": 2.42
+      "urban_infrastructure_index": 39.53
     },
     "NGA": {
       "road_density_km": 21,
@@ -107,8 +119,18 @@
       "urban_infrastructure_index": 33.24
     },
     "RUS": {
-      "rail_network_km": 85500,
-      "port_traffic_teu": 5.2
+      "road_density_km": 9,
+      "rail_network_km": 85544,
+      "airports_count": 1218,
+      "port_traffic_teu": 5.19,
+      "longest_bridge_meters": 18100,
+      "large_dams_count": 465,
+      "power_grid_reliability": 100,
+      "mobile_cell_towers": 159.2,
+      "piped_water_coverage": 96.9,
+      "fixed_broadband_infra": 27.13,
+      "logistics_performance_idx": 2.6,
+      "urban_infrastructure_index": 75.25
     },
     "ETH": {
       "road_density_km": 11,
@@ -118,8 +140,7 @@
       "mobile_cell_towers": 1.6,
       "piped_water_coverage": 55.6,
       "fixed_broadband_infra": 0.59,
-      "urban_infrastructure_index": 24.11,
-      "logistics_performance_idx": 2.38
+      "urban_infrastructure_index": 24.11
     },
     "MEX": {
       "road_density_km": 43,
@@ -282,13 +303,12 @@
       "road_density_km": 16,
       "rail_network_km": 2701,
       "airports_count": 166,
-      "port_traffic_teu": 0.98,
+      "port_traffic_teu": 0.99,
       "power_grid_reliability": 52.4,
       "mobile_cell_towers": 14.7,
       "piped_water_coverage": 64.61,
       "fixed_broadband_infra": 0.25,
-      "urban_infrastructure_index": 36.88,
-      "logistics_performance_idx": 2.99
+      "urban_infrastructure_index": 36.88
     },
     "FRA": {
       "road_density_km": 191,
@@ -346,8 +366,7 @@
       "mobile_cell_towers": 60.3,
       "piped_water_coverage": 65.6,
       "fixed_broadband_infra": 3.04,
-      "urban_infrastructure_index": 32.21,
-      "logistics_performance_idx": 2.81
+      "urban_infrastructure_index": 32.21
     },
     "MMR": {
       "road_density_km": 23,
@@ -359,8 +378,7 @@
       "mobile_cell_towers": 7.2,
       "piped_water_coverage": 85.69,
       "fixed_broadband_infra": 2.87,
-      "urban_infrastructure_index": 30.58,
-      "logistics_performance_idx": 2.3
+      "urban_infrastructure_index": 30.58
     },
     "COL": {
       "road_density_km": 18,
@@ -400,8 +418,7 @@
       "mobile_cell_towers": 15.9,
       "piped_water_coverage": 63.01,
       "fixed_broadband_infra": 0.21,
-      "urban_infrastructure_index": 31.94,
-      "logistics_performance_idx": 2.58
+      "urban_infrastructure_index": 31.94
     },
     "SDN": {
       "road_density_km": 2,
@@ -493,8 +510,20 @@
       "transport_infrastructure_inv": 0.62
     },
     "CAN": {
-      "rail_network_km": 48000,
-      "port_traffic_teu": 7.1
+      "road_density_km": 10,
+      "rail_network_km": 48149.91,
+      "airports_count": 1467,
+      "port_traffic_teu": 6.39,
+      "longest_bridge_meters": 14500,
+      "large_dams_count": 1440,
+      "power_grid_reliability": 100,
+      "mobile_cell_towers": 269.1,
+      "piped_water_coverage": 98.29,
+      "fixed_broadband_infra": 42.52,
+      "logistics_performance_idx": 4,
+      "urban_infrastructure_index": 82.88,
+      "housing_overcrowding_pct": 3.1,
+      "transport_infrastructure_inv": 0.57
     },
     "MAR": {
       "road_density_km": 8,
@@ -506,8 +535,7 @@
       "mobile_cell_towers": 41.2,
       "piped_water_coverage": 92.21,
       "fixed_broadband_infra": 7.3,
-      "urban_infrastructure_index": 63.13,
-      "logistics_performance_idx": 2.54
+      "urban_infrastructure_index": 63.13
     },
     "SAU": {
       "road_density_km": 10,
@@ -617,8 +645,7 @@
       "mobile_cell_towers": 5.8,
       "piped_water_coverage": 66.63,
       "fixed_broadband_infra": 0.14,
-      "urban_infrastructure_index": 37.21,
-      "logistics_performance_idx": 2.68
+      "urban_infrastructure_index": 37.21
     },
     "NPL": {
       "road_density_km": 54,
@@ -628,8 +655,7 @@
       "mobile_cell_towers": 7.6,
       "piped_water_coverage": 93.64,
       "fixed_broadband_infra": 10.07,
-      "urban_infrastructure_index": 67,
-      "logistics_performance_idx": 2.51
+      "urban_infrastructure_index": 67
     },
     "MDG": {
       "road_density_km": 5,
@@ -651,8 +677,7 @@
       "mobile_cell_towers": 14.4,
       "piped_water_coverage": 77.25,
       "fixed_broadband_infra": 1.6,
-      "urban_infrastructure_index": 54.55,
-      "logistics_performance_idx": 3.08
+      "urban_infrastructure_index": 54.55
     },
     "VEN": {
       "road_density_km": 11,
@@ -685,16 +710,32 @@
       "mobile_cell_towers": 2.6,
       "piped_water_coverage": 53.43,
       "fixed_broadband_infra": 0.11,
-      "urban_infrastructure_index": 18.37,
-      "logistics_performance_idx": 2.07
+      "urban_infrastructure_index": 18.37
     },
     "AUS": {
-      "rail_network_km": 36000,
-      "port_traffic_teu": 8.5
+      "road_density_km": 13,
+      "rail_network_km": 33343,
+      "airports_count": 418,
+      "port_traffic_teu": 9.58,
+      "longest_bridge_meters": 5000,
+      "large_dams_count": 510,
+      "power_grid_reliability": 100,
+      "mobile_cell_towers": 289,
+      "piped_water_coverage": 99.97,
+      "fixed_broadband_infra": 36.48,
+      "logistics_performance_idx": 3.7,
+      "urban_infrastructure_index": 87.72,
+      "housing_overcrowding_pct": 2.8,
+      "transport_infrastructure_inv": 1.9
     },
-    "JPN": {
-      "rail_network_km": 27300,
-      "port_traffic_teu": 22
+    "PRK": {
+      "road_density_km": 21,
+      "rail_network_km": 7435,
+      "airports_count": 82,
+      "power_grid_reliability": 61.4,
+      "mobile_cell_towers": 0.2,
+      "piped_water_coverage": 93.91,
+      "urban_infrastructure_index": 64.19
     },
     "TWN": {
       "road_density_km": 115,
@@ -770,8 +811,7 @@
       "mobile_cell_towers": 23.7,
       "piped_water_coverage": 73.41,
       "fixed_broadband_infra": 0.79,
-      "urban_infrastructure_index": 45.92,
-      "logistics_performance_idx": 2.53
+      "urban_infrastructure_index": 45.92
     },
     "ROU": {
       "road_density_km": 36,
@@ -796,8 +836,7 @@
       "mobile_cell_towers": 0.9,
       "piped_water_coverage": 52.21,
       "fixed_broadband_infra": 0,
-      "urban_infrastructure_index": 27.57,
-      "logistics_performance_idx": 2.42
+      "urban_infrastructure_index": 27.57
     },
     "SOM": {
       "road_density_km": 2,
@@ -819,8 +858,7 @@
       "mobile_cell_towers": 19.8,
       "piped_water_coverage": 88.04,
       "fixed_broadband_infra": 4.04,
-      "urban_infrastructure_index": 55.77,
-      "logistics_performance_idx": 2.25
+      "urban_infrastructure_index": 55.77
     },
     "NLD": {
       "road_density_km": 372,
@@ -858,8 +896,7 @@
       "mobile_cell_towers": 49.3,
       "piped_water_coverage": 92.07,
       "fixed_broadband_infra": 17.25,
-      "urban_infrastructure_index": 63.39,
-      "logistics_performance_idx": 2.88
+      "urban_infrastructure_index": 63.39
     },
     "ZWE": {
       "road_density_km": 25,
@@ -912,8 +949,7 @@
       "mobile_cell_towers": 2.7,
       "piped_water_coverage": 65.92,
       "fixed_broadband_infra": 0.02,
-      "urban_infrastructure_index": 25.69,
-      "logistics_performance_idx": 2.06
+      "urban_infrastructure_index": 25.69
     },
     "BOL": {
       "rail_network_km": 3960,
@@ -934,8 +970,7 @@
       "mobile_cell_towers": 60.6,
       "piped_water_coverage": 96.73,
       "fixed_broadband_infra": 14.97,
-      "urban_infrastructure_index": 70.7,
-      "logistics_performance_idx": 2.57
+      "urban_infrastructure_index": 70.7
     },
     "HTI": {
       "road_density_km": 15,
@@ -972,8 +1007,7 @@
       "mobile_cell_towers": 74.8,
       "piped_water_coverage": 99.29,
       "fixed_broadband_infra": 7.02,
-      "urban_infrastructure_index": 93.21,
-      "logistics_performance_idx": 2.69
+      "urban_infrastructure_index": 93.21
     },
     "DOM": {
       "road_density_km": 41,
@@ -1058,8 +1092,7 @@
       "piped_water_coverage": 97.69,
       "fixed_broadband_infra": 21.75,
       "urban_infrastructure_index": 58.64,
-      "transport_infrastructure_inv": 3.93,
-      "logistics_performance_idx": 2.45
+      "transport_infrastructure_inv": 3.93
     },
     "GRC": {
       "road_density_km": 89,
@@ -1199,8 +1232,7 @@
       "urban_infrastructure_index": 85.73,
       "construction_gdp_share": 4.4,
       "housing_overcrowding_pct": 7.6,
-      "transport_infrastructure_inv": 1.21,
-      "port_traffic_teu": 0.11
+      "transport_infrastructure_inv": 1.21
     },
     "SLE": {
       "road_density_km": 16,
@@ -1210,8 +1242,7 @@
       "mobile_cell_towers": 2.1,
       "piped_water_coverage": 68.08,
       "fixed_broadband_infra": 0,
-      "urban_infrastructure_index": 45.93,
-      "logistics_performance_idx": 2.08
+      "urban_infrastructure_index": 45.93
     },
     "LAO": {
       "road_density_km": 17,
@@ -1279,8 +1310,7 @@
       "piped_water_coverage": 99.6,
       "fixed_broadband_infra": 12.88,
       "logistics_performance_idx": 2.7,
-      "urban_infrastructure_index": 70.39,
-      "port_traffic_teu": 0.04
+      "urban_infrastructure_index": 70.39
     },
     "KGZ": {
       "road_density_km": 17,
@@ -1315,8 +1345,7 @@
       "mobile_cell_towers": 9.7,
       "piped_water_coverage": 99.92,
       "fixed_broadband_infra": 5.22,
-      "urban_infrastructure_index": 47.11,
-      "logistics_performance_idx": 2.41
+      "urban_infrastructure_index": 47.11
     },
     "SLV": {
       "road_density_km": 43,
@@ -1566,14 +1595,13 @@
       "power_grid_reliability": 55.3,
       "mobile_cell_towers": 0.4,
       "fixed_broadband_infra": 0.17,
-      "urban_infrastructure_index": 34.54,
-      "logistics_performance_idx": 2.09
+      "urban_infrastructure_index": 34.54
     },
     "URY": {
       "road_density_km": 44,
       "rail_network_km": 1498,
       "airports_count": 133,
-      "port_traffic_teu": 1.11,
+      "port_traffic_teu": 1.12,
       "longest_bridge_meters": 5366,
       "power_grid_reliability": 100,
       "mobile_cell_towers": 88,
@@ -1722,8 +1750,7 @@
       "mobile_cell_towers": 10.1,
       "piped_water_coverage": 78.08,
       "fixed_broadband_infra": 0.38,
-      "urban_infrastructure_index": 44.67,
-      "logistics_performance_idx": 2.28
+      "urban_infrastructure_index": 44.67
     },
     "GNB": {
       "road_density_km": 12,
@@ -1758,8 +1785,7 @@
       "power_grid_reliability": 65.1,
       "mobile_cell_towers": 5.5,
       "fixed_broadband_infra": 0.1,
-      "urban_infrastructure_index": 71.58,
-      "logistics_performance_idx": 2.32
+      "urban_infrastructure_index": 71.58
     },
     "LVA": {
       "rail_network_km": 1859.1,
@@ -1901,8 +1927,7 @@
       "mobile_cell_towers": 4.3,
       "piped_water_coverage": 85.05,
       "fixed_broadband_infra": 0.39,
-      "urban_infrastructure_index": 33.94,
-      "logistics_performance_idx": 2.56
+      "urban_infrastructure_index": 33.94
     },
     "GUY": {
       "road_density_km": 2,
@@ -1993,8 +2018,7 @@
       "mobile_cell_towers": 65.1,
       "piped_water_coverage": 99.76,
       "fixed_broadband_infra": 19.65,
-      "urban_infrastructure_index": 42.51,
-      "logistics_performance_idx": 2.67
+      "urban_infrastructure_index": 42.51
     },
     "MLT": {
       "road_density_km": 905,
@@ -2018,8 +2042,7 @@
       "mobile_cell_towers": 194.3,
       "piped_water_coverage": 100,
       "fixed_broadband_infra": 21.18,
-      "urban_infrastructure_index": 75.01,
-      "logistics_performance_idx": 2.71
+      "urban_infrastructure_index": 75.01
     },
     "BLZ": {
       "road_density_km": 14,
@@ -2045,7 +2068,7 @@
     "ISL": {
       "road_density_km": 13,
       "airports_count": 96,
-      "port_traffic_teu": 0.42,
+      "port_traffic_teu": 0.43,
       "power_grid_reliability": 100,
       "mobile_cell_towers": 411.1,
       "piped_water_coverage": 100,
@@ -2082,8 +2105,7 @@
       "mobile_cell_towers": 11.6,
       "piped_water_coverage": 77.96,
       "fixed_broadband_infra": 2.99,
-      "urban_infrastructure_index": 69.17,
-      "logistics_performance_idx": 2.65
+      "urban_infrastructure_index": 69.17
     },
     "WSM": {
       "road_density_km": 40,
@@ -2285,8 +2307,7 @@
       "mobile_cell_towers": 72.2,
       "piped_water_coverage": 92.6,
       "fixed_broadband_infra": 7.29,
-      "urban_infrastructure_index": 90.96,
-      "logistics_performance_idx": 2.72
+      "urban_infrastructure_index": 90.96
     },
     "MWI": {
       "road_density_km": 13,
@@ -2296,8 +2317,7 @@
       "mobile_cell_towers": 9.1,
       "piped_water_coverage": 73.05,
       "fixed_broadband_infra": 0.09,
-      "urban_infrastructure_index": 17.59,
-      "logistics_performance_idx": 2.59
+      "urban_infrastructure_index": 17.59
     },
     "MDA": {
       "road_density_km": 28,

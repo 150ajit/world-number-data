@@ -1,8 +1,10 @@
 {
   "categoryKey": "09_geography",
-  "updatedAt": "2026-12-01T18:30:06.313Z",
+  "updatedAt": "2026-11-24T10:00:00.000Z",
   "year": 2024,
-  "source": "Natural Earth / World Bank",
+  "source": "Official UN DESA / World Bank / IMF / WHO / UNESCO / WIPO / SIPRI / UNDP (Latest)",
+  "indicatorsCount": 14,
+  "countriesCount": 198,
   "countries": {
     "IND": {
       "land_area": 2973190,
@@ -831,7 +833,19 @@
     },
     "AUS": {
       "land_area": 7682300,
-      "coastline_length": 25760
+      "capital_population": 447692,
+      "land_area_sqmi": 2966151,
+      "water_area_pct": 0.8,
+      "coastline_length": 25760,
+      "land_border_length": 0,
+      "highest_elevation_m": 2228,
+      "longest_river_km": 3672,
+      "largest_lake_area": 9500,
+      "island_count": 8222,
+      "arid_land_pct": 87.1,
+      "forest_area_total_km2": 1335615.9,
+      "exclusive_economic_zone": 8505348,
+      "mean_elevation_m": 330
     },
     "PRK": {
       "land_area": 120408,

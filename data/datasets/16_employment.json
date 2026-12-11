@@ -1,8 +1,10 @@
 {
   "categoryKey": "16_employment",
-  "updatedAt": "2026-12-11T12:34:01.902Z",
+  "updatedAt": "2026-11-24T10:00:00.000Z",
   "year": 2024,
-  "source": "ILO / ILOSTAT",
+  "source": "Official UN DESA / World Bank / IMF / WHO / UNESCO / WIPO / SIPRI / UNDP (Latest)",
+  "indicatorsCount": 15,
+  "countriesCount": 198,
   "countries": {
     "IND": {
       "labor_force_total": 617.63,
@@ -24,7 +26,7 @@
       "labor_force_total": 768.07,
       "employment_to_pop_ratio": 61.57,
       "unemployment_rate": 4.62,
-      "youth_unemployment_rate": 15.79,
+      "youth_unemployment_rate": 15.8,
       "monthly_minimum_wage_usd": 268.15,
       "labor_participation": 64.55,
       "gender_gap_participation": 10.7,
@@ -113,7 +115,7 @@
       "labor_force_total": 74.74,
       "employment_to_pop_ratio": 56.57,
       "unemployment_rate": 3.78,
-      "youth_unemployment_rate": 9.38,
+      "youth_unemployment_rate": 9.39,
       "monthly_minimum_wage_usd": 108.13,
       "weekly_hours_worked": 46.73,
       "labor_participation": 58.8,
@@ -191,7 +193,7 @@
     "PHL": {
       "labor_force_total": 52.2,
       "employment_to_pop_ratio": 59.98,
-      "unemployment_rate": 2.23,
+      "unemployment_rate": 2.24,
       "youth_unemployment_rate": 7.04,
       "monthly_minimum_wage_usd": 144.91,
       "weekly_hours_worked": 40.89,
@@ -253,7 +255,7 @@
     },
     "IRN": {
       "labor_force_total": 29.52,
-      "employment_to_pop_ratio": 37.56,
+      "employment_to_pop_ratio": 37.57,
       "unemployment_rate": 8.3,
       "youth_unemployment_rate": 21.9,
       "monthly_minimum_wage_usd": 1263.65,
@@ -507,7 +509,7 @@
     "ARG": {
       "labor_force_total": 22.42,
       "employment_to_pop_ratio": 57.49,
-      "unemployment_rate": 7.14,
+      "unemployment_rate": 7.15,
       "youth_unemployment_rate": 19.19,
       "monthly_minimum_wage_usd": 296.9,
       "weekly_hours_worked": 36.57,
@@ -538,7 +540,7 @@
     "IRQ": {
       "labor_force_total": 12.49,
       "employment_to_pop_ratio": 35.1,
-      "unemployment_rate": 15.48,
+      "unemployment_rate": 15.49,
       "youth_unemployment_rate": 32.01,
       "monthly_minimum_wage_usd": 269.23,
       "weekly_hours_worked": 31.71,
@@ -629,7 +631,7 @@
       "labor_force_total": 20.54,
       "employment_to_pop_ratio": 49.27,
       "unemployment_rate": 9.83,
-      "youth_unemployment_rate": 19.14,
+      "youth_unemployment_rate": 19.15,
       "monthly_minimum_wage_usd": 191.9,
       "weekly_hours_worked": 39,
       "labor_participation": 54.64,
@@ -747,7 +749,7 @@
     "NPL": {
       "labor_force_total": 8.36,
       "employment_to_pop_ratio": 35.14,
-      "unemployment_rate": 10.46,
+      "unemployment_rate": 10.47,
       "youth_unemployment_rate": 20.56,
       "monthly_minimum_wage_usd": 129.37,
       "weekly_hours_worked": 41.04,
@@ -761,7 +763,7 @@
     },
     "MDG": {
       "labor_force_total": 17.09,
-      "employment_to_pop_ratio": 82.89,
+      "employment_to_pop_ratio": 82.9,
       "unemployment_rate": 3.04,
       "youth_unemployment_rate": 5.25,
       "monthly_minimum_wage_usd": 58.09,
@@ -852,7 +854,7 @@
     "PRK": {
       "labor_force_total": 17.7,
       "employment_to_pop_ratio": 79.24,
-      "unemployment_rate": 3.54,
+      "unemployment_rate": 3.55,
       "youth_unemployment_rate": 7.9,
       "labor_participation": 82.15,
       "gender_gap_participation": 9.05,
@@ -880,7 +882,7 @@
     "LKA": {
       "labor_force_total": 8.26,
       "employment_to_pop_ratio": 46.57,
-      "unemployment_rate": 4,
+      "unemployment_rate": 4.01,
       "youth_unemployment_rate": 18.58,
       "monthly_minimum_wage_usd": 57.93,
       "weekly_hours_worked": 43.15,
@@ -999,7 +1001,7 @@
     "SEN": {
       "labor_force_total": 6.13,
       "employment_to_pop_ratio": 50.6,
-      "unemployment_rate": 2.73,
+      "unemployment_rate": 2.74,
       "youth_unemployment_rate": 3.62,
       "monthly_minimum_wage_usd": 105.84,
       "weekly_hours_worked": 47.3,
@@ -1125,7 +1127,7 @@
       "employment_to_pop_ratio": 77.53,
       "unemployment_rate": 0.92,
       "youth_unemployment_rate": 1.68,
-      "labor_participation": 78.25,
+      "labor_participation": 78.26,
       "gender_gap_participation": -2.53,
       "services_employment_pct": 11.56,
       "migrant_workers_share": 2.8,
@@ -1253,7 +1255,7 @@
       "unemployment_rate": 8.69,
       "youth_unemployment_rate": 24.31,
       "weekly_hours_worked": 34.78,
-      "labor_participation": 64.59,
+      "labor_participation": 64.6,
       "gender_gap_participation": 6.09,
       "services_employment_pct": 81.41,
       "informal_employment_pct": 3.2,
@@ -1434,7 +1436,7 @@
       "unemployment_rate": 2,
       "youth_unemployment_rate": 3.44,
       "monthly_minimum_wage_usd": 86.58,
-      "labor_participation": 57.84,
+      "labor_participation": 57.85,
       "gender_gap_participation": 2.4,
       "services_employment_pct": 44.25,
       "informal_employment_pct": 91.95,
@@ -1652,12 +1654,22 @@
       "gdp_per_person_employed": 18978.54
     },
     "SGP": {
-      "unemployment_rate": 2,
-      "labor_participation": 70
+      "labor_force_total": 3.76,
+      "employment_to_pop_ratio": 67.71,
+      "unemployment_rate": 2.82,
+      "youth_unemployment_rate": 6.78,
+      "weekly_hours_worked": 42.6,
+      "labor_participation": 69.67,
+      "gender_gap_participation": 11.8,
+      "services_employment_pct": 85.91,
+      "migrant_workers_share": 48.7,
+      "gdp_per_person_employed": 233454.41,
+      "fatal_occupational_injuries": 0.99,
+      "social_protection_cov": 100
     },
     "DNK": {
       "labor_force_total": 3.29,
-      "employment_to_pop_ratio": 61.34,
+      "employment_to_pop_ratio": 61.35,
       "unemployment_rate": 5.53,
       "youth_unemployment_rate": 11.74,
       "weekly_hours_worked": 33.16,
@@ -1670,17 +1682,39 @@
       "fatal_occupational_injuries": 1.02,
       "social_protection_cov": 100
     },
-    "USA": {
-      "unemployment_rate": 4.1,
-      "labor_participation": 62.7
+    "SVK": {
+      "labor_force_total": 2.76,
+      "employment_to_pop_ratio": 57.18,
+      "unemployment_rate": 5.36,
+      "youth_unemployment_rate": 18.43,
+      "monthly_minimum_wage_usd": 922.08,
+      "weekly_hours_worked": 37.59,
+      "labor_participation": 60.42,
+      "gender_gap_participation": 10.95,
+      "services_employment_pct": 63.31,
+      "informal_employment_pct": 6.24,
+      "migrant_workers_share": 5.9,
+      "gdp_per_person_employed": 84278.12,
+      "fatal_occupational_injuries": 1.12,
+      "social_protection_cov": 93.1
     },
-    "GBR": {
-      "unemployment_rate": 4.2,
-      "labor_participation": 63
+    "CAF": {
+      "labor_force_total": 2.08,
+      "employment_to_pop_ratio": 68.8,
+      "unemployment_rate": 6.25,
+      "youth_unemployment_rate": 10.09,
+      "monthly_minimum_wage_usd": 57.72,
+      "labor_participation": 73.39,
+      "gender_gap_participation": 17.3,
+      "services_employment_pct": 20.55,
+      "migrant_workers_share": 1.8,
+      "gdp_per_person_employed": 3179.96,
+      "social_protection_cov": 3.5,
+      "child_labor_pct": 25.41
     },
     "FIN": {
       "labor_force_total": 2.89,
-      "employment_to_pop_ratio": 54.03,
+      "employment_to_pop_ratio": 54.04,
       "unemployment_rate": 9.46,
       "youth_unemployment_rate": 21.48,
       "weekly_hours_worked": 34.15,
@@ -1693,29 +1727,98 @@
       "fatal_occupational_injuries": 1.39,
       "social_protection_cov": 100
     },
-    "CAN": {
-      "unemployment_rate": 6.4,
-      "labor_participation": 65.3
+    "NOR": {
+      "labor_force_total": 3.09,
+      "employment_to_pop_ratio": 62.56,
+      "unemployment_rate": 4.64,
+      "youth_unemployment_rate": 13.42,
+      "weekly_hours_worked": 33.44,
+      "labor_participation": 65.61,
+      "gender_gap_participation": 7,
+      "services_employment_pct": 79.66,
+      "informal_employment_pct": 3.14,
+      "migrant_workers_share": 18.2,
+      "gdp_per_person_employed": 180933.4,
+      "fatal_occupational_injuries": 0.89,
+      "social_protection_cov": 99.3
     },
-    "CHN": {
-      "unemployment_rate": 5.1,
-      "labor_participation": 66.8
+    "LBR": {
+      "labor_force_total": 2.67,
+      "employment_to_pop_ratio": 74.37,
+      "unemployment_rate": 2.88,
+      "youth_unemployment_rate": 2.3,
+      "monthly_minimum_wage_usd": 91,
+      "weekly_hours_worked": 47.64,
+      "labor_participation": 76.58,
+      "gender_gap_participation": 9.2,
+      "services_employment_pct": 50.53,
+      "informal_employment_pct": 87.73,
+      "migrant_workers_share": 1.3,
+      "gdp_per_person_employed": 3736.5,
+      "social_protection_cov": 6.2
     },
-    "IND": {
-      "unemployment_rate": 7.2,
-      "labor_participation": 55.4
+    "PSE": {
+      "labor_force_total": 1.39,
+      "employment_to_pop_ratio": 34,
+      "unemployment_rate": 24.42,
+      "youth_unemployment_rate": 36.09,
+      "weekly_hours_worked": 41.9,
+      "labor_participation": 44.99,
+      "gender_gap_participation": 53.17,
+      "services_employment_pct": 63.78,
+      "informal_employment_pct": 45.45,
+      "migrant_workers_share": 5,
+      "gdp_per_person_employed": 27595.54,
+      "fatal_occupational_injuries": 1,
+      "social_protection_cov": 16.5,
+      "child_labor_pct": 7.11
     },
-    "FRA": {
-      "unemployment_rate": 7.3,
-      "labor_participation": 56.5
+    "NZL": {
+      "labor_force_total": 3.08,
+      "employment_to_pop_ratio": 66.78,
+      "unemployment_rate": 5.08,
+      "youth_unemployment_rate": 14.36,
+      "monthly_minimum_wage_usd": 2426.65,
+      "weekly_hours_worked": 33,
+      "labor_participation": 70.35,
+      "gender_gap_participation": 8.66,
+      "services_employment_pct": 74.64,
+      "migrant_workers_share": 28.2,
+      "gdp_per_person_employed": 87948.07,
+      "fatal_occupational_injuries": 2.3,
+      "social_protection_cov": 100
     },
-    "ITA": {
-      "unemployment_rate": 6.5,
-      "labor_participation": 49.8
+    "CRI": {
+      "labor_force_total": 2.43,
+      "employment_to_pop_ratio": 53.71,
+      "unemployment_rate": 6.84,
+      "youth_unemployment_rate": 19.95,
+      "monthly_minimum_wage_usd": 696.18,
+      "weekly_hours_worked": 42.88,
+      "labor_participation": 57.66,
+      "gender_gap_participation": 23.74,
+      "services_employment_pct": 70.03,
+      "informal_employment_pct": 33.75,
+      "migrant_workers_share": 12.2,
+      "gdp_per_person_employed": 64822.52,
+      "fatal_occupational_injuries": 7.5,
+      "social_protection_cov": 59.8
     },
-    "BRA": {
-      "unemployment_rate": 6.8,
-      "labor_participation": 62.1
+    "IRL": {
+      "labor_force_total": 2.91,
+      "employment_to_pop_ratio": 61.84,
+      "unemployment_rate": 4.63,
+      "youth_unemployment_rate": 10.49,
+      "monthly_minimum_wage_usd": 2578.66,
+      "weekly_hours_worked": 34.74,
+      "labor_participation": 64.84,
+      "gender_gap_participation": 10.35,
+      "services_employment_pct": 77.93,
+      "informal_employment_pct": 3.43,
+      "migrant_workers_share": 23.1,
+      "gdp_per_person_employed": 259304.41,
+      "fatal_occupational_injuries": 1.06,
+      "social_protection_cov": 100
     },
     "MRT": {
       "labor_force_total": 1.25,
@@ -1737,7 +1840,7 @@
       "labor_force_total": 2.84,
       "employment_to_pop_ratio": 66.15,
       "unemployment_rate": 3.25,
-      "youth_unemployment_rate": 13.88,
+      "youth_unemployment_rate": 13.89,
       "labor_participation": 68.38,
       "gender_gap_participation": 58.14,
       "services_employment_pct": 54.62,
@@ -1775,7 +1878,7 @@
     },
     "HRV": {
       "labor_force_total": 1.74,
-      "employment_to_pop_ratio": 49.53,
+      "employment_to_pop_ratio": 49.54,
       "unemployment_rate": 5,
       "youth_unemployment_rate": 16.47,
       "monthly_minimum_wage_usd": 1096.1,
@@ -1817,7 +1920,7 @@
     },
     "URY": {
       "labor_force_total": 1.81,
-      "employment_to_pop_ratio": 60.1,
+      "employment_to_pop_ratio": 60.11,
       "unemployment_rate": 7.52,
       "youth_unemployment_rate": 25.15,
       "monthly_minimum_wage_usd": 46.15,
@@ -1833,7 +1936,7 @@
     },
     "MNG": {
       "labor_force_total": 1.46,
-      "employment_to_pop_ratio": 56.56,
+      "employment_to_pop_ratio": 56.57,
       "unemployment_rate": 5.23,
       "youth_unemployment_rate": 11.71,
       "monthly_minimum_wage_usd": 194.69,
@@ -2034,11 +2137,11 @@
     "SVN": {
       "labor_force_total": 1.05,
       "employment_to_pop_ratio": 55.74,
-      "unemployment_rate": 3.17,
+      "unemployment_rate": 3.18,
       "youth_unemployment_rate": 9.54,
       "monthly_minimum_wage_usd": 1444.14,
       "weekly_hours_worked": 38.3,
-      "labor_participation": 57.56,
+      "labor_participation": 57.57,
       "gender_gap_participation": 10.51,
       "services_employment_pct": 64.37,
       "informal_employment_pct": 2.6,
@@ -2171,7 +2274,7 @@
     "MUS": {
       "labor_force_total": 0.62,
       "employment_to_pop_ratio": 55.25,
-      "unemployment_rate": 5.63,
+      "unemployment_rate": 5.64,
       "youth_unemployment_rate": 17.37,
       "monthly_minimum_wage_usd": 323.17,
       "weekly_hours_worked": 38.34,
@@ -2338,9 +2441,9 @@
       "labor_force_total": 0.23,
       "employment_to_pop_ratio": 50.22,
       "unemployment_rate": 11.94,
-      "youth_unemployment_rate": 28.41,
+      "youth_unemployment_rate": 28.42,
       "monthly_minimum_wage_usd": 147.17,
-      "labor_participation": 57.02,
+      "labor_participation": 57.03,
       "gender_gap_participation": 12.93,
       "services_employment_pct": 67.69,
       "informal_employment_pct": 53.99,
@@ -2384,7 +2487,7 @@
       "unemployment_rate": 5.28,
       "youth_unemployment_rate": 18.23,
       "weekly_hours_worked": 45.17,
-      "labor_participation": 64.23,
+      "labor_participation": 64.24,
       "gender_gap_participation": 18.36,
       "services_employment_pct": 78.41,
       "informal_employment_pct": 33.1,
@@ -2617,7 +2720,7 @@
       "unemployment_rate": 3.48,
       "youth_unemployment_rate": 6.44,
       "monthly_minimum_wage_usd": 74.22,
-      "labor_participation": 70,
+      "labor_participation": 70.01,
       "gender_gap_participation": 12.07,
       "services_employment_pct": 31.56,
       "informal_employment_pct": 93.08,
@@ -2628,7 +2731,7 @@
     },
     "KHM": {
       "labor_force_total": 10.37,
-      "employment_to_pop_ratio": 82.17,
+      "employment_to_pop_ratio": 82.18,
       "unemployment_rate": 0.26,
       "youth_unemployment_rate": 0.71,
       "weekly_hours_worked": 39.48,
@@ -2643,7 +2746,7 @@
     "LBN": {
       "labor_force_total": 1.84,
       "employment_to_pop_ratio": 38.65,
-      "unemployment_rate": 10.98,
+      "unemployment_rate": 10.99,
       "youth_unemployment_rate": 22.74,
       "monthly_minimum_wage_usd": 201.12,
       "weekly_hours_worked": 47.57,
@@ -2674,7 +2777,7 @@
     "MDA": {
       "labor_force_total": 1.37,
       "employment_to_pop_ratio": 71.2,
-      "unemployment_rate": 1.5,
+      "unemployment_rate": 1.51,
       "youth_unemployment_rate": 4.2,
       "monthly_minimum_wage_usd": 316.5,
       "weekly_hours_worked": 39.42,

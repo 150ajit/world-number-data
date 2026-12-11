@@ -1,8 +1,10 @@
 {
   "categoryKey": "17_science",
-  "updatedAt": "2026-12-01T18:30:06.315Z",
+  "updatedAt": "2026-11-24T10:00:00.000Z",
   "year": 2024,
-  "source": "UNESCO / Scopus",
+  "source": "Official UN DESA / World Bank / IMF / WHO / UNESCO / WIPO / SIPRI / UNDP (Latest)",
+  "indicatorsCount": 15,
+  "countriesCount": 198,
   "countries": {
     "IND": {
       "rnd_expenditure_total_usd": 111.78,
@@ -421,13 +423,21 @@
       "supercomputers_top500": 10,
       "intl_coauthored_papers_pct": 27.9
     },
-    "USA": {
-      "rnd_expenditure_gdp": 3.5,
-      "scientific_publications": 460000
+    "UGA": {
+      "rnd_expenditure_total_usd": 0.79,
+      "researchers_per_million": 81.31,
+      "scientific_publications": 1423.59,
+      "citations_per_paper": 20.48,
+      "clinical_trials_count": 988,
+      "intl_coauthored_papers_pct": 59.2
     },
-    "JPN": {
-      "rnd_expenditure_gdp": 3.3,
-      "scientific_publications": 105000
+    "SDN": {
+      "scientific_publications": 470.62,
+      "citations_per_paper": 13.56,
+      "clinical_trials_count": 76,
+      "high_energy_physics_pubs": 2,
+      "engineering_graduates_pct": 10.72,
+      "intl_coauthored_papers_pct": 63.6
     },
     "ESP": {
       "rnd_expenditure_total_usd": 44.03,
@@ -463,17 +473,36 @@
       "supercomputers_top500": 1,
       "intl_coauthored_papers_pct": 36.3
     },
-    "GBR": {
-      "rnd_expenditure_gdp": 2.9,
-      "scientific_publications": 115000
+    "DZA": {
+      "rnd_expenditure_total_usd": 3.88,
+      "researchers_per_million": 1763.99,
+      "scientific_publications": 7676.5,
+      "citations_per_paper": 8.1,
+      "biotech_patents_share": 0,
+      "clinical_trials_count": 127,
+      "high_energy_physics_pubs": 86,
+      "engineering_graduates_pct": 12.97,
+      "nobel_laureates_total": 2,
+      "intl_coauthored_papers_pct": 36.2
     },
-    "FRA": {
-      "rnd_expenditure_gdp": 2.2,
-      "scientific_publications": 80000
+    "IRQ": {
+      "rnd_expenditure_total_usd": 0.27,
+      "researchers_per_million": 164.28,
+      "scientific_publications": 16724.1,
+      "citations_per_paper": 7,
+      "major_telescopes_count": 1,
+      "clinical_trials_count": 539,
+      "high_energy_physics_pubs": 122,
+      "nobel_laureates_total": 1,
+      "intl_coauthored_papers_pct": 21.5
     },
-    "IND": {
-      "rnd_expenditure_gdp": 0.7,
-      "scientific_publications": 185000
+    "AFG": {
+      "scientific_publications": 168.85,
+      "citations_per_paper": 7.16,
+      "clinical_trials_count": 34,
+      "high_energy_physics_pubs": 3,
+      "engineering_graduates_pct": 5.84,
+      "intl_coauthored_papers_pct": 45.5
     },
     "POL": {
       "rnd_expenditure_total_usd": 30.84,
