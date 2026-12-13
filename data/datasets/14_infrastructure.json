@@ -1,6 +1,6 @@
 {
   "categoryKey": "14_infrastructure",
-  "updatedAt": "2026-11-24T10:00:00.000Z",
+  "updatedAt": "2026-12-13T15:20:43.405Z",
   "year": 2024,
   "source": "Official UN DESA / World Bank / IMF / WHO / UNESCO / WIPO / SIPRI / UNDP (Latest)",
   "indicatorsCount": 15,
@@ -76,7 +76,8 @@
       "mobile_cell_towers": 6.2,
       "piped_water_coverage": 90.69,
       "fixed_broadband_infra": 1.47,
-      "urban_infrastructure_index": 39.53
+      "urban_infrastructure_index": 39.53,
+      "logistics_performance_idx": 2.42
     },
     "NGA": {
       "road_density_km": 21,
@@ -140,7 +141,8 @@
       "mobile_cell_towers": 1.6,
       "piped_water_coverage": 55.6,
       "fixed_broadband_infra": 0.59,
-      "urban_infrastructure_index": 24.11
+      "urban_infrastructure_index": 24.11,
+      "logistics_performance_idx": 2.38
     },
     "MEX": {
       "road_density_km": 43,
@@ -366,7 +368,8 @@
       "mobile_cell_towers": 60.3,
       "piped_water_coverage": 65.6,
       "fixed_broadband_infra": 3.04,
-      "urban_infrastructure_index": 32.21
+      "urban_infrastructure_index": 32.21,
+      "logistics_performance_idx": 2.81
     },
     "MMR": {
       "road_density_km": 23,
@@ -1232,7 +1235,8 @@
       "urban_infrastructure_index": 85.73,
       "construction_gdp_share": 4.4,
       "housing_overcrowding_pct": 7.6,
-      "transport_infrastructure_inv": 1.21
+      "transport_infrastructure_inv": 1.21,
+      "port_traffic_teu": 0.11
     },
     "SLE": {
       "road_density_km": 16,

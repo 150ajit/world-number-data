@@ -1,6 +1,6 @@
 {
   "manifestVersion": "2.0.0",
-  "generatedAt": "2026-11-24T10:00:00.000Z",
+  "generatedAt": "2026-12-13T15:21:00.461Z",
   "apiCompatibility": ">=1.0.0",
   "categoriesCount": 20,
   "subcategoriesCount": 273,
@@ -10,28 +10,28 @@
     {
       "id": "01_population",
       "path": "datasets/01_population.json",
-      "sizeBytes": 77580,
-      "sha256": "b76a2f036d74187bae179b41f0da355e283fe99a2eab660a1c3e2cdbf6737c3c",
+      "sizeBytes": 77585,
+      "sha256": "f30ea458cda0afbca53bcaebebaf88c898b8486b9497a814f7f0de7a7e61d419",
       "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-11-24T10:00:00.000Z",
+      "lastUpdated": "2026-12-13T15:15:14.385Z",
       "indicatorsCount": 12
     },
     {
       "id": "02_economy",
       "path": "datasets/02_economy.json",
-      "sizeBytes": 65531,
-      "sha256": "cdf358d272e5128d6e06abe951547048bd17e749a8febe385bfc1d0831e3bbac",
+      "sizeBytes": 65517,
+      "sha256": "aa60bcec65283e3c6df142d6ffb40e9b66a649c3659d839b9024701541160697",
       "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-11-24T10:00:00.000Z",
+      "lastUpdated": "2026-12-13T15:15:18.065Z",
       "indicatorsCount": 12
     },
     {
       "id": "03_environment",
       "path": "datasets/03_environment.json",
-      "sizeBytes": 74332,
-      "sha256": "28caf651264bec459412581367f56a507563b3c71bd2410067d39e8a1eeedb59",
+      "sizeBytes": 74140,
+      "sha256": "8ed713f8141b673415eb0c84e278ebd5be174420ea218e605b4049e9c82ef94f",
       "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-11-24T10:00:00.000Z",
+      "lastUpdated": "2026-12-13T15:15:21.482Z",
       "indicatorsCount": 12
     },
     {
@@ -46,28 +46,28 @@
     {
       "id": "05_education",
       "path": "datasets/05_education.json",
-      "sizeBytes": 75543,
-      "sha256": "e94e0dadcff59207d42026479c701fff4c68627f38ace9a05709a1b877662ebe",
+      "sizeBytes": 75290,
+      "sha256": "4dd25b5473be4b0d3f11a612ce4b043a2da18bfe2941f9421804af5bd3757281",
       "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-11-24T10:00:00.000Z",
+      "lastUpdated": "2026-12-13T15:20:32.349Z",
       "indicatorsCount": 12
     },
     {
       "id": "06_technology",
       "path": "datasets/06_technology.json",
-      "sizeBytes": 75980,
-      "sha256": "fc51a546a991e203f84125724e2a505d58d0aa2d22e77c0041da8357070aeec8",
+      "sizeBytes": 75719,
+      "sha256": "7fc4ae33c654657da040d476a87c890a50ab8db8a831768f21e7cff503726893",
       "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-11-24T10:00:00.000Z",
+      "lastUpdated": "2026-12-13T15:20:34.191Z",
       "indicatorsCount": 12
     },
     {
       "id": "07_military",
       "path": "datasets/07_military.json",
-      "sizeBytes": 63224,
-      "sha256": "138d4c16ee9d9e6965606c7c5ad890bd6dc130e2e5dad46dd5be6c1398876cd4",
+      "sizeBytes": 63233,
+      "sha256": "4307018e3a66fddcff1be0a5f74d47b762bfd54b00a81419a264092cb2c95808",
       "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-11-24T10:00:00.000Z",
+      "lastUpdated": "2026-12-13T15:20:37.558Z",
       "indicatorsCount": 12
     },
     {
@@ -110,27 +110,27 @@
       "id": "12_agriculture",
       "path": "datasets/12_agriculture.json",
       "sizeBytes": 95839,
-      "sha256": "414d85697a17d025d670debdb5ff9da171d331dfd0257e74c6d5d0f883abbc2f",
+      "sha256": "a835b9b8b0390aded22c5ae60c94664c3dcab7f55ec683fc8fee029b9cade9d2",
       "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-11-24T10:00:00.000Z",
+      "lastUpdated": "2026-12-13T15:20:42.358Z",
       "indicatorsCount": 14
     },
     {
       "id": "13_politics",
       "path": "datasets/13_politics.json",
-      "sizeBytes": 90279,
-      "sha256": "3deede67513ce14aeb5165821bff9f3f870a58c97058c9a365bc334b073b57f1",
+      "sizeBytes": 90285,
+      "sha256": "77ea56a8e3916ae9fd2902ce00ff5693f47f3116858c077766390b38da23de03",
       "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-11-24T10:00:00.000Z",
+      "lastUpdated": "2026-12-13T15:20:42.971Z",
       "indicatorsCount": 14
     },
     {
       "id": "14_infrastructure",
       "path": "datasets/14_infrastructure.json",
-      "sizeBytes": 72814,
-      "sha256": "13be7198b7c99c45f6c7f44ff3d584eb88920ba83ade0f912faea9de8d72430e",
+      "sizeBytes": 72969,
+      "sha256": "648dc03a5ca6746ab8ec8f83e6679891dfaf3af0b9c632c0cd0607c9724ddfb1",
       "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-11-24T10:00:00.000Z",
+      "lastUpdated": "2026-12-13T15:20:43.405Z",
       "indicatorsCount": 15
     },
     {
@@ -145,10 +145,10 @@
     {
       "id": "16_employment",
       "path": "datasets/16_employment.json",
-      "sizeBytes": 95306,
-      "sha256": "469284005b1c7cab957834763cf1bd0823ed58c1bd72204d5463f4db0dcef9f3",
+      "sizeBytes": 95308,
+      "sha256": "7155a1e1e2c8b394bdff7ef91259ae941984ee9da4e91d0ed54d00c2cc6cffe6",
       "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-11-24T10:00:00.000Z",
+      "lastUpdated": "2026-12-13T15:20:57.946Z",
       "indicatorsCount": 15
     },
     {

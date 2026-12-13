@@ -1,6 +1,6 @@
 {
   "categoryKey": "06_technology",
-  "updatedAt": "2026-11-24T10:00:00.000Z",
+  "updatedAt": "2026-12-13T15:20:34.191Z",
   "year": 2024,
   "source": "Official UN DESA / World Bank / IMF / WHO / UNESCO / WIPO / SIPRI / UNDP (Latest)",
   "indicatorsCount": 12,
@@ -8,7 +8,7 @@
   "countries": {
     "IND": {
       "internet_users_pct": 70,
-      "mobile_subscriptions": 79.353,
+      "mobile_subscriptions": 79.4,
       "fixed_broadband_per_100": 3.15,
       "cellular_5g_coverage": 82.15,
       "ai_readiness_index": 62.81,
@@ -16,67 +16,67 @@
       "e_government_index": 0.668,
       "tech_innovation_index": 38.3,
       "patent_applications": 105157,
-      "rnd_expenditure_gdp": 0.646,
-      "high_tech_exports_pct": 18.572
+      "rnd_expenditure_gdp": 0.65,
+      "high_tech_exports_pct": 18.6
     },
     "CHN": {
       "internet_users_pct": 91.6,
-      "mobile_subscriptions": 131.754,
-      "fixed_broadband_per_100": 47.193,
+      "mobile_subscriptions": 131.8,
+      "fixed_broadband_per_100": 47.19,
       "cellular_5g_coverage": 96,
       "ai_readiness_index": 72.01,
       "global_cybersecurity_idx": 91.727,
       "e_government_index": 0.872,
       "tech_innovation_index": 56.3,
       "patent_applications": 1828054,
-      "rnd_expenditure_gdp": 2.577,
+      "rnd_expenditure_gdp": 2.58,
       "robot_density": 470,
-      "high_tech_exports_pct": 26.278
+      "high_tech_exports_pct": 26.3
     },
     "USA": {
-      "internet_users_pct": 94.694,
-      "mobile_subscriptions": 113.19,
-      "fixed_broadband_per_100": 38.857,
+      "internet_users_pct": 94.69,
+      "mobile_subscriptions": 113.2,
+      "fixed_broadband_per_100": 38.86,
       "cellular_5g_coverage": 96,
       "ai_readiness_index": 87.03,
       "global_cybersecurity_idx": 99.856,
       "e_government_index": 0.919,
       "tech_innovation_index": 62.4,
       "patent_applications": 603194,
-      "rnd_expenditure_gdp": 3.447,
+      "rnd_expenditure_gdp": 3.45,
       "robot_density": 295,
-      "high_tech_exports_pct": 24.323
+      "high_tech_exports_pct": 24.3
     },
     "IDN": {
-      "internet_users_pct": 72.781,
-      "mobile_subscriptions": 122.515,
-      "fixed_broadband_per_100": 4.922,
+      "internet_users_pct": 72.78,
+      "mobile_subscriptions": 122.5,
+      "fixed_broadband_per_100": 4.92,
       "cellular_5g_coverage": 8.92,
       "ai_readiness_index": 65.85,
       "global_cybersecurity_idx": 100,
       "e_government_index": 0.799,
       "tech_innovation_index": 30.6,
       "patent_applications": 10902,
-      "rnd_expenditure_gdp": 0.281,
-      "high_tech_exports_pct": 8.711
+      "rnd_expenditure_gdp": 0.28,
+      "high_tech_exports_pct": 8.7
     },
     "PAK": {
-      "internet_users_pct": 57.253,
-      "mobile_subscriptions": 76.854,
-      "fixed_broadband_per_100": 1.466,
+      "internet_users_pct": 57.25,
+      "mobile_subscriptions": 76.9,
+      "fixed_broadband_per_100": 1.47,
       "cellular_5g_coverage": 0,
       "ai_readiness_index": 40.47,
       "global_cybersecurity_idx": 96.696,
       "e_government_index": 0.51,
       "tech_innovation_index": 22,
       "patent_applications": 979,
-      "rnd_expenditure_gdp": 0.164,
-      "high_tech_exports_pct": 2.438
+      "rnd_expenditure_gdp": 0.16,
+      "high_tech_exports_pct": 2.4
     },
     "NGA": {
-      "internet_users_pct": 41.211,
-      "mobile_subscriptions": 70.762,
-      "fixed_broadband_per_100": 0.079,
+      "internet_users_pct": 41.21,
+      "mobile_subscriptions": 70.8,
+      "fixed_broadband_per_100": 0.08,
       "cellular_5g_coverage": 13.28,
       "ai_readiness_index": 43.33,
       "global_cybersecurity_idx": 82.402,
@@ -84,25 +84,25 @@
       "tech_innovation_index": 17.1,
       "patent_applications": 1008,
       "rnd_expenditure_gdp": 0.284,
-      "high_tech_exports_pct": 2.712
+      "high_tech_exports_pct": 2.7
     },
     "BRA": {
-      "internet_users_pct": 84.463,
-      "mobile_subscriptions": 101.927,
-      "fixed_broadband_per_100": 24.079,
+      "internet_users_pct": 84.46,
+      "mobile_subscriptions": 101.9,
+      "fixed_broadband_per_100": 24.08,
       "cellular_5g_coverage": 62.98,
       "ai_readiness_index": 65.89,
       "global_cybersecurity_idx": 96.545,
       "e_government_index": 0.84,
       "tech_innovation_index": 32.7,
       "patent_applications": 25597,
-      "rnd_expenditure_gdp": 1.194,
-      "high_tech_exports_pct": 11.11
+      "rnd_expenditure_gdp": 1.19,
+      "high_tech_exports_pct": 11.1
     },
     "BGD": {
-      "internet_users_pct": 53.422,
-      "mobile_subscriptions": 108.077,
-      "fixed_broadband_per_100": 8.089,
+      "internet_users_pct": 53.42,
+      "mobile_subscriptions": 108.1,
+      "fixed_broadband_per_100": 8.09,
       "cellular_5g_coverage": 0,
       "ai_readiness_index": 47.12,
       "global_cybersecurity_idx": 96.963,
@@ -112,88 +112,88 @@
       "high_tech_exports_pct": 0.539
     },
     "RUS": {
-      "internet_users_pct": 94.365,
-      "mobile_subscriptions": 186.104,
-      "fixed_broadband_per_100": 27.133,
+      "internet_users_pct": 94.36,
+      "mobile_subscriptions": 186.1,
+      "fixed_broadband_per_100": 27.13,
       "cellular_5g_coverage": 0,
       "ai_readiness_index": 64.72,
       "global_cybersecurity_idx": 92.124,
       "e_government_index": 0.853,
       "tech_innovation_index": 29.7,
       "patent_applications": 26698,
-      "rnd_expenditure_gdp": 0.937,
-      "high_tech_exports_pct": 9.73
+      "rnd_expenditure_gdp": 0.94,
+      "high_tech_exports_pct": 9.7
     },
     "ETH": {
-      "internet_users_pct": 21.941,
-      "mobile_subscriptions": 65.083,
-      "fixed_broadband_per_100": 0.594,
+      "internet_users_pct": 21.94,
+      "mobile_subscriptions": 65.1,
+      "fixed_broadband_per_100": 0.59,
       "cellular_5g_coverage": 0.02,
       "ai_readiness_index": 38.34,
       "global_cybersecurity_idx": 76.507,
       "e_government_index": 0.311,
       "tech_innovation_index": 12.3,
       "patent_applications": 100,
-      "high_tech_exports_pct": 3.751
+      "high_tech_exports_pct": 3.8
     },
     "MEX": {
-      "internet_users_pct": 83.122,
-      "mobile_subscriptions": 116.487,
-      "fixed_broadband_per_100": 21.737,
+      "internet_users_pct": 83.12,
+      "mobile_subscriptions": 116.5,
+      "fixed_broadband_per_100": 21.74,
       "cellular_5g_coverage": 45.76,
       "ai_readiness_index": 53.29,
       "global_cybersecurity_idx": 85.762,
       "e_government_index": 0.785,
       "tech_innovation_index": 30.4,
       "patent_applications": 16189,
-      "rnd_expenditure_gdp": 0.254,
+      "rnd_expenditure_gdp": 0.25,
       "robot_density": 62,
-      "high_tech_exports_pct": 19.304
+      "high_tech_exports_pct": 19.3
     },
     "JPN": {
-      "internet_users_pct": 85.542,
-      "mobile_subscriptions": 178.432,
-      "fixed_broadband_per_100": 38.631,
+      "internet_users_pct": 85.54,
+      "mobile_subscriptions": 178.4,
+      "fixed_broadband_per_100": 38.63,
       "cellular_5g_coverage": 96.6,
       "ai_readiness_index": 75.75,
       "global_cybersecurity_idx": 97.573,
       "e_government_index": 0.935,
       "tech_innovation_index": 54.1,
       "patent_applications": 306855,
-      "rnd_expenditure_gdp": 3.441,
+      "rnd_expenditure_gdp": 3.44,
       "robot_density": 419,
-      "high_tech_exports_pct": 17.555
+      "high_tech_exports_pct": 17.6
     },
     "PHL": {
-      "internet_users_pct": 67.263,
-      "mobile_subscriptions": 115.299,
-      "fixed_broadband_per_100": 7.139,
+      "internet_users_pct": 67.26,
+      "mobile_subscriptions": 115.3,
+      "fixed_broadband_per_100": 7.14,
       "cellular_5g_coverage": 72.41,
       "ai_readiness_index": 58.51,
       "global_cybersecurity_idx": 93.484,
       "e_government_index": 0.762,
       "tech_innovation_index": 31.1,
       "patent_applications": 4571,
-      "rnd_expenditure_gdp": 0.276,
-      "high_tech_exports_pct": 60.397
+      "rnd_expenditure_gdp": 0.28,
+      "high_tech_exports_pct": 60.4
     },
     "EGY": {
-      "internet_users_pct": 74.648,
-      "mobile_subscriptions": 97.13,
-      "fixed_broadband_per_100": 11.687,
+      "internet_users_pct": 74.65,
+      "mobile_subscriptions": 97.1,
+      "fixed_broadband_per_100": 11.69,
       "cellular_5g_coverage": 0,
       "ai_readiness_index": 55.63,
       "global_cybersecurity_idx": 100,
       "e_government_index": 0.67,
       "tech_innovation_index": 23.7,
       "patent_applications": 1835,
-      "rnd_expenditure_gdp": 1.018,
-      "high_tech_exports_pct": 3.813
+      "rnd_expenditure_gdp": 1.02,
+      "high_tech_exports_pct": 3.8
     },
     "COD": {
-      "internet_users_pct": 19.674,
-      "mobile_subscriptions": 58.532,
-      "fixed_broadband_per_100": 0.032,
+      "internet_users_pct": 19.67,
+      "mobile_subscriptions": 58.5,
+      "fixed_broadband_per_100": 0.03,
       "cellular_5g_coverage": 0,
       "ai_readiness_index": 22.1,
       "global_cybersecurity_idx": 56.753,
@@ -203,20 +203,20 @@
     },
     "VNM": {
       "internet_users_pct": 84.15,
-      "mobile_subscriptions": 127.606,
-      "fixed_broadband_per_100": 23.711,
+      "mobile_subscriptions": 127.6,
+      "fixed_broadband_per_100": 23.71,
       "cellular_5g_coverage": 25.5,
       "ai_readiness_index": 61.42,
       "global_cybersecurity_idx": 99.741,
       "e_government_index": 0.771,
       "tech_innovation_index": 36.2,
       "patent_applications": 9904,
-      "rnd_expenditure_gdp": 0.415,
-      "high_tech_exports_pct": 44.257
+      "rnd_expenditure_gdp": 0.41,
+      "high_tech_exports_pct": 44.3
     },
     "IRN": {
       "internet_users_pct": 85.34,
-      "mobile_subscriptions": 174.066,
+      "mobile_subscriptions": 174.1,
       "fixed_broadband_per_100": 12.06,
       "cellular_5g_coverage": 8.2,
       "ai_readiness_index": 43.88,
@@ -224,35 +224,35 @@
       "e_government_index": 0.656,
       "tech_innovation_index": 28.9,
       "patent_applications": 8657,
-      "rnd_expenditure_gdp": 0.727,
-      "high_tech_exports_pct": 0.814
+      "rnd_expenditure_gdp": 0.73,
+      "high_tech_exports_pct": 0.8
     },
     "TUR": {
       "internet_users_pct": 89.77,
-      "mobile_subscriptions": 107.827,
-      "fixed_broadband_per_100": 23.432,
+      "mobile_subscriptions": 107.8,
+      "fixed_broadband_per_100": 23.43,
       "cellular_5g_coverage": 0,
       "ai_readiness_index": 60.63,
       "global_cybersecurity_idx": 100,
       "e_government_index": 0.891,
       "tech_innovation_index": 39,
       "patent_applications": 10351,
-      "rnd_expenditure_gdp": 1.422,
-      "high_tech_exports_pct": 5.138
+      "rnd_expenditure_gdp": 1.42,
+      "high_tech_exports_pct": 5.1
     },
     "DEU": {
       "internet_users_pct": 93.5,
-      "mobile_subscriptions": 129.151,
-      "fixed_broadband_per_100": 45.607,
+      "mobile_subscriptions": 129.2,
+      "fixed_broadband_per_100": 45.61,
       "cellular_5g_coverage": 98,
       "ai_readiness_index": 76.9,
       "global_cybersecurity_idx": 97.854,
       "e_government_index": 0.938,
       "tech_innovation_index": 58.1,
       "patent_applications": 59262,
-      "rnd_expenditure_gdp": 3.154,
+      "rnd_expenditure_gdp": 3.15,
       "robot_density": 429,
-      "high_tech_exports_pct": 17.977
+      "high_tech_exports_pct": 18
     },
     "THA": {
       "internet_users_pct": 90.867,
@@ -268,18 +268,18 @@
       "high_tech_exports_pct": 28.332
     },
     "GBR": {
-      "internet_users_pct": 95.472,
-      "mobile_subscriptions": 121.643,
-      "fixed_broadband_per_100": 42.165,
+      "internet_users_pct": 95.47,
+      "mobile_subscriptions": 121.6,
+      "fixed_broadband_per_100": 42.16,
       "cellular_5g_coverage": 85,
       "ai_readiness_index": 78.88,
       "global_cybersecurity_idx": 100,
       "e_government_index": 0.958,
       "tech_innovation_index": 61,
       "patent_applications": 18952,
-      "rnd_expenditure_gdp": 2.676,
+      "rnd_expenditure_gdp": 2.68,
       "robot_density": 119,
-      "high_tech_exports_pct": 29.233
+      "high_tech_exports_pct": 29.2
     },
     "TZA": {
       "internet_users_pct": 31.162,
@@ -294,58 +294,58 @@
       "high_tech_exports_pct": 3.006
     },
     "FRA": {
-      "internet_users_pct": 88.654,
-      "mobile_subscriptions": 116.688,
-      "fixed_broadband_per_100": 48.925,
+      "internet_users_pct": 88.65,
+      "mobile_subscriptions": 116.7,
+      "fixed_broadband_per_100": 48.93,
       "cellular_5g_coverage": 93,
       "ai_readiness_index": 79.36,
       "global_cybersecurity_idx": 98.978,
       "e_government_index": 0.874,
       "tech_innovation_index": 55.4,
       "patent_applications": 14129,
-      "rnd_expenditure_gdp": 2.178,
+      "rnd_expenditure_gdp": 2.18,
       "robot_density": 186,
-      "high_tech_exports_pct": 23.137
+      "high_tech_exports_pct": 23.1
     },
     "ZAF": {
-      "internet_users_pct": 78.358,
-      "mobile_subscriptions": 179.336,
-      "fixed_broadband_per_100": 5.348,
+      "internet_users_pct": 78.36,
+      "mobile_subscriptions": 179.3,
+      "fixed_broadband_per_100": 5.35,
       "cellular_5g_coverage": 50.5,
       "ai_readiness_index": 52.91,
       "global_cybersecurity_idx": 86.246,
       "e_government_index": 0.862,
       "tech_innovation_index": 28.3,
       "patent_applications": 8899,
-      "rnd_expenditure_gdp": 0.615,
-      "high_tech_exports_pct": 5.709
+      "rnd_expenditure_gdp": 0.61,
+      "high_tech_exports_pct": 5.7
     },
     "ITA": {
-      "internet_users_pct": 89.221,
-      "mobile_subscriptions": 132.575,
-      "fixed_broadband_per_100": 31.781,
+      "internet_users_pct": 89.22,
+      "mobile_subscriptions": 132.6,
+      "fixed_broadband_per_100": 31.78,
       "cellular_5g_coverage": 90,
       "ai_readiness_index": 71.22,
       "global_cybersecurity_idx": 100,
       "e_government_index": 0.836,
       "tech_innovation_index": 45.3,
       "patent_applications": 10308,
-      "rnd_expenditure_gdp": 1.379,
+      "rnd_expenditure_gdp": 1.38,
       "robot_density": 228,
-      "high_tech_exports_pct": 11.891
+      "high_tech_exports_pct": 11.9
     },
     "KEN": {
-      "internet_users_pct": 34.976,
-      "mobile_subscriptions": 126.478,
-      "fixed_broadband_per_100": 3.044,
+      "internet_users_pct": 34.98,
+      "mobile_subscriptions": 126.5,
+      "fixed_broadband_per_100": 3.04,
       "cellular_5g_coverage": 14,
       "ai_readiness_index": 43.56,
       "global_cybersecurity_idx": 98.592,
       "e_government_index": 0.631,
       "tech_innovation_index": 21,
       "patent_applications": 434,
-      "rnd_expenditure_gdp": 0.811,
-      "high_tech_exports_pct": 3.15
+      "rnd_expenditure_gdp": 0.81,
+      "high_tech_exports_pct": 3.2
     },
     "MMR": {
       "internet_users_pct": 45.448,
@@ -373,18 +373,18 @@
       "high_tech_exports_pct": 9.028
     },
     "KOR": {
-      "internet_users_pct": 97.896,
-      "mobile_subscriptions": 172.52,
-      "fixed_broadband_per_100": 47.801,
+      "internet_users_pct": 97.9,
+      "mobile_subscriptions": 172.5,
+      "fixed_broadband_per_100": 47.8,
       "cellular_5g_coverage": 94,
       "ai_readiness_index": 79.98,
       "global_cybersecurity_idx": 100,
       "e_government_index": 0.968,
       "tech_innovation_index": 60.9,
       "patent_applications": 246245,
-      "rnd_expenditure_gdp": 4.944,
+      "rnd_expenditure_gdp": 4.94,
       "robot_density": 1012,
-      "high_tech_exports_pct": 36.258
+      "high_tech_exports_pct": 36.3
     },
     "UGA": {
       "internet_users_pct": 8.95,
@@ -411,30 +411,30 @@
       "high_tech_exports_pct": 2.202
     },
     "ESP": {
-      "internet_users_pct": 95.757,
-      "mobile_subscriptions": 130.261,
-      "fixed_broadband_per_100": 39.234,
+      "internet_users_pct": 95.76,
+      "mobile_subscriptions": 130.3,
+      "fixed_broadband_per_100": 39.23,
       "cellular_5g_coverage": 85.4,
       "ai_readiness_index": 69.25,
       "global_cybersecurity_idx": 99.741,
       "e_government_index": 0.921,
       "tech_innovation_index": 44.9,
       "patent_applications": 1294,
-      "rnd_expenditure_gdp": 1.494,
+      "rnd_expenditure_gdp": 1.49,
       "robot_density": 173,
-      "high_tech_exports_pct": 9.284
+      "high_tech_exports_pct": 9.3
     },
     "ARG": {
-      "internet_users_pct": 89.667,
-      "mobile_subscriptions": 140.235,
-      "fixed_broadband_per_100": 26.098,
+      "internet_users_pct": 89.67,
+      "mobile_subscriptions": 140.2,
+      "fixed_broadband_per_100": 26.1,
       "ai_readiness_index": 56.4,
       "global_cybersecurity_idx": 51.525,
       "e_government_index": 0.857,
       "tech_innovation_index": 26.4,
       "patent_applications": 3591,
-      "rnd_expenditure_gdp": 0.601,
-      "high_tech_exports_pct": 3.85
+      "rnd_expenditure_gdp": 0.6,
+      "high_tech_exports_pct": 3.9
     },
     "DZA": {
       "internet_users_pct": 77.418,
@@ -471,31 +471,31 @@
       "high_tech_exports_pct": 0
     },
     "POL": {
-      "internet_users_pct": 88.585,
-      "mobile_subscriptions": 138.016,
-      "fixed_broadband_per_100": 25.361,
+      "internet_users_pct": 88.58,
+      "mobile_subscriptions": 138,
+      "fixed_broadband_per_100": 25.36,
       "cellular_5g_coverage": 91,
       "ai_readiness_index": 67.51,
       "global_cybersecurity_idx": 93.537,
       "e_government_index": 0.865,
       "tech_innovation_index": 37,
       "patent_applications": 3453,
-      "rnd_expenditure_gdp": 1.555,
-      "high_tech_exports_pct": 13.51
+      "rnd_expenditure_gdp": 1.56,
+      "high_tech_exports_pct": 13.5
     },
     "CAN": {
-      "internet_users_pct": 94.353,
-      "mobile_subscriptions": 94.106,
-      "fixed_broadband_per_100": 42.524,
+      "internet_users_pct": 94.35,
+      "mobile_subscriptions": 94.1,
+      "fixed_broadband_per_100": 42.52,
       "cellular_5g_coverage": 94.3,
       "ai_readiness_index": 78.18,
       "global_cybersecurity_idx": 93.178,
       "e_government_index": 0.845,
       "tech_innovation_index": 52.9,
       "patent_applications": 35374,
-      "rnd_expenditure_gdp": 1.791,
+      "rnd_expenditure_gdp": 1.79,
       "robot_density": 205,
-      "high_tech_exports_pct": 16.137
+      "high_tech_exports_pct": 16.1
     },
     "MAR": {
       "internet_users_pct": 91.2,
@@ -511,16 +511,16 @@
     },
     "SAU": {
       "internet_users_pct": 100,
-      "mobile_subscriptions": 159.541,
-      "fixed_broadband_per_100": 44.071,
+      "mobile_subscriptions": 159.5,
+      "fixed_broadband_per_100": 44.07,
       "cellular_5g_coverage": 84,
       "ai_readiness_index": 72.36,
       "global_cybersecurity_idx": 100,
       "e_government_index": 0.96,
       "tech_innovation_index": 33.9,
       "patent_applications": 8029,
-      "rnd_expenditure_gdp": 0.635,
-      "high_tech_exports_pct": 0.544
+      "rnd_expenditure_gdp": 0.64,
+      "high_tech_exports_pct": 0.5
     },
     "UKR": {
       "internet_users_pct": 82.475,
@@ -689,17 +689,17 @@
       "high_tech_exports_pct": 8.618
     },
     "AUS": {
-      "internet_users_pct": 96.131,
-      "mobile_subscriptions": 112.581,
-      "fixed_broadband_per_100": 36.479,
+      "internet_users_pct": 96.13,
+      "mobile_subscriptions": 112.6,
+      "fixed_broadband_per_100": 36.48,
       "cellular_5g_coverage": 89,
       "ai_readiness_index": 76.45,
       "global_cybersecurity_idx": 96.243,
       "e_government_index": 0.958,
       "tech_innovation_index": 48.1,
       "patent_applications": 30487,
-      "rnd_expenditure_gdp": 1.858,
-      "high_tech_exports_pct": 25.159
+      "rnd_expenditure_gdp": 1.86,
+      "high_tech_exports_pct": 25.2
     },
     "PRK": {
       "internet_users_pct": 0,
@@ -831,18 +831,18 @@
       "high_tech_exports_pct": 3.044
     },
     "NLD": {
-      "internet_users_pct": 97.007,
-      "mobile_subscriptions": 128.539,
-      "fixed_broadband_per_100": 42.978,
+      "internet_users_pct": 97.01,
+      "mobile_subscriptions": 128.5,
+      "fixed_broadband_per_100": 42.98,
       "cellular_5g_coverage": 99,
       "ai_readiness_index": 77.23,
       "global_cybersecurity_idx": 99.218,
       "e_government_index": 0.954,
       "tech_innovation_index": 58.8,
       "patent_applications": 3047,
-      "rnd_expenditure_gdp": 2.267,
+      "rnd_expenditure_gdp": 2.27,
       "robot_density": 245,
-      "high_tech_exports_pct": 23.468
+      "high_tech_exports_pct": 23.5
     },
     "GTM": {
       "internet_users_pct": 60.221,
@@ -1022,9 +1022,9 @@
       "e_government_index": 0.119
     },
     "SWE": {
-      "internet_users_pct": 95.766,
-      "mobile_subscriptions": 140.687,
-      "fixed_broadband_per_100": 40.616,
+      "internet_users_pct": 95.77,
+      "mobile_subscriptions": 140.7,
+      "fixed_broadband_per_100": 40.62,
       "cellular_5g_coverage": 98.2,
       "ai_readiness_index": 75.4,
       "global_cybersecurity_idx": 99.313,
@@ -1033,7 +1033,7 @@
       "patent_applications": 2147,
       "rnd_expenditure_gdp": 3.6,
       "robot_density": 347,
-      "high_tech_exports_pct": 17.652
+      "high_tech_exports_pct": 17.7
     },
     "HND": {
       "internet_users_pct": 58.623,
@@ -1139,7 +1139,7 @@
     },
     "ARE": {
       "internet_users_pct": 100,
-      "mobile_subscriptions": 203.206,
+      "mobile_subscriptions": 203.2,
       "fixed_broadband_per_100": 40.84,
       "cellular_5g_coverage": 99.46,
       "ai_readiness_index": 75.66,
@@ -1147,8 +1147,8 @@
       "e_government_index": 0.953,
       "tech_innovation_index": 42.8,
       "patent_applications": 3598,
-      "rnd_expenditure_gdp": 1.495,
-      "high_tech_exports_pct": 8.96
+      "rnd_expenditure_gdp": 1.49,
+      "high_tech_exports_pct": 9
     },
     "BLR": {
       "internet_users_pct": 94.262,
@@ -1164,17 +1164,17 @@
       "high_tech_exports_pct": 6.016
     },
     "ISR": {
-      "internet_users_pct": 88.182,
-      "mobile_subscriptions": 177.393,
-      "fixed_broadband_per_100": 29.184,
+      "internet_users_pct": 88.18,
+      "mobile_subscriptions": 177.4,
+      "fixed_broadband_per_100": 29.18,
       "cellular_5g_coverage": 30,
       "ai_readiness_index": 74.52,
       "global_cybersecurity_idx": 93.758,
       "e_government_index": 0.901,
       "tech_innovation_index": 52.7,
       "patent_applications": 8262,
-      "rnd_expenditure_gdp": 6.346,
-      "high_tech_exports_pct": 37.234
+      "rnd_expenditure_gdp": 6.35,
+      "high_tech_exports_pct": 37.2
     },
     "TGO": {
       "internet_users_pct": 39.483,
@@ -1202,8 +1202,8 @@
       "high_tech_exports_pct": 18.453
     },
     "CHE": {
-      "internet_users_pct": 97.321,
-      "mobile_subscriptions": 129.471,
+      "internet_users_pct": 97.32,
+      "mobile_subscriptions": 129.5,
       "fixed_broadband_per_100": 47.02,
       "cellular_5g_coverage": 100,
       "ai_readiness_index": 69.42,
@@ -1211,9 +1211,9 @@
       "e_government_index": 0.9,
       "tech_innovation_index": 67.5,
       "patent_applications": 1462,
-      "rnd_expenditure_gdp": 3.222,
+      "rnd_expenditure_gdp": 3.22,
       "robot_density": 270,
-      "high_tech_exports_pct": 29.624
+      "high_tech_exports_pct": 29.6
     },
     "SLE": {
       "internet_users_pct": 25.105,
@@ -1355,18 +1355,18 @@
       "high_tech_exports_pct": 3.16
     },
     "SGP": {
-      "internet_users_pct": 94.378,
-      "mobile_subscriptions": 170.783,
-      "fixed_broadband_per_100": 27.814,
+      "internet_users_pct": 94.38,
+      "mobile_subscriptions": 170.8,
+      "fixed_broadband_per_100": 27.81,
       "cellular_5g_coverage": 95,
       "ai_readiness_index": 84.25,
       "global_cybersecurity_idx": 99.856,
       "e_government_index": 0.969,
       "tech_innovation_index": 61.2,
       "patent_applications": 13421,
-      "rnd_expenditure_gdp": 1.808,
+      "rnd_expenditure_gdp": 1.81,
       "robot_density": 770,
-      "high_tech_exports_pct": 59.43
+      "high_tech_exports_pct": 59.4
     },
     "DNK": {
       "internet_users_pct": 99.769,
@@ -1421,16 +1421,16 @@
     },
     "NOR": {
       "internet_users_pct": 99,
-      "mobile_subscriptions": 109.349,
-      "fixed_broadband_per_100": 45.163,
+      "mobile_subscriptions": 109.3,
+      "fixed_broadband_per_100": 45.16,
       "cellular_5g_coverage": 99.7,
       "ai_readiness_index": 76.12,
       "global_cybersecurity_idx": 97.018,
       "e_government_index": 0.932,
       "tech_innovation_index": 49.1,
       "patent_applications": 1271,
-      "rnd_expenditure_gdp": 1.851,
-      "high_tech_exports_pct": 25.387
+      "rnd_expenditure_gdp": 1.85,
+      "high_tech_exports_pct": 25.4
     },
     "LBR": {
       "internet_users_pct": 32.234,
@@ -1453,17 +1453,17 @@
       "high_tech_exports_pct": 1.843
     },
     "NZL": {
-      "internet_users_pct": 93.519,
-      "mobile_subscriptions": 130.093,
-      "fixed_broadband_per_100": 38.048,
+      "internet_users_pct": 93.52,
+      "mobile_subscriptions": 130.1,
+      "fixed_broadband_per_100": 38.05,
       "cellular_5g_coverage": 40.44,
       "ai_readiness_index": 63.98,
       "global_cybersecurity_idx": 82.62,
       "e_government_index": 0.927,
       "tech_innovation_index": 45.9,
       "patent_applications": 5962,
-      "rnd_expenditure_gdp": 1.548,
-      "high_tech_exports_pct": 12.967
+      "rnd_expenditure_gdp": 1.55,
+      "high_tech_exports_pct": 13
     },
     "CRI": {
       "internet_users_pct": 87.17,
@@ -1479,17 +1479,17 @@
       "high_tech_exports_pct": 22.859
     },
     "IRL": {
-      "internet_users_pct": 97.188,
-      "mobile_subscriptions": 112.639,
-      "fixed_broadband_per_100": 32.302,
+      "internet_users_pct": 97.19,
+      "mobile_subscriptions": 112.6,
+      "fixed_broadband_per_100": 32.3,
       "cellular_5g_coverage": 86,
       "ai_readiness_index": 73.18,
       "global_cybersecurity_idx": 90.888,
       "e_government_index": 0.914,
       "tech_innovation_index": 50,
       "patent_applications": 132,
-      "rnd_expenditure_gdp": 1.588,
-      "high_tech_exports_pct": 53.518
+      "rnd_expenditure_gdp": 1.59,
+      "high_tech_exports_pct": 53.5
     },
     "MRT": {
       "internet_users_pct": 45.779,

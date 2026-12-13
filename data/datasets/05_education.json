@@ -1,181 +1,181 @@
 {
   "categoryKey": "05_education",
-  "updatedAt": "2026-11-24T10:00:00.000Z",
+  "updatedAt": "2026-12-13T15:20:32.349Z",
   "year": 2024,
   "source": "Official UN DESA / World Bank / IMF / WHO / UNESCO / WIPO / SIPRI / UNDP (Latest)",
   "indicatorsCount": 12,
   "countriesCount": 198,
   "countries": {
     "IND": {
-      "literacy_rate": 78.163,
-      "primary_completion_rate": 90.256,
+      "literacy_rate": 78.16,
+      "primary_completion_rate": 90.26,
       "secondary_enrollment_net": 61.631,
-      "tertiary_enrollment": 34.447,
-      "education_expenditure": 4.099,
-      "pupil_teacher_ratio_prim": 32.75,
+      "tertiary_enrollment": 34.45,
+      "education_expenditure": 4.1,
+      "pupil_teacher_ratio_prim": 32.7,
       "gender_parity_index_sec": 0.97,
       "school_electricity_pct": 91.485,
       "vocational_share_pct": 1.324,
       "graduates_science_pct": 27.086,
-      "out_of_school_rate": 0.119
+      "out_of_school_rate": 0.12
     },
     "CHN": {
       "literacy_rate": 96.74,
-      "tertiary_enrollment": 76.876,
-      "education_expenditure": 3.897,
-      "pupil_teacher_ratio_prim": 16.427,
+      "tertiary_enrollment": 76.88,
+      "education_expenditure": 3.9,
+      "pupil_teacher_ratio_prim": 16.4,
       "school_electricity_pct": 99.109,
       "vocational_share_pct": 18.066
     },
     "USA": {
-      "primary_completion_rate": 95.744,
+      "primary_completion_rate": 95.74,
       "secondary_enrollment_net": 92.45,
-      "tertiary_enrollment": 79.362,
+      "tertiary_enrollment": 79.36,
       "education_expenditure": 5.42,
-      "pupil_teacher_ratio_prim": 14.199,
+      "pupil_teacher_ratio_prim": 14.2,
       "gender_parity_index_sec": 0.979,
       "school_electricity_pct": 100,
       "pisa_reading_score": 504,
       "graduates_science_pct": 22.353,
-      "out_of_school_rate": 3.982
+      "out_of_school_rate": 3.98
     },
     "IDN": {
       "literacy_rate": 96,
-      "primary_completion_rate": 99.952,
-      "secondary_enrollment_net": 78.731,
-      "tertiary_enrollment": 44.881,
-      "education_expenditure": 1.275,
-      "pupil_teacher_ratio_prim": 17.035,
+      "primary_completion_rate": 99.95,
+      "secondary_enrollment_net": 78.73,
+      "tertiary_enrollment": 44.88,
+      "education_expenditure": 1.28,
+      "pupil_teacher_ratio_prim": 17,
       "gender_parity_index_sec": 1.025,
       "school_electricity_pct": 98.353,
       "pisa_reading_score": 359,
       "vocational_share_pct": 19.7,
       "graduates_science_pct": 19.419,
-      "out_of_school_rate": 0.877
+      "out_of_school_rate": 0.88
     },
     "PAK": {
       "literacy_rate": 58.86,
-      "primary_completion_rate": 74.135,
+      "primary_completion_rate": 74.14,
       "secondary_enrollment_net": 37.4,
-      "tertiary_enrollment": 10.856,
-      "education_expenditure": 1.947,
-      "pupil_teacher_ratio_prim": 44.077,
+      "tertiary_enrollment": 10.86,
+      "education_expenditure": 1.95,
+      "pupil_teacher_ratio_prim": 44.1,
       "gender_parity_index_sec": 0.868,
       "school_electricity_pct": 64.366,
       "vocational_share_pct": 3.221,
-      "out_of_school_rate": 17.932
+      "out_of_school_rate": 17.93
     },
     "NGA": {
       "literacy_rate": 70.41,
-      "education_expenditure": 0.319,
+      "education_expenditure": 0.32,
       "pupil_teacher_ratio_prim": 37.553,
       "gender_parity_index_sec": 0.952,
-      "out_of_school_rate": 24.319
+      "out_of_school_rate": 24.32
     },
     "BRA": {
       "literacy_rate": 94.74,
-      "secondary_enrollment_net": 81.729,
-      "tertiary_enrollment": 69.732,
-      "education_expenditure": 5.619,
-      "pupil_teacher_ratio_prim": 20.223,
+      "secondary_enrollment_net": 81.73,
+      "tertiary_enrollment": 69.73,
+      "education_expenditure": 5.62,
+      "pupil_teacher_ratio_prim": 20.2,
       "gender_parity_index_sec": 1.046,
       "school_electricity_pct": 97.928,
       "pisa_reading_score": 410,
       "vocational_share_pct": 4.41,
       "graduates_science_pct": 17.471,
-      "out_of_school_rate": 2.187
+      "out_of_school_rate": 2.19
     },
     "BGD": {
       "literacy_rate": 79,
-      "primary_completion_rate": 94.302,
+      "primary_completion_rate": 94.3,
       "secondary_enrollment_net": 66.55,
       "tertiary_enrollment": 23.73,
-      "education_expenditure": 2.034,
-      "pupil_teacher_ratio_prim": 30.055,
+      "education_expenditure": 2.03,
+      "pupil_teacher_ratio_prim": 30.1,
       "gender_parity_index_sec": 1.244,
       "school_electricity_pct": 95.3,
       "vocational_share_pct": 4.018,
       "graduates_science_pct": 11.146,
-      "out_of_school_rate": 5.862
+      "out_of_school_rate": 5.86
     },
     "RUS": {
       "literacy_rate": 99.93,
       "primary_completion_rate": 100.024,
-      "secondary_enrollment_net": 90.679,
-      "tertiary_enrollment": 60.389,
-      "education_expenditure": 4.165,
-      "pupil_teacher_ratio_prim": 21.259,
+      "secondary_enrollment_net": 90.68,
+      "tertiary_enrollment": 60.39,
+      "education_expenditure": 4.16,
+      "pupil_teacher_ratio_prim": 21.3,
       "gender_parity_index_sec": 0.973,
       "vocational_share_pct": 14.298,
       "graduates_science_pct": 31.363,
-      "out_of_school_rate": 4.935
+      "out_of_school_rate": 4.94
     },
     "ETH": {
       "literacy_rate": 60.46,
-      "primary_completion_rate": 54.443,
-      "secondary_enrollment_net": 30.814,
-      "education_expenditure": 2.298,
+      "primary_completion_rate": 54.44,
+      "secondary_enrollment_net": 30.81,
+      "education_expenditure": 2.3,
       "pupil_teacher_ratio_prim": 55.069,
       "gender_parity_index_sec": 0.962,
       "school_electricity_pct": 27.427,
       "vocational_share_pct": 7.003,
-      "out_of_school_rate": 22.455
+      "out_of_school_rate": 22.46
     },
     "MEX": {
       "literacy_rate": 95.55,
-      "primary_completion_rate": 102.284,
-      "secondary_enrollment_net": 81.156,
-      "tertiary_enrollment": 48.203,
+      "primary_completion_rate": 102.28,
+      "secondary_enrollment_net": 81.16,
+      "tertiary_enrollment": 48.2,
       "education_expenditure": 4.06,
-      "pupil_teacher_ratio_prim": 26.552,
+      "pupil_teacher_ratio_prim": 26.6,
       "gender_parity_index_sec": 1.102,
       "school_electricity_pct": 95.608,
       "pisa_reading_score": 415,
       "vocational_share_pct": 27.671,
       "graduates_science_pct": 23.773,
-      "out_of_school_rate": 0.363
+      "out_of_school_rate": 0.36
     },
     "JPN": {
-      "tertiary_enrollment": 64.491,
-      "education_expenditure": 3.337,
-      "pupil_teacher_ratio_prim": 15.661,
+      "tertiary_enrollment": 64.49,
+      "education_expenditure": 3.34,
+      "pupil_teacher_ratio_prim": 15.7,
       "gender_parity_index_sec": 1.004,
       "pisa_reading_score": 516,
       "vocational_share_pct": 11.444,
-      "out_of_school_rate": 0.068
+      "out_of_school_rate": 0.07
     },
     "PHL": {
       "literacy_rate": 98.47,
-      "primary_completion_rate": 91.449,
-      "secondary_enrollment_net": 65.559,
-      "tertiary_enrollment": 47.413,
-      "education_expenditure": 3.969,
-      "pupil_teacher_ratio_prim": 29.084,
+      "primary_completion_rate": 91.45,
+      "secondary_enrollment_net": 65.56,
+      "tertiary_enrollment": 47.41,
+      "education_expenditure": 3.97,
+      "pupil_teacher_ratio_prim": 29.1,
       "gender_parity_index_sec": 1.077,
       "school_electricity_pct": 98.637,
       "pisa_reading_score": 347,
       "vocational_share_pct": 9.713,
       "graduates_science_pct": 21.026,
-      "out_of_school_rate": 11.635
+      "out_of_school_rate": 11.64
     },
     "EGY": {
-      "literacy_rate": 79.453,
+      "literacy_rate": 79.45,
       "primary_completion_rate": 98.21,
-      "secondary_enrollment_net": 82.776,
+      "secondary_enrollment_net": 82.78,
       "tertiary_enrollment": 38.04,
-      "pupil_teacher_ratio_prim": 23.679,
+      "pupil_teacher_ratio_prim": 23.7,
       "gender_parity_index_sec": 0.99,
       "school_electricity_pct": 100,
       "vocational_share_pct": 22.019,
       "graduates_science_pct": 14.124,
-      "out_of_school_rate": 3.514
+      "out_of_school_rate": 3.51
     },
     "COD": {
       "literacy_rate": 68.5,
-      "primary_completion_rate": 75.708,
+      "primary_completion_rate": 75.71,
       "tertiary_enrollment": 6.38,
-      "education_expenditure": 2.845,
-      "pupil_teacher_ratio_prim": 33.198,
+      "education_expenditure": 2.84,
+      "pupil_teacher_ratio_prim": 33.2,
       "gender_parity_index_sec": 0.64,
       "school_electricity_pct": 9.954,
       "vocational_share_pct": 18.856,
@@ -183,54 +183,54 @@
     },
     "VNM": {
       "literacy_rate": 96.13,
-      "primary_completion_rate": 100.588,
-      "tertiary_enrollment": 37.592,
-      "education_expenditure": 2.887,
-      "pupil_teacher_ratio_prim": 20.277,
+      "primary_completion_rate": 100.59,
+      "tertiary_enrollment": 37.59,
+      "education_expenditure": 2.89,
+      "pupil_teacher_ratio_prim": 20.3,
       "school_electricity_pct": 96.6,
       "pisa_reading_score": 462,
       "graduates_science_pct": 22.675,
-      "out_of_school_rate": 1.732
+      "out_of_school_rate": 1.73
     },
     "IRN": {
-      "literacy_rate": 88.917,
-      "primary_completion_rate": 97.437,
-      "secondary_enrollment_net": 81.375,
-      "tertiary_enrollment": 58.684,
-      "education_expenditure": 2.824,
-      "pupil_teacher_ratio_prim": 28.525,
+      "literacy_rate": 88.92,
+      "primary_completion_rate": 97.44,
+      "secondary_enrollment_net": 81.38,
+      "tertiary_enrollment": 58.68,
+      "education_expenditure": 2.82,
+      "pupil_teacher_ratio_prim": 28.5,
       "gender_parity_index_sec": 0.99,
       "school_electricity_pct": 100,
       "vocational_share_pct": 13.431,
       "graduates_science_pct": 35.018,
-      "out_of_school_rate": 0.103
+      "out_of_school_rate": 0.1
     },
     "TUR": {
       "literacy_rate": 97.26,
-      "primary_completion_rate": 90.615,
-      "secondary_enrollment_net": 87.228,
-      "tertiary_enrollment": 105.886,
-      "education_expenditure": 3.096,
-      "pupil_teacher_ratio_prim": 16.978,
+      "primary_completion_rate": 90.62,
+      "secondary_enrollment_net": 87.23,
+      "tertiary_enrollment": 105.89,
+      "education_expenditure": 3.1,
+      "pupil_teacher_ratio_prim": 17,
       "gender_parity_index_sec": 0.973,
       "school_electricity_pct": 100,
       "pisa_reading_score": 456,
       "vocational_share_pct": 23.182,
       "graduates_science_pct": 18.271,
-      "out_of_school_rate": 0.603
+      "out_of_school_rate": 0.6
     },
     "DEU": {
-      "primary_completion_rate": 96.836,
-      "secondary_enrollment_net": 85.299,
+      "primary_completion_rate": 96.84,
+      "secondary_enrollment_net": 85.3,
       "tertiary_enrollment": 76.71,
-      "education_expenditure": 5.239,
-      "pupil_teacher_ratio_prim": 12.303,
+      "education_expenditure": 5.24,
+      "pupil_teacher_ratio_prim": 12.3,
       "gender_parity_index_sec": 0.954,
       "school_electricity_pct": 100,
       "pisa_reading_score": 480,
       "vocational_share_pct": 19.191,
       "graduates_science_pct": 35.765,
-      "out_of_school_rate": 0.274
+      "out_of_school_rate": 0.27
     },
     "THA": {
       "literacy_rate": 91.1,
@@ -247,11 +247,11 @@
       "out_of_school_rate": 0.817
     },
     "GBR": {
-      "primary_completion_rate": 101.072,
-      "secondary_enrollment_net": 97.132,
-      "tertiary_enrollment": 80.415,
-      "education_expenditure": 5.907,
-      "pupil_teacher_ratio_prim": 15.133,
+      "primary_completion_rate": 101.07,
+      "secondary_enrollment_net": 97.13,
+      "tertiary_enrollment": 80.41,
+      "education_expenditure": 5.91,
+      "pupil_teacher_ratio_prim": 15.1,
       "gender_parity_index_sec": 1.024,
       "pisa_reading_score": 494,
       "vocational_share_pct": 31.781,
@@ -272,52 +272,52 @@
       "out_of_school_rate": 16.367
     },
     "FRA": {
-      "secondary_enrollment_net": 94.666,
-      "tertiary_enrollment": 71.535,
-      "education_expenditure": 5.324,
+      "secondary_enrollment_net": 94.67,
+      "tertiary_enrollment": 71.53,
+      "education_expenditure": 5.32,
       "pupil_teacher_ratio_prim": 18.177,
       "gender_parity_index_sec": 1,
       "school_electricity_pct": 100,
       "pisa_reading_score": 474,
       "vocational_share_pct": 17.553,
       "graduates_science_pct": 24.683,
-      "out_of_school_rate": 0.204
+      "out_of_school_rate": 0.2
     },
     "ZAF": {
       "literacy_rate": 91.15,
-      "primary_completion_rate": 95.333,
-      "secondary_enrollment_net": 71.927,
-      "tertiary_enrollment": 23.494,
-      "education_expenditure": 6.021,
-      "pupil_teacher_ratio_prim": 30.332,
+      "primary_completion_rate": 95.33,
+      "secondary_enrollment_net": 71.93,
+      "tertiary_enrollment": 23.49,
+      "education_expenditure": 6.02,
+      "pupil_teacher_ratio_prim": 30.3,
       "gender_parity_index_sec": 1.089,
       "vocational_share_pct": 7.219,
       "graduates_science_pct": 18.41,
-      "out_of_school_rate": 6.064
+      "out_of_school_rate": 6.06
     },
     "ITA": {
       "literacy_rate": 99.35,
-      "primary_completion_rate": 97.362,
-      "secondary_enrollment_net": 94.663,
+      "primary_completion_rate": 97.36,
+      "secondary_enrollment_net": 94.66,
       "tertiary_enrollment": 75.95,
-      "education_expenditure": 4.068,
-      "pupil_teacher_ratio_prim": 11.481,
+      "education_expenditure": 4.07,
+      "pupil_teacher_ratio_prim": 11.5,
       "gender_parity_index_sec": 0.985,
       "school_electricity_pct": 100,
       "pisa_reading_score": 482,
       "vocational_share_pct": 33.05,
       "graduates_science_pct": 23.232,
-      "out_of_school_rate": 2.056
+      "out_of_school_rate": 2.06
     },
     "KEN": {
       "primary_completion_rate": 102.2,
-      "tertiary_enrollment": 10.419,
-      "education_expenditure": 4.022,
-      "pupil_teacher_ratio_prim": 30.651,
+      "tertiary_enrollment": 10.42,
+      "education_expenditure": 4.02,
+      "pupil_teacher_ratio_prim": 30.7,
       "school_electricity_pct": 69.595,
       "vocational_share_pct": 0.489,
       "graduates_science_pct": 20.108,
-      "out_of_school_rate": 32.898
+      "out_of_school_rate": 32.9
     },
     "MMR": {
       "literacy_rate": 93.527,
@@ -346,17 +346,17 @@
       "out_of_school_rate": 7.325
     },
     "KOR": {
-      "primary_completion_rate": 102.851,
-      "secondary_enrollment_net": 98.007,
-      "tertiary_enrollment": 111.853,
-      "education_expenditure": 5.409,
-      "pupil_teacher_ratio_prim": 16.287,
+      "primary_completion_rate": 102.85,
+      "secondary_enrollment_net": 98.01,
+      "tertiary_enrollment": 111.85,
+      "education_expenditure": 5.41,
+      "pupil_teacher_ratio_prim": 16.3,
       "gender_parity_index_sec": 0.994,
       "school_electricity_pct": 100,
       "pisa_reading_score": 515,
       "vocational_share_pct": 9.365,
       "graduates_science_pct": 31.036,
-      "out_of_school_rate": 0.056
+      "out_of_school_rate": 0.06
     },
     "UGA": {
       "literacy_rate": 77.04,
@@ -378,29 +378,29 @@
     },
     "ESP": {
       "literacy_rate": 99.7,
-      "primary_completion_rate": 98.515,
-      "secondary_enrollment_net": 96.878,
-      "tertiary_enrollment": 93.769,
-      "education_expenditure": 4.586,
-      "pupil_teacher_ratio_prim": 13.132,
+      "primary_completion_rate": 98.51,
+      "secondary_enrollment_net": 96.88,
+      "tertiary_enrollment": 93.77,
+      "education_expenditure": 4.59,
+      "pupil_teacher_ratio_prim": 13.1,
       "gender_parity_index_sec": 1.029,
       "school_electricity_pct": 100,
       "pisa_reading_score": 474,
       "vocational_share_pct": 18.806,
       "graduates_science_pct": 21.255,
-      "out_of_school_rate": 1.237
+      "out_of_school_rate": 1.24
     },
     "ARG": {
       "literacy_rate": 99.14,
-      "primary_completion_rate": 98.944,
-      "secondary_enrollment_net": 90.796,
-      "tertiary_enrollment": 107.823,
-      "education_expenditure": 5.003,
+      "primary_completion_rate": 98.94,
+      "secondary_enrollment_net": 90.8,
+      "tertiary_enrollment": 107.82,
+      "education_expenditure": 5,
       "gender_parity_index_sec": 1.044,
       "school_electricity_pct": 97.843,
       "pisa_reading_score": 401,
       "graduates_science_pct": 14.88,
-      "out_of_school_rate": 0.735
+      "out_of_school_rate": 0.73
     },
     "DZA": {
       "primary_completion_rate": 98.245,
@@ -431,21 +431,21 @@
     },
     "POL": {
       "primary_completion_rate": 94.68,
-      "secondary_enrollment_net": 94.084,
-      "tertiary_enrollment": 80.915,
-      "education_expenditure": 4.314,
-      "pupil_teacher_ratio_prim": 10.181,
+      "secondary_enrollment_net": 94.08,
+      "tertiary_enrollment": 80.91,
+      "education_expenditure": 4.31,
+      "pupil_teacher_ratio_prim": 10.2,
       "gender_parity_index_sec": 0.986,
       "school_electricity_pct": 100,
       "pisa_reading_score": 489,
       "vocational_share_pct": 28.091,
       "graduates_science_pct": 18.844,
-      "out_of_school_rate": 0.092
+      "out_of_school_rate": 0.09
     },
     "CAN": {
       "secondary_enrollment_net": 99.81,
-      "tertiary_enrollment": 76.267,
-      "education_expenditure": 4.844,
+      "tertiary_enrollment": 76.27,
+      "education_expenditure": 4.84,
       "gender_parity_index_sec": 1.011,
       "school_electricity_pct": 100,
       "pisa_reading_score": 507,
@@ -468,17 +468,17 @@
     },
     "SAU": {
       "literacy_rate": 97.93,
-      "primary_completion_rate": 99.361,
-      "secondary_enrollment_net": 96.361,
-      "tertiary_enrollment": 83.884,
-      "education_expenditure": 4.481,
-      "pupil_teacher_ratio_prim": 13.815,
+      "primary_completion_rate": 99.36,
+      "secondary_enrollment_net": 96.36,
+      "tertiary_enrollment": 83.88,
+      "education_expenditure": 4.48,
+      "pupil_teacher_ratio_prim": 13.8,
       "gender_parity_index_sec": 0.961,
       "school_electricity_pct": 100,
       "pisa_reading_score": 383,
       "vocational_share_pct": 0.761,
       "graduates_science_pct": 31.534,
-      "out_of_school_rate": 0.527
+      "out_of_school_rate": 0.53
     },
     "UKR": {
       "primary_completion_rate": 94.572,
@@ -655,15 +655,15 @@
       "out_of_school_rate": 40.412
     },
     "AUS": {
-      "secondary_enrollment_net": 92.284,
-      "tertiary_enrollment": 108.422,
-      "education_expenditure": 5.059,
+      "secondary_enrollment_net": 92.28,
+      "tertiary_enrollment": 108.42,
+      "education_expenditure": 5.06,
       "gender_parity_index_sec": 0.962,
       "school_electricity_pct": 100,
       "pisa_reading_score": 498,
       "vocational_share_pct": 28.92,
       "graduates_science_pct": 20.401,
-      "out_of_school_rate": 0.124
+      "out_of_school_rate": 0.12
     },
     "PRK": {
       "tertiary_enrollment": 26.721,
@@ -788,16 +788,16 @@
       "out_of_school_rate": 24.526
     },
     "NLD": {
-      "secondary_enrollment_net": 93.164,
-      "tertiary_enrollment": 86.594,
-      "education_expenditure": 5.179,
-      "pupil_teacher_ratio_prim": 11.806,
+      "secondary_enrollment_net": 93.16,
+      "tertiary_enrollment": 86.59,
+      "education_expenditure": 5.18,
+      "pupil_teacher_ratio_prim": 11.8,
       "gender_parity_index_sec": 1.016,
       "school_electricity_pct": 100,
       "pisa_reading_score": 459,
       "vocational_share_pct": 37.393,
       "graduates_science_pct": 20.854,
-      "out_of_school_rate": 0.519
+      "out_of_school_rate": 0.52
     },
     "GTM": {
       "literacy_rate": 82.11,
@@ -977,11 +977,11 @@
       "out_of_school_rate": 64.735
     },
     "SWE": {
-      "primary_completion_rate": 99.838,
-      "secondary_enrollment_net": 99.063,
-      "tertiary_enrollment": 83.999,
-      "education_expenditure": 7.319,
-      "pupil_teacher_ratio_prim": 12.233,
+      "primary_completion_rate": 99.84,
+      "secondary_enrollment_net": 99.06,
+      "tertiary_enrollment": 84,
+      "education_expenditure": 7.32,
+      "pupil_teacher_ratio_prim": 12.2,
       "gender_parity_index_sec": 1.085,
       "school_electricity_pct": 100,
       "pisa_reading_score": 487,
@@ -1090,17 +1090,17 @@
     },
     "ARE": {
       "literacy_rate": 98.81,
-      "primary_completion_rate": 99.174,
+      "primary_completion_rate": 99.17,
       "secondary_enrollment_net": 92.8,
-      "tertiary_enrollment": 63.738,
-      "education_expenditure": 3.894,
-      "pupil_teacher_ratio_prim": 24.523,
+      "tertiary_enrollment": 63.74,
+      "education_expenditure": 3.89,
+      "pupil_teacher_ratio_prim": 24.5,
       "gender_parity_index_sec": 1.012,
       "school_electricity_pct": 100,
       "pisa_reading_score": 417,
       "vocational_share_pct": 1.553,
       "graduates_science_pct": 36.821,
-      "out_of_school_rate": 0.004
+      "out_of_school_rate": 0
     },
     "BLR": {
       "literacy_rate": 99.87,
@@ -1116,17 +1116,17 @@
       "out_of_school_rate": 4.492
     },
     "ISR": {
-      "primary_completion_rate": 96.967,
-      "secondary_enrollment_net": 98.638,
-      "tertiary_enrollment": 56.256,
-      "education_expenditure": 5.933,
-      "pupil_teacher_ratio_prim": 12.071,
+      "primary_completion_rate": 96.97,
+      "secondary_enrollment_net": 98.64,
+      "tertiary_enrollment": 56.26,
+      "education_expenditure": 5.93,
+      "pupil_teacher_ratio_prim": 12.1,
       "gender_parity_index_sec": 1.015,
       "school_electricity_pct": 100,
       "pisa_reading_score": 474,
       "vocational_share_pct": 19.863,
       "graduates_science_pct": 28.662,
-      "out_of_school_rate": 2.663
+      "out_of_school_rate": 2.66
     },
     "TGO": {
       "literacy_rate": 72.6,
@@ -1155,16 +1155,16 @@
     },
     "CHE": {
       "primary_completion_rate": 94.01,
-      "secondary_enrollment_net": 85.329,
-      "tertiary_enrollment": 73.543,
-      "education_expenditure": 4.864,
-      "pupil_teacher_ratio_prim": 9.929,
+      "secondary_enrollment_net": 85.33,
+      "tertiary_enrollment": 73.54,
+      "education_expenditure": 4.86,
+      "pupil_teacher_ratio_prim": 9.9,
       "gender_parity_index_sec": 0.947,
       "school_electricity_pct": 100,
       "pisa_reading_score": 483,
       "vocational_share_pct": 36.878,
       "graduates_science_pct": 25.285,
-      "out_of_school_rate": 0.143
+      "out_of_school_rate": 0.14
     },
     "SLE": {
       "literacy_rate": 43.58,
@@ -1299,17 +1299,17 @@
     },
     "SGP": {
       "literacy_rate": 97.65,
-      "primary_completion_rate": 96.847,
-      "secondary_enrollment_net": 99.785,
-      "tertiary_enrollment": 97.289,
-      "education_expenditure": 2.191,
-      "pupil_teacher_ratio_prim": 14.694,
+      "primary_completion_rate": 96.85,
+      "secondary_enrollment_net": 99.78,
+      "tertiary_enrollment": 97.29,
+      "education_expenditure": 2.19,
+      "pupil_teacher_ratio_prim": 14.7,
       "gender_parity_index_sec": 0.991,
       "school_electricity_pct": 100,
       "pisa_reading_score": 543,
       "vocational_share_pct": 11.565,
       "graduates_science_pct": 35.692,
-      "out_of_school_rate": 0.212
+      "out_of_school_rate": 0.21
     },
     "DNK": {
       "primary_completion_rate": 99.709,
@@ -1361,17 +1361,17 @@
       "out_of_school_rate": 1.766
     },
     "NOR": {
-      "primary_completion_rate": 98.713,
-      "secondary_enrollment_net": 95.608,
-      "tertiary_enrollment": 95.499,
-      "education_expenditure": 5.432,
-      "pupil_teacher_ratio_prim": 8.594,
+      "primary_completion_rate": 98.71,
+      "secondary_enrollment_net": 95.61,
+      "tertiary_enrollment": 95.5,
+      "education_expenditure": 5.43,
+      "pupil_teacher_ratio_prim": 8.6,
       "gender_parity_index_sec": 0.951,
       "school_electricity_pct": 100,
       "pisa_reading_score": 477,
       "vocational_share_pct": 27.886,
       "graduates_science_pct": 23.872,
-      "out_of_school_rate": 1.378
+      "out_of_school_rate": 1.38
     },
     "LBR": {
       "primary_completion_rate": 57.846,
@@ -1399,15 +1399,15 @@
     },
     "NZL": {
       "secondary_enrollment_net": 96.86,
-      "tertiary_enrollment": 77.241,
-      "education_expenditure": 5.213,
-      "pupil_teacher_ratio_prim": 14.916,
+      "tertiary_enrollment": 77.24,
+      "education_expenditure": 5.21,
+      "pupil_teacher_ratio_prim": 14.9,
       "gender_parity_index_sec": 1.05,
       "school_electricity_pct": 100,
       "pisa_reading_score": 501,
       "vocational_share_pct": 14.235,
       "graduates_science_pct": 23.954,
-      "out_of_school_rate": 2.625
+      "out_of_school_rate": 2.62
     },
     "CRI": {
       "primary_completion_rate": 106.39,
@@ -1423,16 +1423,16 @@
       "out_of_school_rate": 4.486
     },
     "IRL": {
-      "primary_completion_rate": 93.739,
-      "secondary_enrollment_net": 98.661,
-      "tertiary_enrollment": 77.593,
-      "education_expenditure": 2.905,
+      "primary_completion_rate": 93.74,
+      "secondary_enrollment_net": 98.66,
+      "tertiary_enrollment": 77.59,
+      "education_expenditure": 2.9,
       "pupil_teacher_ratio_prim": 16.06,
       "gender_parity_index_sec": 1.103,
       "pisa_reading_score": 516,
       "vocational_share_pct": 26.592,
       "graduates_science_pct": 25.847,
-      "out_of_school_rate": 1.813
+      "out_of_school_rate": 1.81
     },
     "MRT": {
       "literacy_rate": 59.53,
