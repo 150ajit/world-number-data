@@ -1,6 +1,6 @@
 {
   "categoryKey": "16_employment",
-  "updatedAt": "2026-12-13T15:20:57.946Z",
+  "updatedAt": "2026-12-20T07:31:10.488Z",
   "year": 2024,
   "source": "Official UN DESA / World Bank / IMF / WHO / UNESCO / WIPO / SIPRI / UNDP (Latest)",
   "indicatorsCount": 15,
@@ -18,7 +18,7 @@
       "services_employment_pct": 32.56,
       "informal_employment_pct": 79.07,
       "migrant_workers_share": 0.3,
-      "gdp_per_person_employed": 24842.11,
+      "gdp_per_person_employed": 25005.64,
       "social_protection_cov": 64.3,
       "child_labor_pct": 0.79
     },
@@ -77,7 +77,7 @@
       "services_employment_pct": 38.51,
       "informal_employment_pct": 83.29,
       "migrant_workers_share": 1.7,
-      "gdp_per_person_employed": 17799.83,
+      "gdp_per_person_employed": 17810.69,
       "social_protection_cov": 20.2
     },
     "NGA": {
@@ -170,7 +170,7 @@
       "services_employment_pct": 64.08,
       "informal_employment_pct": 52.82,
       "migrant_workers_share": 1.3,
-      "gdp_per_person_employed": 48140.61,
+      "gdp_per_person_employed": 48168.92,
       "fatal_occupational_injuries": 4.89,
       "social_protection_cov": 80.8,
       "child_labor_pct": 4.26
@@ -233,7 +233,7 @@
       "gender_gap_participation": 5,
       "services_employment_pct": 33.45,
       "migrant_workers_share": 1,
-      "gdp_per_person_employed": 4939.08,
+      "gdp_per_person_employed": 4936.82,
       "social_protection_cov": 5.2,
       "child_labor_pct": 14.74
     },
@@ -264,7 +264,7 @@
       "gender_gap_participation": 53.23,
       "services_employment_pct": 51.67,
       "migrant_workers_share": 4.2,
-      "gdp_per_person_employed": 57467.82,
+      "gdp_per_person_employed": 58594.75,
       "social_protection_cov": 100
     },
     "TUR": {
@@ -279,12 +279,12 @@
       "services_employment_pct": 58.49,
       "informal_employment_pct": 17.03,
       "migrant_workers_share": 8.1,
-      "gdp_per_person_employed": 94941.97,
+      "gdp_per_person_employed": 95199.94,
       "fatal_occupational_injuries": 11.47,
       "social_protection_cov": 64
     },
     "DEU": {
-      "labor_force_total": 43.55,
+      "labor_force_total": 43.57,
       "employment_to_pop_ratio": 58.32,
       "unemployment_rate": 3.71,
       "youth_unemployment_rate": 6.86,
@@ -295,7 +295,7 @@
       "services_employment_pct": 72.95,
       "informal_employment_pct": 3.8,
       "migrant_workers_share": 19.8,
-      "gdp_per_person_employed": 125086.35,
+      "gdp_per_person_employed": 126589.89,
       "fatal_occupational_injuries": 0.64,
       "social_protection_cov": 100
     },
@@ -316,7 +316,7 @@
       "social_protection_cov": 70.1
     },
     "GBR": {
-      "labor_force_total": 35.41,
+      "labor_force_total": 35.42,
       "employment_to_pop_ratio": 58.46,
       "unemployment_rate": 4.75,
       "youth_unemployment_rate": 14.65,
@@ -327,7 +327,7 @@
       "services_employment_pct": 83.23,
       "informal_employment_pct": 19.48,
       "migrant_workers_share": 17.1,
-      "gdp_per_person_employed": 111234.5,
+      "gdp_per_person_employed": 111575.63,
       "fatal_occupational_injuries": 0.78,
       "social_protection_cov": 93.6
     },
@@ -348,7 +348,7 @@
       "child_labor_pct": 22.79
     },
     "FRA": {
-      "labor_force_total": 31.86,
+      "labor_force_total": 31.99,
       "employment_to_pop_ratio": 51.17,
       "unemployment_rate": 7.54,
       "youth_unemployment_rate": 18.89,
@@ -359,7 +359,7 @@
       "services_employment_pct": 78.33,
       "informal_employment_pct": 3.21,
       "migrant_workers_share": 13.8,
-      "gdp_per_person_employed": 128587.13,
+      "gdp_per_person_employed": 128666.96,
       "fatal_occupational_injuries": 3.61,
       "social_protection_cov": 99.4
     },
@@ -375,11 +375,11 @@
       "services_employment_pct": 73.83,
       "informal_employment_pct": 38.5,
       "migrant_workers_share": 4.1,
-      "gdp_per_person_employed": 48694.06,
+      "gdp_per_person_employed": 50634.65,
       "social_protection_cov": 49.3
     },
     "ITA": {
-      "labor_force_total": 25.66,
+      "labor_force_total": 25.67,
       "employment_to_pop_ratio": 46.15,
       "unemployment_rate": 6.39,
       "youth_unemployment_rate": 20.55,
@@ -389,7 +389,7 @@
       "services_employment_pct": 70.23,
       "informal_employment_pct": 8.12,
       "migrant_workers_share": 11,
-      "gdp_per_person_employed": 131480.58,
+      "gdp_per_person_employed": 131822.14,
       "fatal_occupational_injuries": 2.01,
       "social_protection_cov": 88.8
     },
@@ -455,7 +455,7 @@
       "services_employment_pct": 71.51,
       "informal_employment_pct": 25.59,
       "migrant_workers_share": 3.5,
-      "gdp_per_person_employed": 99046,
+      "gdp_per_person_employed": 99517.25,
       "fatal_occupational_injuries": 3.86,
       "social_protection_cov": 80.2
     },
@@ -502,7 +502,7 @@
       "services_employment_pct": 76.77,
       "informal_employment_pct": 3.8,
       "migrant_workers_share": 18.5,
-      "gdp_per_person_employed": 109693.1,
+      "gdp_per_person_employed": 109556.87,
       "fatal_occupational_injuries": 1.89,
       "social_protection_cov": 78.1
     },
@@ -518,7 +518,7 @@
       "services_employment_pct": 71.81,
       "informal_employment_pct": 52.76,
       "migrant_workers_share": 4.3,
-      "gdp_per_person_employed": 61326.29,
+      "gdp_per_person_employed": 61382.05,
       "fatal_occupational_injuries": 3.02,
       "social_protection_cov": 65.9
     },
@@ -569,7 +569,7 @@
       "child_labor_pct": 16.16
     },
     "POL": {
-      "labor_force_total": 18.17,
+      "labor_force_total": 18.16,
       "employment_to_pop_ratio": 56.58,
       "unemployment_rate": 2.98,
       "youth_unemployment_rate": 10.7,
@@ -580,7 +580,7 @@
       "services_employment_pct": 63.75,
       "informal_employment_pct": 12.77,
       "migrant_workers_share": 4.5,
-      "gdp_per_person_employed": 96960.14,
+      "gdp_per_person_employed": 97462.04,
       "fatal_occupational_injuries": 1.77,
       "social_protection_cov": 84.2
     },
@@ -595,7 +595,7 @@
       "gender_gap_participation": 8.74,
       "services_employment_pct": 80.15,
       "migrant_workers_share": 22.2,
-      "gdp_per_person_employed": 113563.26,
+      "gdp_per_person_employed": 113686.84,
       "fatal_occupational_injuries": 5.2,
       "social_protection_cov": 95.6
     },
@@ -623,7 +623,7 @@
       "gender_gap_participation": 49.76,
       "services_employment_pct": 74.43,
       "migrant_workers_share": 40.3,
-      "gdp_per_person_employed": 130783.15,
+      "gdp_per_person_employed": 130898.46,
       "fatal_occupational_injuries": 1.75,
       "social_protection_cov": 64
     },
@@ -837,7 +837,7 @@
       "child_labor_pct": 42.38
     },
     "AUS": {
-      "labor_force_total": 15.13,
+      "labor_force_total": 15.12,
       "employment_to_pop_ratio": 63.82,
       "unemployment_rate": 4.09,
       "youth_unemployment_rate": 9.61,
@@ -847,7 +847,7 @@
       "gender_gap_participation": 8.18,
       "services_employment_pct": 78.53,
       "migrant_workers_share": 30.4,
-      "gdp_per_person_employed": 114582.07,
+      "gdp_per_person_employed": 115057.52,
       "fatal_occupational_injuries": 1.5,
       "social_protection_cov": 94
     },
@@ -1026,7 +1026,7 @@
       "services_employment_pct": 84.54,
       "informal_employment_pct": 4.98,
       "migrant_workers_share": 16.2,
-      "gdp_per_person_employed": 129804.61,
+      "gdp_per_person_employed": 129522.09,
       "fatal_occupational_injuries": 0.32,
       "social_protection_cov": 100
     },
@@ -1260,7 +1260,7 @@
       "services_employment_pct": 81.41,
       "informal_employment_pct": 3.2,
       "migrant_workers_share": 21.4,
-      "gdp_per_person_employed": 128980.31,
+      "gdp_per_person_employed": 130034.19,
       "fatal_occupational_injuries": 0.7,
       "social_protection_cov": 100
     },
@@ -1397,7 +1397,7 @@
       "services_employment_pct": 67.97,
       "informal_employment_pct": 3.82,
       "migrant_workers_share": 74,
-      "gdp_per_person_employed": 108203.13,
+      "gdp_per_person_employed": 112080.89,
       "social_protection_cov": 4.1
     },
     "BLR": {
@@ -1426,7 +1426,7 @@
       "gender_gap_participation": 6.52,
       "services_employment_pct": 84.09,
       "migrant_workers_share": 22.3,
-      "gdp_per_person_employed": 104694.94,
+      "gdp_per_person_employed": 105259.26,
       "fatal_occupational_injuries": 1.62,
       "social_protection_cov": 100
     },
@@ -1461,7 +1461,7 @@
       "social_protection_cov": 100
     },
     "CHE": {
-      "labor_force_total": 5.17,
+      "labor_force_total": 5.16,
       "employment_to_pop_ratio": 63.49,
       "unemployment_rate": 4.87,
       "youth_unemployment_rate": 9.04,
@@ -1471,7 +1471,7 @@
       "services_employment_pct": 78.17,
       "informal_employment_pct": 1.03,
       "migrant_workers_share": 31.1,
-      "gdp_per_person_employed": 158634.2,
+      "gdp_per_person_employed": 158717.57,
       "fatal_occupational_injuries": 1.26,
       "social_protection_cov": 100
     },
@@ -1816,7 +1816,7 @@
       "services_employment_pct": 77.93,
       "informal_employment_pct": 3.43,
       "migrant_workers_share": 23.1,
-      "gdp_per_person_employed": 259304.41,
+      "gdp_per_person_employed": 251647.92,
       "fatal_occupational_injuries": 1.06,
       "social_protection_cov": 100
     },

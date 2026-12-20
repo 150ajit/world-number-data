@@ -1,6 +1,6 @@
 {
   "manifestVersion": "2.0.0",
-  "generatedAt": "2026-12-13T15:21:00.461Z",
+  "generatedAt": "2026-12-20T07:31:30.056Z",
   "apiCompatibility": ">=1.0.0",
   "categoriesCount": 20,
   "subcategoriesCount": 273,
@@ -10,28 +10,28 @@
     {
       "id": "01_population",
       "path": "datasets/01_population.json",
-      "sizeBytes": 77585,
-      "sha256": "f30ea458cda0afbca53bcaebebaf88c898b8486b9497a814f7f0de7a7e61d419",
+      "sizeBytes": 77582,
+      "sha256": "6644a2431e6f2771c78cdb5ea00969fec3942c54b497948f1eae79bea882f144",
       "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-12-13T15:15:14.385Z",
+      "lastUpdated": "2026-12-20T07:23:35.474Z",
       "indicatorsCount": 12
     },
     {
       "id": "02_economy",
       "path": "datasets/02_economy.json",
-      "sizeBytes": 65517,
-      "sha256": "aa60bcec65283e3c6df142d6ffb40e9b66a649c3659d839b9024701541160697",
+      "sizeBytes": 65522,
+      "sha256": "5d242a332013c8de1150b719395b3527564d8ab2c0a7eb598c1cec13a50afadb",
       "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-12-13T15:15:18.065Z",
+      "lastUpdated": "2026-12-20T07:23:45.653Z",
       "indicatorsCount": 12
     },
     {
       "id": "03_environment",
       "path": "datasets/03_environment.json",
       "sizeBytes": 74140,
-      "sha256": "8ed713f8141b673415eb0c84e278ebd5be174420ea218e605b4049e9c82ef94f",
+      "sha256": "c60dc25bcfe4a3604c9a972d0c24b1faccdd59c7da4468113043d4383349fbb4",
       "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-12-13T15:15:21.482Z",
+      "lastUpdated": "2026-12-20T07:24:00.604Z",
       "indicatorsCount": 12
     },
     {
@@ -46,19 +46,19 @@
     {
       "id": "05_education",
       "path": "datasets/05_education.json",
-      "sizeBytes": 75290,
-      "sha256": "4dd25b5473be4b0d3f11a612ce4b043a2da18bfe2941f9421804af5bd3757281",
+      "sizeBytes": 75361,
+      "sha256": "b45c5e501cfacb09c1c6fd07ea30a6a7bdea8fa754fc68818e5cc67f498c0fcd",
       "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-12-13T15:20:32.349Z",
+      "lastUpdated": "2026-12-20T07:24:21.948Z",
       "indicatorsCount": 12
     },
     {
       "id": "06_technology",
       "path": "datasets/06_technology.json",
-      "sizeBytes": 75719,
-      "sha256": "7fc4ae33c654657da040d476a87c890a50ab8db8a831768f21e7cff503726893",
+      "sizeBytes": 75707,
+      "sha256": "2d700de1ead8fdaea36a4a2c236a5b24b68b16b105db3bf417e0380aa44aec3c",
       "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-12-13T15:20:34.191Z",
+      "lastUpdated": "2026-12-20T07:24:36.307Z",
       "indicatorsCount": 12
     },
     {
@@ -145,19 +145,19 @@
     {
       "id": "16_employment",
       "path": "datasets/16_employment.json",
-      "sizeBytes": 95308,
-      "sha256": "7155a1e1e2c8b394bdff7ef91259ae941984ee9da4e91d0ed54d00c2cc6cffe6",
+      "sizeBytes": 95314,
+      "sha256": "20a157250ccc9c96f98ddffe04540b24884e87452ba5d67c6424be744f26ee6c",
       "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-12-13T15:20:57.946Z",
+      "lastUpdated": "2026-12-20T07:31:10.488Z",
       "indicatorsCount": 15
     },
     {
       "id": "17_science",
       "path": "datasets/17_science.json",
-      "sizeBytes": 65568,
-      "sha256": "ed271eef9e9a32c9b5e2e095d330d48acbd1ca77c7b5519ad5128bc191a8121d",
+      "sizeBytes": 65566,
+      "sha256": "f66adf8425739a03db4bf8e3e7d9b5809c0166e1809826c877274c314f393ba7",
       "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-11-24T10:00:00.000Z",
+      "lastUpdated": "2026-12-20T07:31:25.746Z",
       "indicatorsCount": 15
     },
     {
@@ -172,10 +172,10 @@
     {
       "id": "19_city_rankings",
       "path": "datasets/19_city_rankings.json",
-      "sizeBytes": 60359,
-      "sha256": "ab61f542fe3afa2ea261ace2d7e9c098ea43c825707482f53a6217c0e5c6c161",
+      "sizeBytes": 60362,
+      "sha256": "6f4b6344e01c42173f29b416f6c4c8797db27e83908de625ad3d84abc0d72680",
       "schemaVersion": "2.0.0",
-      "lastUpdated": "2026-11-24T10:00:00.000Z",
+      "lastUpdated": "2026-12-20T07:31:30.055Z",
       "indicatorsCount": 15
     },
     {

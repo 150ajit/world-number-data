@@ -1,6 +1,6 @@
 {
   "categoryKey": "19_city_rankings",
-  "updatedAt": "2026-11-24T10:00:00.000Z",
+  "updatedAt": "2026-12-20T07:31:30.055Z",
   "year": 2024,
   "source": "Official UN DESA / World Bank / IMF / WHO / UNESCO / WIPO / SIPRI / UNDP (Latest)",
   "indicatorsCount": 15,
@@ -270,7 +270,7 @@
     },
     "DEU": {
       "largest_metro_pop": 3.8,
-      "urban_pop_growth_rate": 0.11,
+      "urban_pop_growth_rate": 0.15,
       "largest_city_density": 4100,
       "metro_gdp_usd": 634.4,
       "cost_of_living_index": 68,
@@ -302,7 +302,7 @@
     },
     "GBR": {
       "largest_metro_pop": 9.7,
-      "urban_pop_growth_rate": 0.39,
+      "urban_pop_growth_rate": 0.42,
       "largest_city_density": 5600,
       "metro_gdp_usd": 1200,
       "cost_of_living_index": 68.2,
@@ -329,7 +329,7 @@
     },
     "FRA": {
       "largest_metro_pop": 11.3,
-      "urban_pop_growth_rate": 0.3,
+      "urban_pop_growth_rate": 0.38,
       "largest_city_density": 3800,
       "metro_gdp_usd": 1000,
       "cost_of_living_index": 66.9,
@@ -360,7 +360,7 @@
     },
     "ITA": {
       "largest_metro_pop": 4.21,
-      "urban_pop_growth_rate": 0.05,
+      "urban_pop_growth_rate": 0.09,
       "largest_city_density": 3900,
       "metro_gdp_usd": 270.2,
       "cost_of_living_index": 61.3,
@@ -444,7 +444,7 @@
     },
     "ESP": {
       "largest_metro_pop": 6.5,
-      "urban_pop_growth_rate": 1.28,
+      "urban_pop_growth_rate": 1.24,
       "largest_city_density": 5400,
       "metro_gdp_usd": 385,
       "cost_of_living_index": 51.4,
@@ -509,7 +509,7 @@
     },
     "POL": {
       "largest_metro_pop": 1.77,
-      "urban_pop_growth_rate": -0.15,
+      "urban_pop_growth_rate": -0.2,
       "metro_gdp_usd": 193,
       "cost_of_living_index": 46.2,
       "city_quality_of_life_idx": 155.9,
@@ -713,7 +713,7 @@
     },
     "AUS": {
       "largest_metro_pop": 0.45,
-      "urban_pop_growth_rate": 1.67,
+      "urban_pop_growth_rate": 1.65,
       "metro_gdp_usd": 398,
       "cost_of_living_index": 71.4,
       "city_quality_of_life_idx": 186.8,
@@ -1163,7 +1163,7 @@
     },
     "CHE": {
       "largest_metro_pop": 0.42,
-      "urban_pop_growth_rate": 1.27,
+      "urban_pop_growth_rate": 1.21,
       "metro_gdp_usd": 216,
       "cost_of_living_index": 109.8,
       "city_quality_of_life_idx": 203.2,
@@ -1403,7 +1403,7 @@
     },
     "IRL": {
       "largest_metro_pop": 1.2,
-      "urban_pop_growth_rate": 2,
+      "urban_pop_growth_rate": 1.83,
       "metro_gdp_usd": 371,
       "cost_of_living_index": 70.8,
       "city_quality_of_life_idx": 169.6,

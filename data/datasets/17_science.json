@@ -1,6 +1,6 @@
 {
   "categoryKey": "17_science",
-  "updatedAt": "2026-11-24T10:00:00.000Z",
+  "updatedAt": "2026-12-20T07:31:25.746Z",
   "year": 2024,
   "source": "Official UN DESA / World Bank / IMF / WHO / UNESCO / WIPO / SIPRI / UNDP (Latest)",
   "indicatorsCount": 15,
@@ -73,7 +73,7 @@
     },
     "PAK": {
       "rnd_expenditure_total_usd": 2.68,
-      "researchers_per_million": 473.72,
+      "researchers_per_million": 636.5,
       "scientific_publications": 20519.11,
       "citations_per_paper": 16.67,
       "operational_satellites": 12,
@@ -183,7 +183,7 @@
     },
     "PHL": {
       "rnd_expenditure_total_usd": 4.11,
-      "researchers_per_million": 320.28,
+      "researchers_per_million": 265.6,
       "scientific_publications": 4752.21,
       "citations_per_paper": 12.19,
       "space_budget_usd": 189,

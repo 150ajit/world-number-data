@@ -1,6 +1,6 @@
 {
   "categoryKey": "03_environment",
-  "updatedAt": "2026-12-13T15:15:21.482Z",
+  "updatedAt": "2026-12-20T07:24:00.604Z",
   "year": 2024,
   "source": "Official UN DESA / World Bank / IMF / WHO / UNESCO / WIPO / SIPRI / UNDP (Latest)",
   "indicatorsCount": 12,
@@ -285,7 +285,7 @@
     },
     "FRA": {
       "pm25_concentration": 8.23,
-      "renewable_water_pc": 2933.22,
+      "renewable_water_pc": 2929.81,
       "drinking_water_access": 99.71,
       "forest_area_pct": 32.85,
       "red_list_index": 0.843,

@@ -1,6 +1,6 @@
 {
   "categoryKey": "01_population",
-  "updatedAt": "2026-12-13T15:15:14.385Z",
+  "updatedAt": "2026-12-20T07:23:35.474Z",
   "year": 2024,
   "source": "Official UN DESA / World Bank / IMF / WHO / UNESCO / WIPO / SIPRI / UNDP (Latest)",
   "indicatorsCount": 12,
@@ -259,7 +259,7 @@
       "pop_annual_net_change": 192696
     },
     "DEU": {
-      "pop_total": 83491249,
+      "pop_total": 83522129,
       "pop_density": 239,
       "pop_median_age": 45.3,
       "pop_sex_ratio": 97.6,
@@ -268,7 +268,7 @@
       "life_expectancy": 80.8,
       "pop_net_migration": 0.44,
       "urbanization_rate": 82.1,
-      "pop_growth_rate": -0.03,
+      "pop_growth_rate": 0.01,
       "pop_household_size": 2.05,
       "pop_annual_net_change": 229320
     },
@@ -287,7 +287,7 @@
       "pop_annual_net_change": -34424
     },
     "GBR": {
-      "pop_total": 69487000,
+      "pop_total": 69502000,
       "pop_density": 286.4,
       "pop_median_age": 40,
       "pop_sex_ratio": 97.1,
@@ -296,7 +296,7 @@
       "life_expectancy": 81.4,
       "pop_net_migration": 6.02,
       "urbanization_rate": 83.3,
-      "pop_growth_rate": 0.3,
+      "pop_growth_rate": 0.32,
       "pop_household_size": 2.27,
       "pop_annual_net_change": 755000
     },
@@ -315,8 +315,8 @@
       "pop_annual_net_change": 1942551
     },
     "FRA": {
-      "pop_total": 68720337,
-      "pop_density": 127.2,
+      "pop_total": 68997455,
+      "pop_density": 127.6,
       "pop_median_age": 42.1,
       "pop_sex_ratio": 94.1,
       "pop_fertility": 1.61,
@@ -324,7 +324,7 @@
       "life_expectancy": 83,
       "pop_net_migration": 1.32,
       "urbanization_rate": 78.8,
-      "pop_growth_rate": 0.25,
+      "pop_growth_rate": 0.32,
       "pop_household_size": 2.22,
       "pop_annual_net_change": 179367
     },
@@ -343,7 +343,7 @@
       "pop_annual_net_change": 794803
     },
     "ITA": {
-      "pop_total": 58915656,
+      "pop_total": 58943146,
       "pop_density": 199.4,
       "pop_median_age": 47.8,
       "pop_sex_ratio": 95.7,
@@ -352,7 +352,7 @@
       "life_expectancy": 84,
       "pop_net_migration": 1.62,
       "urbanization_rate": 69.7,
-      "pop_growth_rate": -0.06,
+      "pop_growth_rate": -0.02,
       "pop_household_size": 2.4,
       "pop_annual_net_change": -31512
     },
@@ -441,7 +441,7 @@
       "pop_annual_net_change": 406172
     },
     "ESP": {
-      "pop_total": 49355143,
+      "pop_total": 49359198,
       "pop_density": 97.8,
       "pop_median_age": 45.4,
       "pop_sex_ratio": 96.4,
@@ -450,7 +450,7 @@
       "life_expectancy": 83.9,
       "pop_net_migration": 2.29,
       "urbanization_rate": 80.5,
-      "pop_growth_rate": 1.03,
+      "pop_growth_rate": 0.99,
       "pop_household_size": 2.69,
       "pop_annual_net_change": 496312
     },
@@ -511,7 +511,7 @@
       "pop_annual_net_change": 1192731
     },
     "POL": {
-      "pop_total": 36435861,
+      "pop_total": 36415130,
       "pop_density": 119.4,
       "pop_median_age": 41.8,
       "pop_sex_ratio": 93.9,
@@ -520,7 +520,7 @@
       "life_expectancy": 78.4,
       "pop_net_migration": -6.51,
       "urbanization_rate": 60.1,
-      "pop_growth_rate": -0.34,
+      "pop_growth_rate": -0.39,
       "pop_household_size": 2.81,
       "pop_annual_net_change": -128120
     },
@@ -762,7 +762,7 @@
       "pop_annual_net_change": 872545
     },
     "AUS": {
-      "pop_total": 27614411,
+      "pop_total": 27611026,
       "pop_density": 3.5,
       "pop_median_age": 38,
       "pop_sex_ratio": 98.5,
@@ -771,7 +771,7 @@
       "life_expectancy": 83.1,
       "pop_net_migration": 5.09,
       "urbanization_rate": 87.7,
-      "pop_growth_rate": 1.53,
+      "pop_growth_rate": 1.52,
       "pop_household_size": 2.55,
       "pop_annual_net_change": 534364
     },
@@ -934,7 +934,7 @@
       "pop_annual_net_change": 424411
     },
     "NLD": {
-      "pop_total": 18087633,
+      "pop_total": 18087118,
       "pop_density": 534.4,
       "pop_median_age": 41.4,
       "pop_sex_ratio": 98.8,
@@ -1353,8 +1353,8 @@
       "pop_annual_net_change": 46221
     },
     "CHE": {
-      "pop_total": 9092436,
-      "pop_density": 227.9,
+      "pop_total": 9087659,
+      "pop_density": 228,
       "pop_median_age": 42.7,
       "pop_sex_ratio": 98.8,
       "pop_fertility": 1.29,
@@ -1362,7 +1362,7 @@
       "life_expectancy": 84.4,
       "pop_net_migration": 4.45,
       "urbanization_rate": 85.7,
-      "pop_growth_rate": 0.96,
+      "pop_growth_rate": 0.9,
       "pop_household_size": 2.21,
       "pop_annual_net_change": 116760
     },
@@ -1673,7 +1673,7 @@
       "pop_annual_net_change": 24385
     },
     "IRL": {
-      "pop_total": 5484367,
+      "pop_total": 5475422,
       "pop_density": 78.3,
       "pop_median_age": 38.7,
       "pop_sex_ratio": 98,
@@ -1682,7 +1682,7 @@
       "life_expectancy": 83,
       "pop_net_migration": 7.24,
       "urbanization_rate": 64.6,
-      "pop_growth_rate": 1.63,
+      "pop_growth_rate": 1.46,
       "pop_household_size": 2.83,
       "pop_annual_net_change": 84252
     },
